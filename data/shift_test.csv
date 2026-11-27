@@ -1,0 +1,1011 @@
+S.No,Task ID,Task Creation Date,Due Date,Date Shifted,Date Completed,Repeated Task,Deadline,Actual Complete Date,Priority,Task Name,Category,is_repeated,allocated_lead_days,is_shifted,shift_count,shift_days,Shift Reason,completion_difference_days,actual_duration_days,is_delayed,delay_status
+3991,TSK-00154,2025-10-21,2025-10-31,2025-11-05,2025-11-05,,2025-11-05,2025-11-05,High,Refactor Auth Service #43,Operations,No,10,1,1,5,Scope Expansion,0,15,0,On Time
+3992,TSK-00233,2025-10-21,2025-10-27,2025-10-30,2025-10-28,Daily,2025-10-30,2025-10-28,Medium,Migrate API Gateway #46,Quality Assurance,Yes,6,1,1,3,Client Feedback Delay,-2,7,0,Early
+3993,TSK-00252,2025-10-21,2025-10-26,,2025-10-24,Weekly,2025-10-26,2025-10-24,High,Design Performance Profiling #22,Marketing & Content,Yes,5,0,0,0,,-2,3,0,Early
+3994,TSK-00400,2025-10-21,2025-10-31,,2025-10-29,,2025-10-31,2025-10-29,High,Deploy Cloud Storage Cluster #26,Software Engineering,No,10,0,0,0,,-2,8,0,Early
+3995,TSK-00633,2025-10-21,2025-11-02,,2025-11-03,,2025-11-02,2025-11-03,High,Analyze Performance Profiling #92,Marketing & Content,No,12,0,0,0,,1,13,1,Delayed
+3996,TSK-01015,2025-10-21,2025-10-26,2025-10-28,2025-10-24,Daily,2025-10-28,2025-10-24,High,Deploy Dashboard UI #31,Operations,Yes,5,1,2,2,Client Feedback Delay,-4,3,0,Early
+3997,TSK-01411,2025-10-21,2025-11-11,2025-11-23,2025-11-26,,2025-11-23,2025-11-26,Low,Automate Cloud Storage Cluster #16,Data Engineering & AI,No,21,1,1,12,Client Feedback Delay,3,36,1,Delayed
+3998,TSK-01709,2025-10-21,2025-10-25,,2025-10-24,Weekly,2025-10-25,2025-10-24,Medium,Implement Billing Pipeline #16,Operations,Yes,4,0,0,0,,-1,3,0,Early
+3999,TSK-01734,2025-10-21,2025-11-04,2025-11-11,2025-11-14,,2025-11-11,2025-11-14,Low,Audit Billing Pipeline #81,Operations,No,14,1,1,7,Client Feedback Delay,3,24,1,Delayed
+4000,TSK-01771,2025-10-21,2025-10-29,2025-11-01,2025-11-03,,2025-11-01,2025-11-03,Low,Refactor Cloud Storage Cluster #30,Operations,No,8,1,1,3,Resource Reallocation,2,13,1,Delayed
+4001,TSK-01834,2025-10-21,2025-10-28,,2025-10-26,Weekly,2025-10-28,2025-10-26,Medium,Design Quarterly Audit Report #98,Product Design,Yes,7,0,0,0,,-2,5,0,Early
+4002,TSK-01952,2025-10-21,2025-11-02,,2025-11-02,,2025-11-02,2025-11-02,Medium,Implement Auth Service #92,Operations,No,12,0,0,0,,0,12,0,On Time
+4003,TSK-02480,2025-10-21,2025-10-28,,2025-10-29,,2025-10-28,2025-10-29,Medium,Optimize Quarterly Audit Report #29,Marketing & Content,No,7,0,0,0,,1,8,1,Delayed
+4004,TSK-02552,2025-10-21,2025-11-05,,2025-11-08,,2025-11-05,2025-11-08,Low,Optimize Performance Profiling #17,Operations,No,15,0,0,0,,3,18,1,Delayed
+4005,TSK-02805,2025-10-21,2025-10-29,,2025-10-30,,2025-10-29,2025-10-30,Medium,Design Performance Profiling #56,Data Engineering & AI,No,8,0,0,0,,1,9,1,Delayed
+4006,TSK-02894,2025-10-21,2025-11-04,,2025-11-07,Bi-weekly,2025-11-04,2025-11-07,Low,Review Quarterly Audit Report #22,Finance & Compliance,Yes,14,0,0,0,,3,17,1,Delayed
+4007,TSK-03416,2025-10-21,2025-10-29,,2025-10-27,Daily,2025-10-29,2025-10-27,Medium,Optimize User Onboarding Flow #13,Data Engineering & AI,Yes,8,0,0,0,,-2,6,0,Early
+4008,TSK-03653,2025-10-21,2025-11-08,2025-11-17,2025-11-19,,2025-11-17,2025-11-19,Medium,Refactor Auth Service #47,DevOps & Infrastructure,No,18,1,2,9,Client Feedback Delay,2,29,1,Delayed
+4009,TSK-04010,2025-10-21,2025-10-27,,2025-10-22,Daily,2025-10-27,2025-10-22,Urgent,Automate Database Indexing #99,Product Design,Yes,6,0,0,0,,-5,1,0,Early
+4010,TSK-04189,2025-10-21,2025-11-01,,2025-11-02,,2025-11-01,2025-11-02,High,Audit Dashboard UI #69,DevOps & Infrastructure,No,11,0,0,0,,1,12,1,Delayed
+4011,TSK-04366,2025-10-21,2025-11-01,,2025-11-01,,2025-11-01,2025-11-01,High,Audit Dashboard UI #37,Product Design,No,11,0,0,0,,0,11,0,On Time
+4012,TSK-00245,2025-10-22,2025-10-27,,2025-10-26,Weekly,2025-10-27,2025-10-26,Low,Refactor Performance Profiling #78,Operations,Yes,5,0,0,0,,-1,4,0,Early
+4013,TSK-00325,2025-10-22,2025-11-09,,2025-11-11,,2025-11-09,2025-11-11,Medium,Deploy Performance Profiling #61,Finance & Compliance,No,18,0,0,0,,2,20,1,Delayed
+4014,TSK-00341,2025-10-22,2025-10-31,,2025-10-30,,2025-10-31,2025-10-30,Urgent,Design API Gateway #91,Finance & Compliance,No,9,0,0,0,,-1,8,0,Early
+4015,TSK-00347,2025-10-22,2025-11-04,,2025-11-06,,2025-11-04,2025-11-06,Medium,Automate Cloud Storage Cluster #66,Finance & Compliance,No,13,0,0,0,,2,15,1,Delayed
+4016,TSK-01014,2025-10-22,2025-11-02,2025-11-07,2025-11-07,,2025-11-07,2025-11-07,Medium,Review API Gateway #53,Marketing & Content,No,11,1,1,5,Resource Reallocation,0,16,0,On Time
+4017,TSK-01078,2025-10-22,2025-10-27,2025-10-29,2025-10-29,Weekly,2025-10-29,2025-10-29,Low,Optimize User Onboarding Flow #27,Operations,Yes,5,1,1,2,Scope Expansion,0,7,0,On Time
+4018,TSK-01173,2025-10-22,2025-10-29,,2025-10-30,Daily,2025-10-29,2025-10-30,Low,Automate Security Patch #15,Product Design,Yes,7,0,0,0,,1,8,1,Delayed
+4019,TSK-01954,2025-10-22,2025-10-28,2025-10-30,2025-10-30,,2025-10-30,2025-10-30,Medium,Audit Database Indexing #50,Finance & Compliance,No,6,1,1,2,Scope Expansion,0,8,0,On Time
+4020,TSK-02217,2025-10-22,2025-10-30,,2025-10-29,Weekly,2025-10-30,2025-10-29,Medium,Review Billing Pipeline #89,Finance & Compliance,Yes,8,0,0,0,,-1,7,0,Early
+4021,TSK-02770,2025-10-22,2025-11-09,2025-11-19,2025-11-21,,2025-11-19,2025-11-21,Low,Design API Gateway #68,Marketing & Content,No,18,1,1,10,Resource Reallocation,2,30,1,Delayed
+4022,TSK-02858,2025-10-22,2025-10-26,,2025-10-23,Weekly,2025-10-26,2025-10-23,High,Analyze Auth Service #24,Software Engineering,Yes,4,0,0,0,,-3,1,0,Early
+4023,TSK-02958,2025-10-22,2025-11-01,,2025-11-02,,2025-11-01,2025-11-02,Medium,Audit User Onboarding Flow #28,Software Engineering,No,10,0,0,0,,1,11,1,Delayed
+4024,TSK-03285,2025-10-22,2025-11-01,,2025-11-01,Bi-weekly,2025-11-01,2025-11-01,Medium,Optimize Security Patch #54,Marketing & Content,Yes,10,0,0,0,,0,10,0,On Time
+4025,TSK-03390,2025-10-22,2025-10-28,2025-10-31,2025-10-31,,2025-10-31,2025-10-31,Medium,Review User Onboarding Flow #62,Product Design,No,6,1,1,3,Client Feedback Delay,0,9,0,On Time
+4026,TSK-03450,2025-10-22,2025-10-28,2025-10-31,2025-11-02,,2025-10-31,2025-11-02,Low,Audit Database Indexing #33,DevOps & Infrastructure,No,6,1,1,3,Dependency Block,2,11,1,Delayed
+4027,TSK-03543,2025-10-22,2025-11-05,,2025-11-04,,2025-11-05,2025-11-04,Urgent,Deploy Database Indexing #18,Marketing & Content,No,14,0,0,0,,-1,13,0,Early
+4028,TSK-03868,2025-10-22,2025-11-05,2025-11-10,2025-11-11,,2025-11-10,2025-11-11,High,Refactor Dashboard UI #76,Quality Assurance,No,14,1,1,5,Client Feedback Delay,1,20,1,Delayed
+4029,TSK-03949,2025-10-22,2025-10-28,,2025-10-26,Monthly,2025-10-28,2025-10-26,High,Analyze Quarterly Audit Report #93,Data Engineering & AI,Yes,6,0,0,0,,-2,4,0,Early
+4030,TSK-04115,2025-10-22,2025-10-29,2025-10-31,2025-10-30,Bi-weekly,2025-10-31,2025-10-30,Medium,Deploy Dashboard UI #44,Quality Assurance,Yes,7,1,2,2,Technical Roadblock,-1,8,0,Early
+4031,TSK-04311,2025-10-22,2025-10-27,,2025-10-25,,2025-10-27,2025-10-25,High,Automate Dashboard UI #26,Software Engineering,No,5,0,0,0,,-2,3,0,Early
+4032,TSK-04553,2025-10-22,2025-11-05,,2025-11-07,,2025-11-05,2025-11-07,Medium,Design Quarterly Audit Report #77,Software Engineering,No,14,0,0,0,,2,16,1,Delayed
+4033,TSK-04588,2025-10-22,2025-10-30,,2025-10-31,,2025-10-30,2025-10-31,Medium,Automate Cloud Storage Cluster #78,Data Engineering & AI,No,8,0,0,0,,1,9,1,Delayed
+4034,TSK-04704,2025-10-22,2025-10-31,,2025-11-01,,2025-10-31,2025-11-01,High,Refactor API Gateway #54,Operations,No,9,0,0,0,,1,10,1,Delayed
+4035,TSK-00370,2025-10-23,2025-10-28,,2025-10-29,,2025-10-28,2025-10-29,Medium,Optimize API Gateway #93,Product Design,No,5,0,0,0,,1,6,1,Delayed
+4036,TSK-00543,2025-10-23,2025-10-31,,2025-10-27,Monthly,2025-10-31,2025-10-27,Urgent,Analyze Billing Pipeline #54,Software Engineering,Yes,8,0,0,0,,-4,4,0,Early
+4037,TSK-00562,2025-10-23,2025-11-04,2025-11-08,2025-11-11,,2025-11-08,2025-11-11,Low,Refactor Cloud Storage Cluster #91,DevOps & Infrastructure,No,12,1,1,4,Dependency Block,3,19,1,Delayed
+4038,TSK-01043,2025-10-23,2025-11-04,2025-11-08,2025-11-09,,2025-11-08,2025-11-09,High,Design Quarterly Audit Report #61,Product Design,No,12,1,1,4,Technical Roadblock,1,17,1,Delayed
+4039,TSK-01053,2025-10-23,2025-11-12,2025-11-21,2025-11-25,,2025-11-21,2025-11-25,Low,Deploy User Onboarding Flow #76,DevOps & Infrastructure,No,20,1,1,9,Scope Expansion,4,33,1,Delayed
+4040,TSK-01578,2025-10-23,2025-10-29,,2025-10-29,,2025-10-29,2025-10-29,Medium,Refactor Database Indexing #61,Operations,No,6,0,0,0,,0,6,0,On Time
+4041,TSK-01903,2025-10-23,2025-11-06,2025-11-13,2025-11-13,,2025-11-13,2025-11-13,Urgent,Migrate Dashboard UI #46,Data Engineering & AI,No,14,1,1,7,Client Feedback Delay,0,21,0,On Time
+4042,TSK-01942,2025-10-23,2025-10-27,,2025-10-24,Daily,2025-10-27,2025-10-24,Urgent,Analyze Security Patch #97,Finance & Compliance,Yes,4,0,0,0,,-3,1,0,Early
+4043,TSK-01993,2025-10-23,2025-10-29,2025-11-01,2025-10-29,Weekly,2025-11-01,2025-10-29,Medium,Analyze API Gateway #69,Operations,Yes,6,1,1,3,Client Feedback Delay,-3,6,0,Early
+4044,TSK-02018,2025-10-23,2025-10-30,,2025-10-29,Bi-weekly,2025-10-30,2025-10-29,Medium,Design Quarterly Audit Report #57,Finance & Compliance,Yes,7,0,0,0,,-1,6,0,Early
+4045,TSK-02560,2025-10-23,2025-11-07,,2025-11-10,,2025-11-07,2025-11-10,Low,Review Security Patch #48,Operations,No,15,0,0,0,,3,18,1,Delayed
+4046,TSK-02875,2025-10-23,2025-10-28,2025-10-31,2025-10-31,Daily,2025-10-31,2025-10-31,Low,Review Dashboard UI #18,DevOps & Infrastructure,Yes,5,1,2,3,Technical Roadblock,0,8,0,On Time
+4047,TSK-03302,2025-10-23,2025-11-07,2025-11-16,2025-11-15,,2025-11-16,2025-11-15,Medium,Deploy Cloud Storage Cluster #53,Quality Assurance,No,15,1,1,9,Dependency Block,-1,23,0,Early
+4048,TSK-03484,2025-10-23,2025-10-28,2025-10-31,2025-10-30,,2025-10-31,2025-10-30,High,Review Auth Service #62,Software Engineering,No,5,1,1,3,Client Feedback Delay,-1,7,0,Early
+4049,TSK-04090,2025-10-23,2025-10-30,,2025-10-31,Bi-weekly,2025-10-30,2025-10-31,Low,Implement User Onboarding Flow #84,Product Design,Yes,7,0,0,0,,1,8,1,Delayed
+4050,TSK-04179,2025-10-23,2025-11-02,2025-11-05,2025-11-05,,2025-11-05,2025-11-05,High,Audit Performance Profiling #31,Data Engineering & AI,No,10,1,1,3,Client Feedback Delay,0,13,0,On Time
+4051,TSK-04514,2025-10-23,2025-10-31,,2025-10-31,Monthly,2025-10-31,2025-10-31,Low,Optimize Cloud Storage Cluster #18,Marketing & Content,Yes,8,0,0,0,,0,8,0,On Time
+4052,TSK-04640,2025-10-23,2025-11-04,,2025-11-04,,2025-11-04,2025-11-04,Medium,Deploy Quarterly Audit Report #31,Data Engineering & AI,No,12,0,0,0,,0,12,0,On Time
+4053,TSK-04753,2025-10-23,2025-11-08,,2025-11-12,,2025-11-08,2025-11-12,Low,Implement API Gateway #29,Finance & Compliance,No,16,0,0,0,,4,20,1,Delayed
+4054,TSK-04902,2025-10-23,2025-11-01,,2025-11-02,,2025-11-01,2025-11-02,Medium,Automate Performance Profiling #18,Data Engineering & AI,No,9,0,0,0,,1,10,1,Delayed
+4055,TSK-04998,2025-10-23,2025-10-31,,2025-11-01,Bi-weekly,2025-10-31,2025-11-01,Low,Audit User Onboarding Flow #93,Product Design,Yes,8,0,0,0,,1,9,1,Delayed
+4056,TSK-00584,2025-10-24,2025-11-04,,2025-11-07,,2025-11-04,2025-11-07,Low,Analyze Auth Service #60,Operations,No,11,0,0,0,,3,14,1,Delayed
+4057,TSK-00776,2025-10-24,2025-11-06,,2025-11-09,,2025-11-06,2025-11-09,Medium,Design API Gateway #85,Operations,No,13,0,0,0,,3,16,1,Delayed
+4058,TSK-00987,2025-10-24,2025-11-01,2025-11-04,2025-11-01,,2025-11-04,2025-11-01,Urgent,Review Auth Service #84,Finance & Compliance,No,8,1,1,3,Resource Reallocation,-3,8,0,Early
+4059,TSK-01163,2025-10-24,2025-10-29,,2025-10-27,Weekly,2025-10-29,2025-10-27,Medium,Refactor User Onboarding Flow #35,Quality Assurance,Yes,5,0,0,0,,-2,3,0,Early
+4060,TSK-01426,2025-10-24,2025-11-06,,2025-11-06,Bi-weekly,2025-11-06,2025-11-06,Low,Analyze Performance Profiling #70,Data Engineering & AI,Yes,13,0,0,0,,0,13,0,On Time
+4061,TSK-01538,2025-10-24,2025-11-02,,2025-11-02,Weekly,2025-11-02,2025-11-02,Low,Audit Billing Pipeline #66,Software Engineering,Yes,9,0,0,0,,0,9,0,On Time
+4062,TSK-01549,2025-10-24,2025-11-11,,2025-11-12,,2025-11-11,2025-11-12,Medium,Design Database Indexing #29,Operations,No,18,0,0,0,,1,19,1,Delayed
+4063,TSK-01823,2025-10-24,2025-11-03,,2025-11-05,,2025-11-03,2025-11-05,Low,Refactor Auth Service #27,Marketing & Content,No,10,0,0,0,,2,12,1,Delayed
+4064,TSK-01938,2025-10-24,2025-11-03,,2025-11-04,,2025-11-03,2025-11-04,Medium,Audit Database Indexing #28,Operations,No,10,0,0,0,,1,11,1,Delayed
+4065,TSK-02245,2025-10-24,2025-11-09,,2025-11-10,,2025-11-09,2025-11-10,Medium,Implement Auth Service #35,Marketing & Content,No,16,0,0,0,,1,17,1,Delayed
+4066,TSK-02463,2025-10-24,2025-11-01,,2025-11-01,Weekly,2025-11-01,2025-11-01,Low,Analyze Cloud Storage Cluster #71,Data Engineering & AI,Yes,8,0,0,0,,0,8,0,On Time
+4067,TSK-02475,2025-10-24,2025-11-10,,2025-11-13,,2025-11-10,2025-11-13,Low,Audit Dashboard UI #35,Product Design,No,17,0,0,0,,3,20,1,Delayed
+4068,TSK-02697,2025-10-24,2025-11-05,,2025-11-04,Monthly,2025-11-05,2025-11-04,Medium,Automate Performance Profiling #50,Data Engineering & AI,Yes,12,0,0,0,,-1,11,0,Early
+4069,TSK-03154,2025-10-24,2025-10-30,2025-11-02,2025-11-02,,2025-11-02,2025-11-02,High,Analyze Dashboard UI #47,Product Design,No,6,1,1,3,Client Feedback Delay,0,9,0,On Time
+4070,TSK-03223,2025-10-24,2025-11-08,2025-11-14,2025-11-16,,2025-11-14,2025-11-16,Low,Refactor Performance Profiling #18,Product Design,No,15,1,1,6,Scope Expansion,2,23,1,Delayed
+4071,TSK-03572,2025-10-24,2025-10-31,,2025-10-31,,2025-10-31,2025-10-31,Medium,Refactor Security Patch #64,Quality Assurance,No,7,0,0,0,,0,7,0,On Time
+4072,TSK-03850,2025-10-24,2025-11-02,,2025-11-04,,2025-11-02,2025-11-04,Low,Deploy Performance Profiling #57,Operations,No,9,0,0,0,,2,11,1,Delayed
+4073,TSK-04245,2025-10-24,2025-11-05,,2025-11-04,Monthly,2025-11-05,2025-11-04,Medium,Deploy Auth Service #62,Quality Assurance,Yes,12,0,0,0,,-1,11,0,Early
+4074,TSK-04482,2025-10-24,2025-10-30,2025-11-01,2025-11-04,,2025-11-01,2025-11-04,Low,Refactor Auth Service #19,Marketing & Content,No,6,1,1,2,Dependency Block,3,11,1,Delayed
+4075,TSK-04907,2025-10-24,2025-11-02,,2025-11-03,,2025-11-02,2025-11-03,Low,Review User Onboarding Flow #23,Quality Assurance,No,9,0,0,0,,1,10,1,Delayed
+4076,TSK-00885,2025-10-25,2025-11-01,,2025-10-30,Weekly,2025-11-01,2025-10-30,High,Migrate Performance Profiling #10,Software Engineering,Yes,7,0,0,0,,-2,5,0,Early
+4077,TSK-01478,2025-10-25,2025-11-07,,2025-11-09,Bi-weekly,2025-11-07,2025-11-09,Low,Design User Onboarding Flow #24,Operations,Yes,13,0,0,0,,2,15,1,Delayed
+4078,TSK-02575,2025-10-26,2025-11-01,2025-11-04,2025-11-01,Daily,2025-11-04,2025-11-01,Medium,Design Quarterly Audit Report #41,Operations,Yes,6,1,1,3,Technical Roadblock,-3,6,0,Early
+4079,TSK-04667,2025-10-26,2025-11-07,,2025-11-09,Bi-weekly,2025-11-07,2025-11-09,Low,Migrate Auth Service #87,Operations,Yes,12,0,0,0,,2,14,1,Delayed
+4080,TSK-04886,2025-10-26,2025-11-08,,2025-11-09,,2025-11-08,2025-11-09,Medium,Analyze Quarterly Audit Report #71,Product Design,No,13,0,0,0,,1,14,1,Delayed
+4081,TSK-00790,2025-10-27,2025-11-03,,2025-11-03,,2025-11-03,2025-11-03,Medium,Review Database Indexing #92,DevOps & Infrastructure,No,7,0,0,0,,0,7,0,On Time
+4082,TSK-01149,2025-10-27,2025-10-31,,2025-10-28,Daily,2025-10-31,2025-10-28,Medium,Migrate Performance Profiling #92,Software Engineering,Yes,4,0,0,0,,-3,1,0,Early
+4083,TSK-01250,2025-10-27,2025-11-02,,2025-10-30,Bi-weekly,2025-11-02,2025-10-30,Medium,Migrate User Onboarding Flow #11,Marketing & Content,Yes,6,0,0,0,,-3,3,0,Early
+4084,TSK-02004,2025-10-27,2025-10-31,,2025-10-29,Daily,2025-10-31,2025-10-29,Medium,Deploy API Gateway #13,Data Engineering & AI,Yes,4,0,0,0,,-2,2,0,Early
+4085,TSK-02035,2025-10-27,2025-11-02,,2025-11-01,Weekly,2025-11-02,2025-11-01,Medium,Design Quarterly Audit Report #78,Quality Assurance,Yes,6,0,0,0,,-1,5,0,Early
+4086,TSK-02236,2025-10-27,2025-11-04,,2025-11-03,,2025-11-04,2025-11-03,Medium,Review Security Patch #30,Quality Assurance,No,8,0,0,0,,-1,7,0,Early
+4087,TSK-02339,2025-10-27,2025-11-13,,2025-11-14,,2025-11-13,2025-11-14,Medium,Review Database Indexing #66,Data Engineering & AI,No,17,0,0,0,,1,18,1,Delayed
+4088,TSK-02367,2025-10-27,2025-11-09,,2025-11-11,,2025-11-09,2025-11-11,Low,Deploy API Gateway #45,Operations,No,13,0,0,0,,2,15,1,Delayed
+4089,TSK-02448,2025-10-27,2025-11-02,,2025-10-31,Daily,2025-11-02,2025-10-31,Medium,Design Security Patch #38,Operations,Yes,6,0,0,0,,-2,4,0,Early
+4090,TSK-03089,2025-10-27,2025-11-08,2025-11-13,2025-11-15,,2025-11-13,2025-11-15,Medium,Refactor Security Patch #15,Software Engineering,No,12,1,1,5,Resource Reallocation,2,19,1,Delayed
+4091,TSK-03117,2025-10-27,2025-11-05,2025-11-09,2025-11-11,,2025-11-09,2025-11-11,Low,Review Performance Profiling #65,Operations,No,9,1,1,4,Client Feedback Delay,2,15,1,Delayed
+4092,TSK-03952,2025-10-27,2025-11-11,2025-11-16,2025-11-16,,2025-11-16,2025-11-16,Medium,Design Auth Service #70,DevOps & Infrastructure,No,15,1,1,5,Scope Expansion,0,20,0,On Time
+4093,TSK-04184,2025-10-27,2025-11-03,,2025-11-03,,2025-11-03,2025-11-03,Medium,Optimize Dashboard UI #38,Quality Assurance,No,7,0,0,0,,0,7,0,On Time
+4094,TSK-04317,2025-10-27,2025-11-01,,2025-11-01,Weekly,2025-11-01,2025-11-01,Low,Refactor Quarterly Audit Report #85,Marketing & Content,Yes,5,0,0,0,,0,5,0,On Time
+4095,TSK-04414,2025-10-27,2025-11-05,,2025-11-04,,2025-11-05,2025-11-04,Medium,Automate User Onboarding Flow #92,Data Engineering & AI,No,9,0,0,0,,-1,8,0,Early
+4096,TSK-04470,2025-10-27,2025-11-05,,2025-11-06,Monthly,2025-11-05,2025-11-06,Medium,Deploy Dashboard UI #15,Finance & Compliance,Yes,9,0,0,0,,1,10,1,Delayed
+4097,TSK-04687,2025-10-27,2025-11-01,,2025-10-29,Weekly,2025-11-01,2025-10-29,Medium,Migrate API Gateway #97,Finance & Compliance,Yes,5,0,0,0,,-3,2,0,Early
+4098,TSK-04696,2025-10-27,2025-11-02,2025-11-04,2025-11-04,Weekly,2025-11-04,2025-11-04,Low,Refactor Dashboard UI #18,Data Engineering & AI,Yes,6,1,1,2,Technical Roadblock,0,8,0,On Time
+4099,TSK-04814,2025-10-27,2025-11-14,,2025-11-16,,2025-11-14,2025-11-16,Medium,Automate Quarterly Audit Report #64,Marketing & Content,No,18,0,0,0,,2,20,1,Delayed
+4100,TSK-04855,2025-10-27,2025-11-01,,2025-10-29,Weekly,2025-11-01,2025-10-29,Urgent,Migrate User Onboarding Flow #39,Marketing & Content,Yes,5,0,0,0,,-3,2,0,Early
+4101,TSK-00241,2025-10-28,2025-11-03,2025-11-06,2025-11-03,Weekly,2025-11-06,2025-11-03,Medium,Audit Cloud Storage Cluster #75,Finance & Compliance,Yes,6,1,1,3,Dependency Block,-3,6,0,Early
+4102,TSK-00917,2025-10-28,2025-11-12,,2025-11-13,,2025-11-12,2025-11-13,High,Analyze Database Indexing #40,Quality Assurance,No,15,0,0,0,,1,16,1,Delayed
+4103,TSK-01091,2025-10-28,2025-11-08,,2025-11-07,Bi-weekly,2025-11-08,2025-11-07,Medium,Optimize Cloud Storage Cluster #95,Operations,Yes,11,0,0,0,,-1,10,0,Early
+4104,TSK-01297,2025-10-28,2025-11-04,,2025-11-04,,2025-11-04,2025-11-04,Medium,Design Dashboard UI #31,Quality Assurance,No,7,0,0,0,,0,7,0,On Time
+4105,TSK-01357,2025-10-28,2025-11-03,,2025-11-01,Weekly,2025-11-03,2025-11-01,Medium,Analyze Cloud Storage Cluster #80,Operations,Yes,6,0,0,0,,-2,4,0,Early
+4106,TSK-01444,2025-10-28,2025-11-05,,2025-11-03,Daily,2025-11-05,2025-11-03,Medium,Migrate Database Indexing #38,Software Engineering,Yes,8,0,0,0,,-2,6,0,Early
+4107,TSK-01997,2025-10-28,2025-11-04,,2025-11-03,Weekly,2025-11-04,2025-11-03,Medium,Deploy Billing Pipeline #36,Data Engineering & AI,Yes,7,0,0,0,,-1,6,0,Early
+4108,TSK-02926,2025-10-28,2025-11-04,,2025-11-02,Monthly,2025-11-04,2025-11-02,High,Optimize User Onboarding Flow #95,Quality Assurance,Yes,7,0,0,0,,-2,5,0,Early
+4109,TSK-03560,2025-10-28,2025-11-06,,2025-11-05,Bi-weekly,2025-11-06,2025-11-05,Medium,Audit Billing Pipeline #63,Marketing & Content,Yes,9,0,0,0,,-1,8,0,Early
+4110,TSK-04120,2025-10-28,2025-11-02,,2025-10-31,Weekly,2025-11-02,2025-10-31,Medium,Optimize User Onboarding Flow #16,Data Engineering & AI,Yes,5,0,0,0,,-2,3,0,Early
+4111,TSK-04613,2025-10-28,2025-11-12,,2025-11-14,,2025-11-12,2025-11-14,Low,Migrate Quarterly Audit Report #86,DevOps & Infrastructure,No,15,0,0,0,,2,17,1,Delayed
+4112,TSK-04742,2025-10-28,2025-11-02,,2025-10-31,Daily,2025-11-02,2025-10-31,High,Audit Quarterly Audit Report #92,Quality Assurance,Yes,5,0,0,0,,-2,3,0,Early
+4113,TSK-04800,2025-10-28,2025-11-01,,2025-10-28,Weekly,2025-11-01,2025-10-28,Urgent,Design Performance Profiling #61,DevOps & Infrastructure,Yes,4,0,0,0,,-4,1,0,Early
+4114,TSK-00162,2025-10-29,2025-11-12,,2025-11-14,,2025-11-12,2025-11-14,Low,Optimize Dashboard UI #69,Data Engineering & AI,No,14,0,0,0,,2,16,1,Delayed
+4115,TSK-00377,2025-10-29,2025-11-09,2025-11-14,2025-11-16,,2025-11-14,2025-11-16,Low,Deploy Database Indexing #19,Software Engineering,No,11,1,1,5,Resource Reallocation,2,18,1,Delayed
+4116,TSK-01295,2025-10-29,2025-11-10,,2025-11-11,,2025-11-10,2025-11-11,Urgent,Review API Gateway #33,Operations,No,12,0,0,0,,1,13,1,Delayed
+4117,TSK-01422,2025-10-29,2025-11-13,2025-11-18,2025-11-19,,2025-11-18,2025-11-19,Low,Audit Dashboard UI #97,Software Engineering,No,15,1,1,5,Technical Roadblock,1,21,1,Delayed
+4118,TSK-02904,2025-10-29,2025-11-07,,2025-11-07,,2025-11-07,2025-11-07,High,Optimize Security Patch #70,Software Engineering,No,9,0,0,0,,0,9,0,On Time
+4119,TSK-02921,2025-10-29,2025-11-07,,2025-11-07,,2025-11-07,2025-11-07,Medium,Audit Auth Service #84,Quality Assurance,No,9,0,0,0,,0,9,0,On Time
+4120,TSK-03196,2025-10-29,2025-11-13,,2025-11-15,,2025-11-13,2025-11-15,Low,Optimize Auth Service #60,DevOps & Infrastructure,No,15,0,0,0,,2,17,1,Delayed
+4121,TSK-03382,2025-10-29,2025-11-06,2025-11-10,2025-11-10,,2025-11-10,2025-11-10,Medium,Analyze Security Patch #67,Quality Assurance,No,8,1,1,4,Client Feedback Delay,0,12,0,On Time
+4122,TSK-03635,2025-10-29,2025-11-13,2025-11-20,2025-11-21,,2025-11-20,2025-11-21,Medium,Review Security Patch #32,Marketing & Content,No,15,1,1,7,Technical Roadblock,1,23,1,Delayed
+4123,TSK-04348,2025-10-29,2025-11-02,,2025-11-02,Weekly,2025-11-02,2025-11-02,Medium,Review Auth Service #18,Quality Assurance,Yes,4,0,0,0,,0,4,0,On Time
+4124,TSK-04459,2025-10-29,2025-11-07,,2025-11-10,,2025-11-07,2025-11-10,Low,Analyze Security Patch #27,Product Design,No,9,0,0,0,,3,12,1,Delayed
+4125,TSK-04548,2025-10-29,2025-11-05,2025-11-08,2025-11-08,,2025-11-08,2025-11-08,Medium,Audit Auth Service #10,Operations,No,7,1,1,3,Client Feedback Delay,0,10,0,On Time
+4126,TSK-04989,2025-10-29,2025-11-17,,2025-11-19,,2025-11-17,2025-11-19,Low,Refactor User Onboarding Flow #68,Data Engineering & AI,No,19,0,0,0,,2,21,1,Delayed
+4127,TSK-00156,2025-10-30,2025-11-07,2025-11-11,2025-11-09,Monthly,2025-11-11,2025-11-09,High,Deploy Quarterly Audit Report #45,Marketing & Content,Yes,8,1,1,4,Dependency Block,-2,10,0,Early
+4128,TSK-00899,2025-10-30,2025-11-17,,2025-11-18,,2025-11-17,2025-11-18,Medium,Deploy Billing Pipeline #40,Product Design,No,18,0,0,0,,1,19,1,Delayed
+4129,TSK-01263,2025-10-30,2025-11-10,,2025-11-11,Bi-weekly,2025-11-10,2025-11-11,Medium,Audit Cloud Storage Cluster #26,Finance & Compliance,Yes,11,0,0,0,,1,12,1,Delayed
+4130,TSK-01399,2025-10-30,2025-11-17,,2025-11-18,,2025-11-17,2025-11-18,Medium,Automate API Gateway #72,Marketing & Content,No,18,0,0,0,,1,19,1,Delayed
+4131,TSK-02231,2025-10-30,2025-11-05,,2025-11-01,Monthly,2025-11-05,2025-11-01,Urgent,Implement Dashboard UI #74,Product Design,Yes,6,0,0,0,,-4,2,0,Early
+4132,TSK-02682,2025-10-30,2025-11-17,,2025-11-20,,2025-11-17,2025-11-20,Medium,Optimize Billing Pipeline #71,Data Engineering & AI,No,18,0,0,0,,3,21,1,Delayed
+4133,TSK-03106,2025-10-30,2025-11-08,2025-11-12,2025-11-13,,2025-11-12,2025-11-13,Medium,Deploy Billing Pipeline #20,Marketing & Content,No,9,1,1,4,Technical Roadblock,1,14,1,Delayed
+4134,TSK-03474,2025-10-30,2025-11-06,,2025-11-03,Daily,2025-11-06,2025-11-03,High,Migrate Database Indexing #50,Quality Assurance,Yes,7,0,0,0,,-3,4,0,Early
+4135,TSK-03854,2025-10-30,2025-11-04,2025-11-07,2025-11-05,Daily,2025-11-07,2025-11-05,Medium,Deploy Quarterly Audit Report #69,Operations,Yes,5,1,1,3,Resource Reallocation,-2,6,0,Early
+4136,TSK-03909,2025-10-30,2025-11-12,,2025-11-12,,2025-11-12,2025-11-12,Medium,Design Billing Pipeline #27,Operations,No,13,0,0,0,,0,13,0,On Time
+4137,TSK-04303,2025-10-30,2025-11-04,,2025-11-01,Daily,2025-11-04,2025-11-01,High,Implement Database Indexing #63,Finance & Compliance,Yes,5,0,0,0,,-3,2,0,Early
+4138,TSK-04604,2025-10-30,2025-11-06,,2025-11-07,,2025-11-06,2025-11-07,Medium,Implement Security Patch #79,Marketing & Content,No,7,0,0,0,,1,8,1,Delayed
+4139,TSK-04910,2025-10-30,2025-11-06,,2025-11-05,Daily,2025-11-06,2025-11-05,Medium,Optimize User Onboarding Flow #89,Finance & Compliance,Yes,7,0,0,0,,-1,6,0,Early
+4140,TSK-00161,2025-10-31,2025-11-17,,2025-11-19,,2025-11-17,2025-11-19,Medium,Audit API Gateway #70,Product Design,No,17,0,0,0,,2,19,1,Delayed
+4141,TSK-00362,2025-10-31,2025-11-18,2025-11-28,2025-11-29,,2025-11-28,2025-11-29,Medium,Deploy Billing Pipeline #65,Operations,No,18,1,2,10,Dependency Block,1,29,1,Delayed
+4142,TSK-00530,2025-10-31,2025-11-05,,2025-11-03,,2025-11-05,2025-11-03,High,Review API Gateway #62,Marketing & Content,No,5,0,0,0,,-2,3,0,Early
+4143,TSK-00936,2025-10-31,2025-11-06,,2025-11-04,Bi-weekly,2025-11-06,2025-11-04,Urgent,Audit Dashboard UI #26,Product Design,Yes,6,0,0,0,,-2,4,0,Early
+4144,TSK-00994,2025-10-31,2025-11-08,2025-11-11,2025-11-08,Daily,2025-11-11,2025-11-08,Medium,Deploy Database Indexing #84,Marketing & Content,Yes,8,1,1,3,Resource Reallocation,-3,8,0,Early
+4145,TSK-01018,2025-10-31,2025-11-15,2025-11-21,2025-11-22,,2025-11-21,2025-11-22,Medium,Design Security Patch #93,Product Design,No,15,1,1,6,Client Feedback Delay,1,22,1,Delayed
+4146,TSK-01140,2025-10-31,2025-11-05,,2025-11-03,,2025-11-05,2025-11-03,High,Refactor Quarterly Audit Report #79,DevOps & Infrastructure,No,5,0,0,0,,-2,3,0,Early
+4147,TSK-01277,2025-10-31,2025-11-11,2025-11-17,2025-11-16,,2025-11-17,2025-11-16,High,Audit API Gateway #29,Finance & Compliance,No,11,1,1,6,Client Feedback Delay,-1,16,0,Early
+4148,TSK-01619,2025-10-31,2025-11-06,,2025-11-03,Weekly,2025-11-06,2025-11-03,High,Analyze Database Indexing #26,Data Engineering & AI,Yes,6,0,0,0,,-3,3,0,Early
+4149,TSK-01800,2025-10-31,2025-11-09,2025-11-13,2025-11-14,Weekly,2025-11-13,2025-11-14,Low,Design Cloud Storage Cluster #58,Marketing & Content,Yes,9,1,2,4,Client Feedback Delay,1,14,1,Delayed
+4150,TSK-01827,2025-10-31,2025-11-18,,2025-11-20,,2025-11-18,2025-11-20,Medium,Review Performance Profiling #19,Data Engineering & AI,No,18,0,0,0,,2,20,1,Delayed
+4151,TSK-01878,2025-10-31,2025-11-07,2025-11-11,2025-11-10,Daily,2025-11-11,2025-11-10,Medium,Automate Security Patch #58,Finance & Compliance,Yes,7,1,1,4,Client Feedback Delay,-1,10,0,Early
+4152,TSK-01985,2025-10-31,2025-11-05,,2025-11-02,Weekly,2025-11-05,2025-11-02,High,Deploy User Onboarding Flow #65,Data Engineering & AI,Yes,5,0,0,0,,-3,2,0,Early
+4153,TSK-02073,2025-10-31,2025-11-12,,2025-11-11,,2025-11-12,2025-11-11,High,Migrate Database Indexing #29,Software Engineering,No,12,0,0,0,,-1,11,0,Early
+4154,TSK-02501,2025-10-31,2025-11-06,2025-11-09,2025-11-09,,2025-11-09,2025-11-09,Medium,Migrate Database Indexing #94,Software Engineering,No,6,1,2,3,Dependency Block,0,9,0,On Time
+4155,TSK-02668,2025-10-31,2025-11-08,,2025-11-09,,2025-11-08,2025-11-09,High,Automate Quarterly Audit Report #71,Marketing & Content,No,8,0,0,0,,1,9,1,Delayed
+4156,TSK-02827,2025-10-31,2025-11-06,,2025-11-05,Daily,2025-11-06,2025-11-05,Low,Deploy Billing Pipeline #67,Marketing & Content,Yes,6,0,0,0,,-1,5,0,Early
+4157,TSK-02906,2025-10-31,2025-11-18,,2025-11-20,,2025-11-18,2025-11-20,Medium,Implement Auth Service #82,Data Engineering & AI,No,18,0,0,0,,2,20,1,Delayed
+4158,TSK-02911,2025-10-31,2025-11-17,,2025-11-20,,2025-11-17,2025-11-20,Low,Analyze Security Patch #68,Operations,No,17,0,0,0,,3,20,1,Delayed
+4159,TSK-02929,2025-10-31,2025-11-11,2025-11-17,2025-11-19,Monthly,2025-11-17,2025-11-19,Low,Audit Database Indexing #85,Software Engineering,Yes,11,1,2,6,Technical Roadblock,2,19,1,Delayed
+4160,TSK-03805,2025-10-31,2025-11-14,,2025-11-15,,2025-11-14,2025-11-15,High,Deploy Billing Pipeline #57,Marketing & Content,No,14,0,0,0,,1,15,1,Delayed
+4161,TSK-04395,2025-10-31,2025-11-19,,2025-11-23,,2025-11-19,2025-11-23,Low,Implement Dashboard UI #61,DevOps & Infrastructure,No,19,0,0,0,,4,23,1,Delayed
+4162,TSK-04663,2025-10-31,2025-11-04,2025-11-06,2025-11-02,Weekly,2025-11-06,2025-11-02,High,Implement Cloud Storage Cluster #44,Software Engineering,Yes,4,1,1,2,Technical Roadblock,-4,2,0,Early
+4163,TSK-04792,2025-10-31,2025-11-10,,2025-11-09,Monthly,2025-11-10,2025-11-09,Medium,Deploy Quarterly Audit Report #49,Operations,Yes,10,0,0,0,,-1,9,0,Early
+4164,TSK-00558,2025-11-01,2025-11-07,,2025-11-05,Monthly,2025-11-07,2025-11-05,Medium,Refactor User Onboarding Flow #69,Operations,Yes,6,0,0,0,,-2,4,0,Early
+4165,TSK-02378,2025-11-01,2025-11-06,,2025-11-04,Weekly,2025-11-06,2025-11-04,Medium,Analyze API Gateway #35,Operations,Yes,5,0,0,0,,-2,3,0,Early
+4166,TSK-01934,2025-11-02,2025-11-10,,2025-11-09,,2025-11-10,2025-11-09,Medium,Design API Gateway #37,Product Design,No,8,0,0,0,,-1,7,0,Early
+4167,TSK-03931,2025-11-02,2025-11-07,,2025-11-04,Daily,2025-11-07,2025-11-04,High,Deploy Database Indexing #60,DevOps & Infrastructure,Yes,5,0,0,0,,-3,2,0,Early
+4168,TSK-00932,2025-11-03,2025-11-10,,2025-11-07,Weekly,2025-11-10,2025-11-07,High,Migrate Performance Profiling #83,Finance & Compliance,Yes,7,0,0,0,,-3,4,0,Early
+4169,TSK-01247,2025-11-03,2025-11-17,2025-11-24,2025-11-24,,2025-11-24,2025-11-24,High,Optimize Auth Service #71,Operations,No,14,1,1,7,Dependency Block,0,21,0,On Time
+4170,TSK-03163,2025-11-03,2025-11-07,,2025-11-05,Daily,2025-11-07,2025-11-05,Medium,Migrate Dashboard UI #62,Quality Assurance,Yes,4,0,0,0,,-2,2,0,Early
+4171,TSK-03268,2025-11-03,2025-11-12,,2025-11-12,Daily,2025-11-12,2025-11-12,Low,Migrate API Gateway #44,DevOps & Infrastructure,Yes,9,0,0,0,,0,9,0,On Time
+4172,TSK-03559,2025-11-03,2025-11-12,,2025-11-13,Weekly,2025-11-12,2025-11-13,Low,Refactor Billing Pipeline #11,Product Design,Yes,9,0,0,0,,1,10,1,Delayed
+4173,TSK-03788,2025-11-03,2025-11-21,2025-11-30,2025-12-03,,2025-11-30,2025-12-03,Medium,Automate Security Patch #88,Product Design,No,18,1,1,9,Technical Roadblock,3,30,1,Delayed
+4174,TSK-03837,2025-11-03,2025-11-10,,2025-11-10,Weekly,2025-11-10,2025-11-10,Low,Design API Gateway #35,Software Engineering,Yes,7,0,0,0,,0,7,0,On Time
+4175,TSK-03901,2025-11-03,2025-11-07,,2025-11-03,Daily,2025-11-07,2025-11-03,High,Optimize API Gateway #51,Product Design,Yes,4,0,0,0,,-4,1,0,Early
+4176,TSK-04219,2025-11-03,2025-11-11,,2025-11-13,,2025-11-11,2025-11-13,Low,Review Dashboard UI #49,Finance & Compliance,No,8,0,0,0,,2,10,1,Delayed
+4177,TSK-04255,2025-11-03,2025-11-12,,2025-11-11,Bi-weekly,2025-11-12,2025-11-11,Medium,Optimize Auth Service #73,Quality Assurance,Yes,9,0,0,0,,-1,8,0,Early
+4178,TSK-04770,2025-11-03,2025-11-12,,2025-11-11,Monthly,2025-11-12,2025-11-11,High,Optimize Database Indexing #58,Product Design,Yes,9,0,0,0,,-1,8,0,Early
+4179,TSK-04825,2025-11-03,2025-11-17,,2025-11-19,Bi-weekly,2025-11-17,2025-11-19,Low,Implement Performance Profiling #85,Data Engineering & AI,Yes,14,0,0,0,,2,16,1,Delayed
+4180,TSK-04934,2025-11-03,2025-11-12,,2025-11-13,Bi-weekly,2025-11-12,2025-11-13,Low,Migrate Cloud Storage Cluster #13,DevOps & Infrastructure,Yes,9,0,0,0,,1,10,1,Delayed
+4181,TSK-00019,2025-11-04,2025-11-20,2025-11-29,2025-12-02,,2025-11-29,2025-12-02,Low,Migrate Dashboard UI #30,Product Design,No,16,1,1,9,Resource Reallocation,3,28,1,Delayed
+4182,TSK-00453,2025-11-04,2025-11-14,2025-11-17,2025-11-17,,2025-11-17,2025-11-17,Urgent,Deploy User Onboarding Flow #96,Finance & Compliance,No,10,1,1,3,Client Feedback Delay,0,13,0,On Time
+4183,TSK-00508,2025-11-04,2025-11-08,,2025-11-06,Weekly,2025-11-08,2025-11-06,High,Deploy Quarterly Audit Report #56,Quality Assurance,Yes,4,0,0,0,,-2,2,0,Early
+4184,TSK-00812,2025-11-04,2025-11-13,2025-11-18,2025-11-17,Bi-weekly,2025-11-18,2025-11-17,Medium,Analyze User Onboarding Flow #18,Finance & Compliance,Yes,9,1,1,5,Technical Roadblock,-1,13,0,Early
+4185,TSK-01062,2025-11-04,2025-11-11,,2025-11-09,Weekly,2025-11-11,2025-11-09,Medium,Automate Performance Profiling #50,Data Engineering & AI,Yes,7,0,0,0,,-2,5,0,Early
+4186,TSK-01081,2025-11-04,2025-11-17,,2025-11-17,Bi-weekly,2025-11-17,2025-11-17,Low,Optimize API Gateway #26,Product Design,Yes,13,0,0,0,,0,13,0,On Time
+4187,TSK-01132,2025-11-04,2025-11-13,2025-11-18,2025-11-18,,2025-11-18,2025-11-18,High,Review Performance Profiling #90,Finance & Compliance,No,9,1,1,5,Resource Reallocation,0,14,0,On Time
+4188,TSK-01171,2025-11-04,2025-11-12,,2025-11-11,Weekly,2025-11-12,2025-11-11,Medium,Optimize API Gateway #75,DevOps & Infrastructure,Yes,8,0,0,0,,-1,7,0,Early
+4189,TSK-01353,2025-11-04,2025-11-11,,2025-11-12,Weekly,2025-11-11,2025-11-12,Low,Deploy API Gateway #42,Finance & Compliance,Yes,7,0,0,0,,1,8,1,Delayed
+4190,TSK-01428,2025-11-04,2025-11-16,2025-11-20,2025-11-19,Bi-weekly,2025-11-20,2025-11-19,Medium,Audit User Onboarding Flow #76,DevOps & Infrastructure,Yes,12,1,1,4,Scope Expansion,-1,15,0,Early
+4191,TSK-01515,2025-11-04,2025-11-23,,2025-11-26,,2025-11-23,2025-11-26,Low,Optimize Dashboard UI #47,Product Design,No,19,0,0,0,,3,22,1,Delayed
+4192,TSK-01819,2025-11-04,2025-11-19,2025-11-28,2025-11-28,,2025-11-28,2025-11-28,High,Migrate Dashboard UI #90,Data Engineering & AI,No,15,1,2,9,Scope Expansion,0,24,0,On Time
+4193,TSK-02120,2025-11-04,2025-11-13,,2025-11-13,Monthly,2025-11-13,2025-11-13,Medium,Refactor User Onboarding Flow #57,Software Engineering,Yes,9,0,0,0,,0,9,0,On Time
+4194,TSK-02785,2025-11-04,2025-11-08,,2025-11-04,Weekly,2025-11-08,2025-11-04,Urgent,Implement API Gateway #57,Software Engineering,Yes,4,0,0,0,,-4,1,0,Early
+4195,TSK-03138,2025-11-04,2025-11-09,,2025-11-09,Weekly,2025-11-09,2025-11-09,Medium,Review Performance Profiling #43,Operations,Yes,5,0,0,0,,0,5,0,On Time
+4196,TSK-03157,2025-11-04,2025-11-11,,2025-11-10,Bi-weekly,2025-11-11,2025-11-10,Medium,Audit Billing Pipeline #46,Data Engineering & AI,Yes,7,0,0,0,,-1,6,0,Early
+4197,TSK-03494,2025-11-04,2025-11-22,2025-12-01,2025-12-01,,2025-12-01,2025-12-01,Medium,Implement Billing Pipeline #17,Finance & Compliance,No,18,1,2,9,Client Feedback Delay,0,27,0,On Time
+4198,TSK-03891,2025-11-04,2025-11-09,,2025-11-07,Bi-weekly,2025-11-09,2025-11-07,Urgent,Audit Cloud Storage Cluster #87,DevOps & Infrastructure,Yes,5,0,0,0,,-2,3,0,Early
+4199,TSK-04260,2025-11-04,2025-11-10,,2025-11-08,,2025-11-10,2025-11-08,Urgent,Audit Performance Profiling #12,Marketing & Content,No,6,0,0,0,,-2,4,0,Early
+4200,TSK-04465,2025-11-04,2025-11-12,,2025-11-12,,2025-11-12,2025-11-12,Medium,Audit API Gateway #23,Finance & Compliance,No,8,0,0,0,,0,8,0,On Time
+4201,TSK-00326,2025-11-05,2025-11-17,,2025-11-18,,2025-11-17,2025-11-18,Medium,Design Security Patch #64,Finance & Compliance,No,12,0,0,0,,1,13,1,Delayed
+4202,TSK-00373,2025-11-05,2025-11-09,,2025-11-06,Weekly,2025-11-09,2025-11-06,Urgent,Refactor Performance Profiling #18,Marketing & Content,Yes,4,0,0,0,,-3,1,0,Early
+4203,TSK-00542,2025-11-05,2025-11-22,,2025-11-24,,2025-11-22,2025-11-24,Medium,Deploy API Gateway #47,Finance & Compliance,No,17,0,0,0,,2,19,1,Delayed
+4204,TSK-00638,2025-11-05,2025-11-08,,2025-11-05,Daily,2025-11-08,2025-11-05,High,Refactor Dashboard UI #18,Finance & Compliance,Yes,3,0,0,0,,-3,1,0,Early
+4205,TSK-00661,2025-11-05,2025-11-13,,2025-11-12,Weekly,2025-11-13,2025-11-12,Medium,Migrate Security Patch #16,Data Engineering & AI,Yes,8,0,0,0,,-1,7,0,Early
+4206,TSK-00904,2025-11-05,2025-11-12,,2025-11-11,Weekly,2025-11-12,2025-11-11,High,Implement Quarterly Audit Report #66,Software Engineering,Yes,7,0,0,0,,-1,6,0,Early
+4207,TSK-01101,2025-11-05,2025-11-16,,2025-11-16,,2025-11-16,2025-11-16,Medium,Deploy User Onboarding Flow #16,Finance & Compliance,No,11,0,0,0,,0,11,0,On Time
+4208,TSK-01375,2025-11-05,2025-11-26,2025-12-07,2025-12-10,,2025-12-07,2025-12-10,Low,Implement Cloud Storage Cluster #44,Marketing & Content,No,21,1,1,11,Client Feedback Delay,3,35,1,Delayed
+4209,TSK-01631,2025-11-05,2025-11-12,,2025-11-12,,2025-11-12,2025-11-12,Urgent,Refactor User Onboarding Flow #65,Quality Assurance,No,7,0,0,0,,0,7,0,On Time
+4210,TSK-02895,2025-11-05,2025-11-11,,2025-11-11,,2025-11-11,2025-11-11,High,Analyze Performance Profiling #36,DevOps & Infrastructure,No,6,0,0,0,,0,6,0,On Time
+4211,TSK-03156,2025-11-05,2025-11-14,,2025-11-13,,2025-11-14,2025-11-13,High,Migrate Performance Profiling #47,Marketing & Content,No,9,0,0,0,,-1,8,0,Early
+4212,TSK-03654,2025-11-05,2025-11-20,2025-11-27,2025-11-27,,2025-11-27,2025-11-27,High,Implement Cloud Storage Cluster #71,DevOps & Infrastructure,No,15,1,1,7,Resource Reallocation,0,22,0,On Time
+4213,TSK-04028,2025-11-05,2025-11-11,,2025-11-10,,2025-11-11,2025-11-10,Medium,Refactor Billing Pipeline #13,DevOps & Infrastructure,No,6,0,0,0,,-1,5,0,Early
+4214,TSK-04059,2025-11-05,2025-11-11,2025-11-14,2025-11-13,,2025-11-14,2025-11-13,Medium,Analyze Database Indexing #44,Data Engineering & AI,No,6,1,1,3,Resource Reallocation,-1,8,0,Early
+4215,TSK-04107,2025-11-05,2025-11-18,,2025-11-20,,2025-11-18,2025-11-20,Medium,Refactor Quarterly Audit Report #36,Finance & Compliance,No,13,0,0,0,,2,15,1,Delayed
+4216,TSK-04221,2025-11-05,2025-11-17,,2025-11-20,,2025-11-17,2025-11-20,Low,Refactor Auth Service #20,Product Design,No,12,0,0,0,,3,15,1,Delayed
+4217,TSK-04364,2025-11-05,2025-11-19,,2025-11-20,,2025-11-19,2025-11-20,High,Automate Quarterly Audit Report #78,DevOps & Infrastructure,No,14,0,0,0,,1,15,1,Delayed
+4218,TSK-04443,2025-11-05,2025-11-12,,2025-11-14,,2025-11-12,2025-11-14,Low,Audit API Gateway #96,Quality Assurance,No,7,0,0,0,,2,9,1,Delayed
+4219,TSK-04581,2025-11-05,2025-11-10,,2025-11-08,Monthly,2025-11-10,2025-11-08,High,Refactor Quarterly Audit Report #47,Software Engineering,Yes,5,0,0,0,,-2,3,0,Early
+4220,TSK-04589,2025-11-05,2025-11-17,2025-11-21,2025-11-21,,2025-11-21,2025-11-21,High,Design Dashboard UI #43,Product Design,No,12,1,1,4,Dependency Block,0,16,0,On Time
+4221,TSK-04849,2025-11-05,2025-11-14,,2025-11-13,,2025-11-14,2025-11-13,Urgent,Audit Security Patch #97,Data Engineering & AI,No,9,0,0,0,,-1,8,0,Early
+4222,TSK-04927,2025-11-05,2025-11-09,,2025-11-08,Daily,2025-11-09,2025-11-08,Medium,Review Database Indexing #81,Finance & Compliance,Yes,4,0,0,0,,-1,3,0,Early
+4223,TSK-00138,2025-11-06,2025-11-12,,2025-11-14,,2025-11-12,2025-11-14,Low,Analyze Performance Profiling #19,DevOps & Infrastructure,No,6,0,0,0,,2,8,1,Delayed
+4224,TSK-00747,2025-11-06,2025-11-12,,2025-11-10,Weekly,2025-11-12,2025-11-10,High,Review Billing Pipeline #93,DevOps & Infrastructure,Yes,6,0,0,0,,-2,4,0,Early
+4225,TSK-01072,2025-11-06,2025-11-16,2025-11-19,2025-11-19,,2025-11-19,2025-11-19,High,Design Auth Service #31,Marketing & Content,No,10,1,1,3,Technical Roadblock,0,13,0,On Time
+4226,TSK-01366,2025-11-06,2025-11-19,,2025-11-19,,2025-11-19,2025-11-19,Medium,Design Billing Pipeline #76,Marketing & Content,No,13,0,0,0,,0,13,0,On Time
+4227,TSK-01407,2025-11-06,2025-11-11,2025-11-14,2025-11-12,,2025-11-14,2025-11-12,High,Refactor Auth Service #96,DevOps & Infrastructure,No,5,1,2,3,Client Feedback Delay,-2,6,0,Early
+4228,TSK-01839,2025-11-06,2025-11-14,,2025-11-12,Monthly,2025-11-14,2025-11-12,High,Analyze Auth Service #22,Data Engineering & AI,Yes,8,0,0,0,,-2,6,0,Early
+4229,TSK-02113,2025-11-06,2025-11-11,,2025-11-09,Daily,2025-11-11,2025-11-09,Medium,Audit Performance Profiling #19,Operations,Yes,5,0,0,0,,-2,3,0,Early
+4230,TSK-02324,2025-11-06,2025-11-18,,2025-11-18,,2025-11-18,2025-11-18,High,Design User Onboarding Flow #51,Data Engineering & AI,No,12,0,0,0,,0,12,0,On Time
+4231,TSK-02502,2025-11-06,2025-11-17,,2025-11-17,,2025-11-17,2025-11-17,High,Refactor Cloud Storage Cluster #72,Operations,No,11,0,0,0,,0,11,0,On Time
+4232,TSK-02703,2025-11-06,2025-11-13,,2025-11-12,Monthly,2025-11-13,2025-11-12,High,Optimize Auth Service #49,DevOps & Infrastructure,Yes,7,0,0,0,,-1,6,0,Early
+4233,TSK-03189,2025-11-06,2025-11-12,,2025-11-10,Weekly,2025-11-12,2025-11-10,Medium,Automate Dashboard UI #22,Quality Assurance,Yes,6,0,0,0,,-2,4,0,Early
+4234,TSK-03453,2025-11-06,2025-11-13,2025-11-17,2025-11-16,Monthly,2025-11-17,2025-11-16,Medium,Design Dashboard UI #18,Quality Assurance,Yes,7,1,1,4,Client Feedback Delay,-1,10,0,Early
+4235,TSK-04393,2025-11-06,2025-11-15,,2025-11-14,Monthly,2025-11-15,2025-11-14,Low,Automate Quarterly Audit Report #32,DevOps & Infrastructure,Yes,9,0,0,0,,-1,8,0,Early
+4236,TSK-04471,2025-11-06,2025-11-18,,2025-11-20,,2025-11-18,2025-11-20,Medium,Implement Billing Pipeline #20,Finance & Compliance,No,12,0,0,0,,2,14,1,Delayed
+4237,TSK-04503,2025-11-06,2025-11-13,,2025-11-13,Bi-weekly,2025-11-13,2025-11-13,Medium,Review Cloud Storage Cluster #23,Product Design,Yes,7,0,0,0,,0,7,0,On Time
+4238,TSK-00692,2025-11-07,2025-11-12,,2025-11-10,Weekly,2025-11-12,2025-11-10,Medium,Automate Cloud Storage Cluster #41,Quality Assurance,Yes,5,0,0,0,,-2,3,0,Early
+4239,TSK-00848,2025-11-07,2025-11-15,,2025-11-15,Bi-weekly,2025-11-15,2025-11-15,Medium,Analyze Performance Profiling #43,Operations,Yes,8,0,0,0,,0,8,0,On Time
+4240,TSK-00888,2025-11-07,2025-11-19,2025-11-23,2025-11-21,Bi-weekly,2025-11-23,2025-11-21,Medium,Refactor Cloud Storage Cluster #28,Software Engineering,Yes,12,1,2,4,Dependency Block,-2,14,0,Early
+4241,TSK-01270,2025-11-07,2025-11-11,,2025-11-09,Daily,2025-11-11,2025-11-09,Medium,Migrate Database Indexing #40,Product Design,Yes,4,0,0,0,,-2,2,0,Early
+4242,TSK-01288,2025-11-07,2025-11-14,,2025-11-11,Daily,2025-11-14,2025-11-11,Medium,Automate Billing Pipeline #58,Operations,Yes,7,0,0,0,,-3,4,0,Early
+4243,TSK-01421,2025-11-07,2025-11-10,,2025-11-07,Weekly,2025-11-10,2025-11-07,Urgent,Optimize API Gateway #66,Operations,Yes,3,0,0,0,,-3,1,0,Early
+4244,TSK-01503,2025-11-07,2025-11-24,2025-11-30,2025-11-30,,2025-11-30,2025-11-30,Medium,Optimize Cloud Storage Cluster #83,Quality Assurance,No,17,1,1,6,Scope Expansion,0,23,0,On Time
+4245,TSK-01982,2025-11-07,2025-11-14,,2025-11-12,Monthly,2025-11-14,2025-11-12,High,Refactor User Onboarding Flow #15,Marketing & Content,Yes,7,0,0,0,,-2,5,0,Early
+4246,TSK-02110,2025-11-07,2025-11-19,,2025-11-20,,2025-11-19,2025-11-20,Medium,Deploy Performance Profiling #22,DevOps & Infrastructure,No,12,0,0,0,,1,13,1,Delayed
+4247,TSK-02885,2025-11-07,2025-11-11,,2025-11-07,Weekly,2025-11-11,2025-11-07,High,Design Auth Service #93,Marketing & Content,Yes,4,0,0,0,,-4,1,0,Early
+4248,TSK-03395,2025-11-07,2025-11-16,2025-11-20,2025-11-22,,2025-11-20,2025-11-22,Low,Analyze Performance Profiling #30,Operations,No,9,1,1,4,Resource Reallocation,2,15,1,Delayed
+4249,TSK-03743,2025-11-07,2025-11-14,,2025-11-12,Monthly,2025-11-14,2025-11-12,Medium,Review API Gateway #20,Software Engineering,Yes,7,0,0,0,,-2,5,0,Early
+4250,TSK-04309,2025-11-07,2025-11-19,,2025-11-19,,2025-11-19,2025-11-19,High,Design Security Patch #31,DevOps & Infrastructure,No,12,0,0,0,,0,12,0,On Time
+4251,TSK-04360,2025-11-07,2025-11-13,2025-11-16,2025-11-14,,2025-11-16,2025-11-14,Urgent,Deploy Performance Profiling #40,Marketing & Content,No,6,1,2,3,Dependency Block,-2,7,0,Early
+4252,TSK-04808,2025-11-07,2025-11-12,,2025-11-10,Weekly,2025-11-12,2025-11-10,Urgent,Implement Performance Profiling #39,DevOps & Infrastructure,Yes,5,0,0,0,,-2,3,0,Early
+4253,TSK-04838,2025-11-07,2025-11-18,2025-11-23,2025-11-23,,2025-11-23,2025-11-23,High,Refactor Dashboard UI #72,Data Engineering & AI,No,11,1,2,5,Scope Expansion,0,16,0,On Time
+4254,TSK-04867,2025-11-07,2025-11-19,,2025-11-19,,2025-11-19,2025-11-19,High,Audit Billing Pipeline #43,Marketing & Content,No,12,0,0,0,,0,12,0,On Time
+4255,TSK-04905,2025-11-07,2025-11-11,,2025-11-09,Weekly,2025-11-11,2025-11-09,Medium,Automate User Onboarding Flow #28,Finance & Compliance,Yes,4,0,0,0,,-2,2,0,Early
+4256,TSK-00342,2025-11-09,2025-11-14,,2025-11-12,Weekly,2025-11-14,2025-11-12,Medium,Design User Onboarding Flow #37,Software Engineering,Yes,5,0,0,0,,-2,3,0,Early
+4257,TSK-01963,2025-11-09,2025-11-18,,2025-11-19,Monthly,2025-11-18,2025-11-19,Low,Refactor Auth Service #61,Quality Assurance,Yes,9,0,0,0,,1,10,1,Delayed
+4258,TSK-00041,2025-11-10,2025-11-22,,2025-11-23,,2025-11-22,2025-11-23,Medium,Implement Dashboard UI #82,DevOps & Infrastructure,No,12,0,0,0,,1,13,1,Delayed
+4259,TSK-00190,2025-11-10,2025-11-26,,2025-11-28,,2025-11-26,2025-11-28,Medium,Migrate API Gateway #34,Data Engineering & AI,No,16,0,0,0,,2,18,1,Delayed
+4260,TSK-00576,2025-11-10,2025-11-17,,2025-11-18,Daily,2025-11-17,2025-11-18,Low,Migrate Security Patch #19,Operations,Yes,7,0,0,0,,1,8,1,Delayed
+4261,TSK-00709,2025-11-10,2025-11-22,,2025-11-22,,2025-11-22,2025-11-22,Medium,Implement Performance Profiling #23,Marketing & Content,No,12,0,0,0,,0,12,0,On Time
+4262,TSK-00789,2025-11-10,2025-11-24,2025-11-30,2025-12-02,,2025-11-30,2025-12-02,Medium,Implement Database Indexing #36,Quality Assurance,No,14,1,2,6,Technical Roadblock,2,22,1,Delayed
+4263,TSK-01236,2025-11-10,2025-11-15,2025-11-17,2025-11-17,Weekly,2025-11-17,2025-11-17,Low,Deploy Quarterly Audit Report #61,Finance & Compliance,Yes,5,1,2,2,Dependency Block,0,7,0,On Time
+4264,TSK-01451,2025-11-10,2025-11-29,,2025-12-02,,2025-11-29,2025-12-02,Low,Refactor Database Indexing #98,DevOps & Infrastructure,No,19,0,0,0,,3,22,1,Delayed
+4265,TSK-01523,2025-11-10,2025-11-15,2025-11-17,2025-11-15,,2025-11-17,2025-11-15,High,Deploy Quarterly Audit Report #82,Marketing & Content,No,5,1,1,2,Resource Reallocation,-2,5,0,Early
+4266,TSK-01570,2025-11-10,2025-11-19,,2025-11-20,Daily,2025-11-19,2025-11-20,Low,Analyze User Onboarding Flow #69,Data Engineering & AI,Yes,9,0,0,0,,1,10,1,Delayed
+4267,TSK-01745,2025-11-10,2025-11-27,2025-12-05,2025-12-07,,2025-12-05,2025-12-07,Medium,Migrate Security Patch #16,Software Engineering,No,17,1,1,8,Client Feedback Delay,2,27,1,Delayed
+4268,TSK-01871,2025-11-10,2025-11-18,2025-11-22,2025-11-21,,2025-11-22,2025-11-21,Medium,Automate Auth Service #32,Data Engineering & AI,No,8,1,1,4,Client Feedback Delay,-1,11,0,Early
+4269,TSK-02312,2025-11-10,2025-11-27,2025-12-02,2025-12-04,,2025-12-02,2025-12-04,Medium,Analyze Dashboard UI #10,Operations,No,17,1,1,5,Client Feedback Delay,2,24,1,Delayed
+4270,TSK-02428,2025-11-10,2025-11-16,,2025-11-14,Weekly,2025-11-16,2025-11-14,Medium,Review Cloud Storage Cluster #17,Finance & Compliance,Yes,6,0,0,0,,-2,4,0,Early
+4271,TSK-02495,2025-11-10,2025-11-24,2025-11-29,2025-12-01,,2025-11-29,2025-12-01,Low,Implement User Onboarding Flow #67,Product Design,No,14,1,1,5,Resource Reallocation,2,21,1,Delayed
+4272,TSK-02581,2025-11-10,2025-11-16,,2025-11-15,Daily,2025-11-16,2025-11-15,Medium,Refactor Quarterly Audit Report #14,Data Engineering & AI,Yes,6,0,0,0,,-1,5,0,Early
+4273,TSK-02651,2025-11-10,2025-11-15,,2025-11-11,Weekly,2025-11-15,2025-11-11,Urgent,Audit Auth Service #39,Software Engineering,Yes,5,0,0,0,,-4,1,0,Early
+4274,TSK-02787,2025-11-10,2025-11-20,,2025-11-20,,2025-11-20,2025-11-20,Medium,Audit User Onboarding Flow #60,Finance & Compliance,No,10,0,0,0,,0,10,0,On Time
+4275,TSK-02860,2025-11-10,2025-11-26,2025-12-05,2025-12-08,,2025-12-05,2025-12-08,Low,Optimize Quarterly Audit Report #44,Marketing & Content,No,16,1,1,9,Client Feedback Delay,3,28,1,Delayed
+4276,TSK-03323,2025-11-10,2025-11-17,,2025-11-17,Monthly,2025-11-17,2025-11-17,Medium,Audit Cloud Storage Cluster #32,Software Engineering,Yes,7,0,0,0,,0,7,0,On Time
+4277,TSK-03340,2025-11-10,2025-11-22,,2025-11-22,,2025-11-22,2025-11-22,High,Migrate Security Patch #24,Marketing & Content,No,12,0,0,0,,0,12,0,On Time
+4278,TSK-04327,2025-11-10,2025-11-16,,2025-11-15,Daily,2025-11-16,2025-11-15,Medium,Design Auth Service #62,DevOps & Infrastructure,Yes,6,0,0,0,,-1,5,0,Early
+4279,TSK-04420,2025-11-10,2025-11-15,,2025-11-13,Daily,2025-11-15,2025-11-13,Medium,Analyze Performance Profiling #76,Operations,Yes,5,0,0,0,,-2,3,0,Early
+4280,TSK-04554,2025-11-10,2025-11-23,2025-11-29,2025-11-30,,2025-11-29,2025-11-30,Medium,Optimize Database Indexing #20,Software Engineering,No,13,1,1,6,Technical Roadblock,1,20,1,Delayed
+4281,TSK-00057,2025-11-11,2025-11-19,,2025-11-16,,2025-11-19,2025-11-16,Urgent,Review Performance Profiling #16,Finance & Compliance,No,8,0,0,0,,-3,5,0,Early
+4282,TSK-00072,2025-11-11,2025-11-18,,2025-11-18,Bi-weekly,2025-11-18,2025-11-18,Medium,Migrate Billing Pipeline #33,Software Engineering,Yes,7,0,0,0,,0,7,0,On Time
+4283,TSK-00963,2025-11-11,2025-11-16,,2025-11-13,Daily,2025-11-16,2025-11-13,High,Automate User Onboarding Flow #60,Marketing & Content,Yes,5,0,0,0,,-3,2,0,Early
+4284,TSK-01328,2025-11-11,2025-11-18,,2025-11-16,Weekly,2025-11-18,2025-11-16,Medium,Automate Auth Service #39,Product Design,Yes,7,0,0,0,,-2,5,0,Early
+4285,TSK-01565,2025-11-11,2025-11-19,2025-11-23,2025-11-22,,2025-11-23,2025-11-22,High,Automate Auth Service #18,Operations,No,8,1,1,4,Technical Roadblock,-1,11,0,Early
+4286,TSK-02527,2025-11-11,2025-11-28,,2025-11-29,,2025-11-28,2025-11-29,Medium,Automate Cloud Storage Cluster #26,Finance & Compliance,No,17,0,0,0,,1,18,1,Delayed
+4287,TSK-02579,2025-11-11,2025-11-24,2025-12-01,2025-12-02,,2025-12-01,2025-12-02,Medium,Migrate Cloud Storage Cluster #33,Data Engineering & AI,No,13,1,1,7,Dependency Block,1,21,1,Delayed
+4288,TSK-03082,2025-11-11,2025-11-20,,2025-11-20,,2025-11-20,2025-11-20,High,Deploy Billing Pipeline #19,DevOps & Infrastructure,No,9,0,0,0,,0,9,0,On Time
+4289,TSK-03257,2025-11-11,2025-11-17,,2025-11-15,Weekly,2025-11-17,2025-11-15,High,Analyze Auth Service #83,Quality Assurance,Yes,6,0,0,0,,-2,4,0,Early
+4290,TSK-03465,2025-11-11,2025-11-29,,2025-12-02,,2025-11-29,2025-12-02,Medium,Migrate Database Indexing #92,Operations,No,18,0,0,0,,3,21,1,Delayed
+4291,TSK-03992,2025-11-11,2025-11-28,2025-12-05,2025-12-08,,2025-12-05,2025-12-08,Medium,Review Security Patch #94,Data Engineering & AI,No,17,1,1,7,Technical Roadblock,3,27,1,Delayed
+4292,TSK-04321,2025-11-11,2025-11-27,2025-12-04,2025-12-08,,2025-12-04,2025-12-08,Low,Review Cloud Storage Cluster #34,Data Engineering & AI,No,16,1,1,7,Scope Expansion,4,27,1,Delayed
+4293,TSK-04362,2025-11-11,2025-11-16,2025-11-19,2025-11-16,,2025-11-19,2025-11-16,High,Design Billing Pipeline #82,Software Engineering,No,5,1,1,3,Scope Expansion,-3,5,0,Early
+4294,TSK-04781,2025-11-11,2025-11-23,,2025-11-24,,2025-11-23,2025-11-24,Medium,Review Billing Pipeline #56,Software Engineering,No,12,0,0,0,,1,13,1,Delayed
+4295,TSK-00432,2025-11-12,2025-11-19,,2025-11-17,Daily,2025-11-19,2025-11-17,Medium,Deploy Database Indexing #12,Finance & Compliance,Yes,7,0,0,0,,-2,5,0,Early
+4296,TSK-00823,2025-11-12,2025-11-21,,2025-11-22,,2025-11-21,2025-11-22,Medium,Design User Onboarding Flow #96,Marketing & Content,No,9,0,0,0,,1,10,1,Delayed
+4297,TSK-01246,2025-11-12,2025-11-25,,2025-11-25,,2025-11-25,2025-11-25,Urgent,Deploy Performance Profiling #97,DevOps & Infrastructure,No,13,0,0,0,,0,13,0,On Time
+4298,TSK-01671,2025-11-12,2025-11-19,2025-11-22,2025-11-20,Bi-weekly,2025-11-22,2025-11-20,Medium,Automate Dashboard UI #27,Data Engineering & AI,Yes,7,1,1,3,Client Feedback Delay,-2,8,0,Early
+4299,TSK-02042,2025-11-12,2025-11-22,,2025-11-22,Bi-weekly,2025-11-22,2025-11-22,Medium,Automate API Gateway #93,DevOps & Infrastructure,Yes,10,0,0,0,,0,10,0,On Time
+4300,TSK-02058,2025-11-12,2025-11-16,,2025-11-13,Daily,2025-11-16,2025-11-13,Medium,Analyze Dashboard UI #70,Product Design,Yes,4,0,0,0,,-3,1,0,Early
+4301,TSK-02193,2025-11-12,2025-11-28,,2025-12-01,,2025-11-28,2025-12-01,Low,Design Cloud Storage Cluster #26,Product Design,No,16,0,0,0,,3,19,1,Delayed
+4302,TSK-02537,2025-11-12,2025-11-18,,2025-11-18,,2025-11-18,2025-11-18,Medium,Design Database Indexing #80,Software Engineering,No,6,0,0,0,,0,6,0,On Time
+4303,TSK-02710,2025-11-12,2025-11-18,2025-11-21,2025-11-19,Daily,2025-11-21,2025-11-19,Low,Design Security Patch #62,Product Design,Yes,6,1,1,3,Resource Reallocation,-2,7,0,Early
+4304,TSK-03348,2025-11-12,2025-11-21,,2025-11-21,,2025-11-21,2025-11-21,Medium,Implement User Onboarding Flow #44,Quality Assurance,No,9,0,0,0,,0,9,0,On Time
+4305,TSK-03479,2025-11-12,2025-11-17,,2025-11-15,,2025-11-17,2025-11-15,High,Optimize Quarterly Audit Report #44,Operations,No,5,0,0,0,,-2,3,0,Early
+4306,TSK-03704,2025-11-12,2025-11-16,,2025-11-15,Weekly,2025-11-16,2025-11-15,Medium,Deploy Dashboard UI #56,Data Engineering & AI,Yes,4,0,0,0,,-1,3,0,Early
+4307,TSK-04400,2025-11-12,2025-11-21,2025-11-24,2025-11-22,,2025-11-24,2025-11-22,Urgent,Implement User Onboarding Flow #33,Product Design,No,9,1,1,3,Technical Roadblock,-2,10,0,Early
+4308,TSK-04440,2025-11-12,2025-11-17,,2025-11-15,,2025-11-17,2025-11-15,Urgent,Migrate Performance Profiling #73,Product Design,No,5,0,0,0,,-2,3,0,Early
+4309,TSK-04749,2025-11-12,2025-11-23,,2025-11-23,Monthly,2025-11-23,2025-11-23,Medium,Implement Cloud Storage Cluster #35,DevOps & Infrastructure,Yes,11,0,0,0,,0,11,0,On Time
+4310,TSK-04782,2025-11-12,2025-11-20,,2025-11-21,,2025-11-20,2025-11-21,Medium,Automate Dashboard UI #81,Product Design,No,8,0,0,0,,1,9,1,Delayed
+4311,TSK-04958,2025-11-12,2025-11-16,,2025-11-13,Daily,2025-11-16,2025-11-13,High,Review Security Patch #99,DevOps & Infrastructure,Yes,4,0,0,0,,-3,1,0,Early
+4312,TSK-00025,2025-11-13,2025-11-25,,2025-11-25,,2025-11-25,2025-11-25,High,Refactor Database Indexing #27,Operations,No,12,0,0,0,,0,12,0,On Time
+4313,TSK-00237,2025-11-13,2025-11-17,,2025-11-15,Daily,2025-11-17,2025-11-15,Medium,Design Performance Profiling #25,DevOps & Infrastructure,Yes,4,0,0,0,,-2,2,0,Early
+4314,TSK-00354,2025-11-13,2025-11-19,2025-11-22,2025-11-19,Weekly,2025-11-22,2025-11-19,High,Design Auth Service #73,Marketing & Content,Yes,6,1,1,3,Scope Expansion,-3,6,0,Early
+4315,TSK-00646,2025-11-13,2025-11-20,,2025-11-19,Weekly,2025-11-20,2025-11-19,Medium,Deploy Database Indexing #60,Quality Assurance,Yes,7,0,0,0,,-1,6,0,Early
+4316,TSK-00727,2025-11-13,2025-11-21,2025-11-25,2025-11-22,Weekly,2025-11-25,2025-11-22,Medium,Optimize Billing Pipeline #54,Finance & Compliance,Yes,8,1,2,4,Dependency Block,-3,9,0,Early
+4317,TSK-00728,2025-11-13,2025-11-19,,2025-11-19,Daily,2025-11-19,2025-11-19,Low,Automate Cloud Storage Cluster #32,Marketing & Content,Yes,6,0,0,0,,0,6,0,On Time
+4318,TSK-01063,2025-11-13,2025-11-20,,2025-11-19,Bi-weekly,2025-11-20,2025-11-19,High,Automate Auth Service #23,Data Engineering & AI,Yes,7,0,0,0,,-1,6,0,Early
+4319,TSK-01339,2025-11-13,2025-11-23,,2025-11-23,Monthly,2025-11-23,2025-11-23,Medium,Deploy API Gateway #90,Quality Assurance,Yes,10,0,0,0,,0,10,0,On Time
+4320,TSK-01778,2025-11-13,2025-11-18,,2025-11-18,,2025-11-18,2025-11-18,Medium,Migrate API Gateway #78,Operations,No,5,0,0,0,,0,5,0,On Time
+4321,TSK-02006,2025-11-13,2025-12-04,2025-12-16,2025-12-19,,2025-12-16,2025-12-19,Low,Optimize Auth Service #52,Quality Assurance,No,21,1,1,12,Technical Roadblock,3,36,1,Delayed
+4322,TSK-02040,2025-11-13,2025-11-21,,2025-11-20,Weekly,2025-11-21,2025-11-20,Low,Refactor Auth Service #34,Product Design,Yes,8,0,0,0,,-1,7,0,Early
+4323,TSK-02275,2025-11-13,2025-11-21,,2025-11-21,Monthly,2025-11-21,2025-11-21,Medium,Review Auth Service #32,Quality Assurance,Yes,8,0,0,0,,0,8,0,On Time
+4324,TSK-02379,2025-11-13,2025-11-23,,2025-11-23,,2025-11-23,2025-11-23,Medium,Review API Gateway #87,DevOps & Infrastructure,No,10,0,0,0,,0,10,0,On Time
+4325,TSK-02441,2025-11-13,2025-11-22,2025-11-25,2025-11-24,Bi-weekly,2025-11-25,2025-11-24,Medium,Migrate Performance Profiling #31,Quality Assurance,Yes,9,1,1,3,Resource Reallocation,-1,11,0,Early
+4326,TSK-03108,2025-11-13,2025-11-30,,2025-12-03,,2025-11-30,2025-12-03,Low,Audit API Gateway #68,Operations,No,17,0,0,0,,3,20,1,Delayed
+4327,TSK-03336,2025-11-13,2025-11-22,,2025-11-22,,2025-11-22,2025-11-22,High,Implement Performance Profiling #93,Operations,No,9,0,0,0,,0,9,0,On Time
+4328,TSK-03511,2025-11-13,2025-11-17,,2025-11-14,Daily,2025-11-17,2025-11-14,Medium,Analyze Cloud Storage Cluster #52,Operations,Yes,4,0,0,0,,-3,1,0,Early
+4329,TSK-03616,2025-11-13,2025-11-19,,2025-11-16,Bi-weekly,2025-11-19,2025-11-16,Urgent,Review Auth Service #91,Finance & Compliance,Yes,6,0,0,0,,-3,3,0,Early
+4330,TSK-03710,2025-11-13,2025-11-25,2025-11-30,2025-11-29,Monthly,2025-11-30,2025-11-29,Medium,Refactor Performance Profiling #35,Marketing & Content,Yes,12,1,1,5,Dependency Block,-1,16,0,Early
+4331,TSK-03906,2025-11-13,2025-11-27,,2025-12-01,,2025-11-27,2025-12-01,Low,Optimize Auth Service #92,Marketing & Content,No,14,0,0,0,,4,18,1,Delayed
+4332,TSK-03997,2025-11-13,2025-11-21,,2025-11-20,Monthly,2025-11-21,2025-11-20,Medium,Implement Performance Profiling #50,Operations,Yes,8,0,0,0,,-1,7,0,Early
+4333,TSK-04217,2025-11-13,2025-11-24,2025-11-30,2025-11-30,,2025-11-30,2025-11-30,High,Refactor Performance Profiling #67,Marketing & Content,No,11,1,2,6,Resource Reallocation,0,17,0,On Time
+4334,TSK-04254,2025-11-13,2025-11-26,2025-12-04,2025-12-05,,2025-12-04,2025-12-05,High,Implement User Onboarding Flow #91,Finance & Compliance,No,13,1,1,8,Technical Roadblock,1,22,1,Delayed
+4335,TSK-04379,2025-11-13,2025-11-17,,2025-11-16,Weekly,2025-11-17,2025-11-16,Medium,Analyze Dashboard UI #32,Software Engineering,Yes,4,0,0,0,,-1,3,0,Early
+4336,TSK-00034,2025-11-14,2025-11-19,,2025-11-18,,2025-11-19,2025-11-18,High,Design Database Indexing #65,Marketing & Content,No,5,0,0,0,,-1,4,0,Early
+4337,TSK-00073,2025-11-14,2025-11-24,2025-11-27,2025-11-30,,2025-11-27,2025-11-30,Low,Optimize Billing Pipeline #96,Data Engineering & AI,No,10,1,1,3,Technical Roadblock,3,16,1,Delayed
+4338,TSK-00078,2025-11-14,2025-12-01,2025-12-11,2025-12-13,,2025-12-11,2025-12-13,Medium,Audit Database Indexing #60,Marketing & Content,No,17,1,1,10,Scope Expansion,2,29,1,Delayed
+4339,TSK-00383,2025-11-14,2025-11-27,2025-12-02,2025-12-02,,2025-12-02,2025-12-02,Medium,Design User Onboarding Flow #92,Marketing & Content,No,13,1,1,5,Resource Reallocation,0,18,0,On Time
+4340,TSK-00486,2025-11-14,2025-11-26,,2025-11-28,,2025-11-26,2025-11-28,Low,Optimize Auth Service #13,Marketing & Content,No,12,0,0,0,,2,14,1,Delayed
+4341,TSK-00689,2025-11-14,2025-11-20,,2025-11-20,Weekly,2025-11-20,2025-11-20,Medium,Optimize API Gateway #48,Finance & Compliance,Yes,6,0,0,0,,0,6,0,On Time
+4342,TSK-01041,2025-11-14,2025-11-22,,2025-11-21,Weekly,2025-11-22,2025-11-21,Medium,Deploy Security Patch #66,Product Design,Yes,8,0,0,0,,-1,7,0,Early
+4343,TSK-01125,2025-11-14,2025-11-26,,2025-11-27,,2025-11-26,2025-11-27,Medium,Refactor User Onboarding Flow #78,Data Engineering & AI,No,12,0,0,0,,1,13,1,Delayed
+4344,TSK-01223,2025-11-14,2025-11-22,,2025-11-23,,2025-11-22,2025-11-23,High,Design Dashboard UI #75,Product Design,No,8,0,0,0,,1,9,1,Delayed
+4345,TSK-01423,2025-11-14,2025-11-27,,2025-11-29,,2025-11-27,2025-11-29,Medium,Refactor Billing Pipeline #24,Marketing & Content,No,13,0,0,0,,2,15,1,Delayed
+4346,TSK-01446,2025-11-14,2025-11-23,,2025-11-25,Bi-weekly,2025-11-23,2025-11-25,Low,Design Quarterly Audit Report #76,Product Design,Yes,9,0,0,0,,2,11,1,Delayed
+4347,TSK-01635,2025-11-14,2025-11-29,,2025-12-02,,2025-11-29,2025-12-02,Medium,Deploy Database Indexing #44,Quality Assurance,No,15,0,0,0,,3,18,1,Delayed
+4348,TSK-01990,2025-11-14,2025-11-18,,2025-11-15,Daily,2025-11-18,2025-11-15,High,Deploy Performance Profiling #29,Product Design,Yes,4,0,0,0,,-3,1,0,Early
+4349,TSK-02049,2025-11-14,2025-11-21,2025-11-25,2025-11-25,Daily,2025-11-25,2025-11-25,Low,Implement Security Patch #11,Finance & Compliance,Yes,7,1,1,4,Dependency Block,0,11,0,On Time
+4350,TSK-02089,2025-11-14,2025-11-18,,2025-11-16,Weekly,2025-11-18,2025-11-16,Medium,Deploy Quarterly Audit Report #31,Marketing & Content,Yes,4,0,0,0,,-2,2,0,Early
+4351,TSK-02424,2025-11-14,2025-11-29,,2025-12-01,,2025-11-29,2025-12-01,Medium,Migrate Auth Service #58,DevOps & Infrastructure,No,15,0,0,0,,2,17,1,Delayed
+4352,TSK-03375,2025-11-14,2025-11-21,,2025-11-20,Bi-weekly,2025-11-21,2025-11-20,Medium,Automate User Onboarding Flow #11,Finance & Compliance,Yes,7,0,0,0,,-1,6,0,Early
+4353,TSK-03446,2025-11-14,2025-11-21,,2025-11-18,Daily,2025-11-21,2025-11-18,Medium,Audit Security Patch #95,DevOps & Infrastructure,Yes,7,0,0,0,,-3,4,0,Early
+4354,TSK-03597,2025-11-14,2025-11-24,,2025-11-25,Weekly,2025-11-24,2025-11-25,Low,Automate Performance Profiling #51,Finance & Compliance,Yes,10,0,0,0,,1,11,1,Delayed
+4355,TSK-03619,2025-11-14,2025-11-29,2025-12-06,2025-12-07,,2025-12-06,2025-12-07,Medium,Implement Billing Pipeline #72,Data Engineering & AI,No,15,1,1,7,Resource Reallocation,1,23,1,Delayed
+4356,TSK-03742,2025-11-14,2025-11-20,,2025-11-18,Daily,2025-11-20,2025-11-18,Medium,Design Billing Pipeline #39,Operations,Yes,6,0,0,0,,-2,4,0,Early
+4357,TSK-03798,2025-11-14,2025-11-22,2025-11-27,2025-11-26,Weekly,2025-11-27,2025-11-26,Low,Migrate User Onboarding Flow #90,Product Design,Yes,8,1,1,5,Scope Expansion,-1,12,0,Early
+4358,TSK-03826,2025-11-14,2025-11-22,,2025-11-22,,2025-11-22,2025-11-22,Medium,Refactor Cloud Storage Cluster #40,Data Engineering & AI,No,8,0,0,0,,0,8,0,On Time
+4359,TSK-03962,2025-11-14,2025-11-29,,2025-12-01,,2025-11-29,2025-12-01,Medium,Audit Dashboard UI #98,Quality Assurance,No,15,0,0,0,,2,17,1,Delayed
+4360,TSK-04197,2025-11-14,2025-11-22,,2025-11-22,Bi-weekly,2025-11-22,2025-11-22,Medium,Analyze Dashboard UI #72,Data Engineering & AI,Yes,8,0,0,0,,0,8,0,On Time
+4361,TSK-04208,2025-11-14,2025-11-20,,2025-11-18,Daily,2025-11-20,2025-11-18,Medium,Refactor Database Indexing #52,Software Engineering,Yes,6,0,0,0,,-2,4,0,Early
+4362,TSK-04645,2025-11-14,2025-11-19,,2025-11-18,,2025-11-19,2025-11-18,High,Deploy User Onboarding Flow #87,DevOps & Infrastructure,No,5,0,0,0,,-1,4,0,Early
+4363,TSK-04848,2025-11-14,2025-11-23,2025-11-28,2025-11-28,Bi-weekly,2025-11-28,2025-11-28,Low,Analyze Billing Pipeline #79,Software Engineering,Yes,9,1,1,5,Technical Roadblock,0,14,0,On Time
+4364,TSK-00094,2025-11-15,2025-11-27,2025-12-02,2025-12-02,,2025-12-02,2025-12-02,Medium,Design Billing Pipeline #98,Software Engineering,No,12,1,1,5,Resource Reallocation,0,17,0,On Time
+4365,TSK-02742,2025-11-15,2025-11-20,,2025-11-16,Weekly,2025-11-20,2025-11-16,High,Migrate API Gateway #70,Software Engineering,Yes,5,0,0,0,,-4,1,0,Early
+4366,TSK-00691,2025-11-16,2025-11-20,,2025-11-17,Weekly,2025-11-20,2025-11-17,High,Refactor Quarterly Audit Report #50,Marketing & Content,Yes,4,0,0,0,,-3,1,0,Early
+4367,TSK-00752,2025-11-16,2025-11-21,2025-11-24,2025-11-20,Daily,2025-11-24,2025-11-20,Medium,Audit Dashboard UI #17,Product Design,Yes,5,1,1,3,Dependency Block,-4,4,0,Early
+4368,TSK-02828,2025-11-16,2025-11-25,2025-11-30,2025-12-02,,2025-11-30,2025-12-02,Low,Implement User Onboarding Flow #42,Product Design,No,9,1,2,5,Dependency Block,2,16,1,Delayed
+4369,TSK-02918,2025-11-16,2025-11-20,,2025-11-17,Weekly,2025-11-20,2025-11-17,High,Analyze User Onboarding Flow #67,Data Engineering & AI,Yes,4,0,0,0,,-3,1,0,Early
+4370,TSK-03443,2025-11-16,2025-11-29,,2025-11-30,,2025-11-29,2025-11-30,Medium,Audit API Gateway #45,DevOps & Infrastructure,No,13,0,0,0,,1,14,1,Delayed
+4371,TSK-01090,2025-11-17,2025-11-23,,2025-11-20,Daily,2025-11-23,2025-11-20,High,Design Security Patch #81,Marketing & Content,Yes,6,0,0,0,,-3,3,0,Early
+4372,TSK-01311,2025-11-17,2025-11-26,,2025-11-25,,2025-11-26,2025-11-25,High,Analyze API Gateway #48,Finance & Compliance,No,9,0,0,0,,-1,8,0,Early
+4373,TSK-01433,2025-11-17,2025-12-01,2025-12-09,2025-12-10,,2025-12-09,2025-12-10,Medium,Automate Auth Service #18,Software Engineering,No,14,1,1,8,Client Feedback Delay,1,23,1,Delayed
+4374,TSK-01453,2025-11-17,2025-11-27,,2025-11-29,,2025-11-27,2025-11-29,Low,Deploy Billing Pipeline #81,Product Design,No,10,0,0,0,,2,12,1,Delayed
+4375,TSK-01748,2025-11-17,2025-11-25,,2025-11-24,Monthly,2025-11-25,2025-11-24,Medium,Migrate Dashboard UI #27,Data Engineering & AI,Yes,8,0,0,0,,-1,7,0,Early
+4376,TSK-01949,2025-11-17,2025-11-26,,2025-11-26,,2025-11-26,2025-11-26,Medium,Review Billing Pipeline #30,Marketing & Content,No,9,0,0,0,,0,9,0,On Time
+4377,TSK-01998,2025-11-17,2025-11-20,,2025-11-17,Weekly,2025-11-20,2025-11-17,Urgent,Refactor API Gateway #75,Quality Assurance,Yes,3,0,0,0,,-3,1,0,Early
+4378,TSK-02388,2025-11-17,2025-11-25,,2025-11-25,,2025-11-25,2025-11-25,Medium,Review User Onboarding Flow #87,Quality Assurance,No,8,0,0,0,,0,8,0,On Time
+4379,TSK-02439,2025-11-17,2025-11-24,,2025-11-21,Daily,2025-11-24,2025-11-21,Medium,Optimize Dashboard UI #28,Quality Assurance,Yes,7,0,0,0,,-3,4,0,Early
+4380,TSK-02847,2025-11-17,2025-11-21,,2025-11-17,Daily,2025-11-21,2025-11-17,High,Implement User Onboarding Flow #77,Finance & Compliance,Yes,4,0,0,0,,-4,1,0,Early
+4381,TSK-03305,2025-11-17,2025-11-21,,2025-11-22,Weekly,2025-11-21,2025-11-22,Low,Analyze Cloud Storage Cluster #61,Finance & Compliance,Yes,4,0,0,0,,1,5,1,Delayed
+4382,TSK-03564,2025-11-17,2025-11-23,2025-11-27,2025-11-24,Daily,2025-11-27,2025-11-24,High,Refactor Security Patch #94,Quality Assurance,Yes,6,1,1,4,Scope Expansion,-3,7,0,Early
+4383,TSK-03571,2025-11-17,2025-11-26,,2025-11-24,Monthly,2025-11-26,2025-11-24,High,Deploy Performance Profiling #95,Quality Assurance,Yes,9,0,0,0,,-2,7,0,Early
+4384,TSK-03862,2025-11-17,2025-11-28,,2025-11-29,Monthly,2025-11-28,2025-11-29,Low,Implement Performance Profiling #60,DevOps & Infrastructure,Yes,11,0,0,0,,1,12,1,Delayed
+4385,TSK-04601,2025-11-17,2025-11-23,,2025-11-21,Bi-weekly,2025-11-23,2025-11-21,High,Design API Gateway #33,Product Design,Yes,6,0,0,0,,-2,4,0,Early
+4386,TSK-04780,2025-11-17,2025-12-02,2025-12-10,2025-12-12,,2025-12-10,2025-12-12,Medium,Implement API Gateway #71,Product Design,No,15,1,1,8,Technical Roadblock,2,25,1,Delayed
+4387,TSK-00369,2025-11-18,2025-11-26,,2025-11-25,,2025-11-26,2025-11-25,Urgent,Refactor Database Indexing #35,Data Engineering & AI,No,8,0,0,0,,-1,7,0,Early
+4388,TSK-00429,2025-11-18,2025-11-27,,2025-11-27,Bi-weekly,2025-11-27,2025-11-27,Medium,Design User Onboarding Flow #56,Product Design,Yes,9,0,0,0,,0,9,0,On Time
+4389,TSK-01597,2025-11-18,2025-11-30,,2025-12-01,,2025-11-30,2025-12-01,Medium,Implement API Gateway #72,Data Engineering & AI,No,12,0,0,0,,1,13,1,Delayed
+4390,TSK-02149,2025-11-18,2025-11-24,,2025-11-22,Daily,2025-11-24,2025-11-22,High,Refactor API Gateway #42,Quality Assurance,Yes,6,0,0,0,,-2,4,0,Early
+4391,TSK-02948,2025-11-18,2025-12-01,,2025-12-02,,2025-12-01,2025-12-02,Medium,Automate Auth Service #81,Finance & Compliance,No,13,0,0,0,,1,14,1,Delayed
+4392,TSK-02992,2025-11-18,2025-11-30,,2025-12-02,,2025-11-30,2025-12-02,High,Refactor Quarterly Audit Report #63,Data Engineering & AI,No,12,0,0,0,,2,14,1,Delayed
+4393,TSK-03197,2025-11-18,2025-11-21,,2025-11-19,Weekly,2025-11-21,2025-11-19,High,Automate Security Patch #71,DevOps & Infrastructure,Yes,3,0,0,0,,-2,1,0,Early
+4394,TSK-03214,2025-11-18,2025-11-28,,2025-12-01,,2025-11-28,2025-12-01,Low,Refactor User Onboarding Flow #63,Operations,No,10,0,0,0,,3,13,1,Delayed
+4395,TSK-03357,2025-11-18,2025-11-28,,2025-11-30,Bi-weekly,2025-11-28,2025-11-30,Low,Design Security Patch #57,Software Engineering,Yes,10,0,0,0,,2,12,1,Delayed
+4396,TSK-03723,2025-11-18,2025-11-27,,2025-11-25,,2025-11-27,2025-11-25,High,Audit Performance Profiling #36,Data Engineering & AI,No,9,0,0,0,,-2,7,0,Early
+4397,TSK-03822,2025-11-18,2025-11-30,2025-12-04,2025-12-05,,2025-12-04,2025-12-05,Medium,Analyze Database Indexing #20,Operations,No,12,1,1,4,Technical Roadblock,1,17,1,Delayed
+4398,TSK-04251,2025-11-18,2025-12-08,,2025-12-11,,2025-12-08,2025-12-11,Low,Implement Dashboard UI #67,DevOps & Infrastructure,No,20,0,0,0,,3,23,1,Delayed
+4399,TSK-00504,2025-11-19,2025-11-29,2025-12-03,2025-12-02,,2025-12-03,2025-12-02,High,Audit Dashboard UI #84,Operations,No,10,1,1,4,Scope Expansion,-1,13,0,Early
+4400,TSK-00637,2025-11-19,2025-11-25,2025-11-28,2025-11-28,,2025-11-28,2025-11-28,Medium,Design Auth Service #10,Software Engineering,No,6,1,1,3,Dependency Block,0,9,0,On Time
+4401,TSK-00671,2025-11-19,2025-11-24,,2025-11-19,Weekly,2025-11-24,2025-11-19,Urgent,Design Auth Service #49,Data Engineering & AI,Yes,5,0,0,0,,-5,1,0,Early
+4402,TSK-01613,2025-11-19,2025-11-24,,2025-11-23,,2025-11-24,2025-11-23,Urgent,Review Security Patch #47,Marketing & Content,No,5,0,0,0,,-1,4,0,Early
+4403,TSK-01711,2025-11-19,2025-11-27,,2025-11-26,Daily,2025-11-27,2025-11-26,Low,Design Dashboard UI #66,Data Engineering & AI,Yes,8,0,0,0,,-1,7,0,Early
+4404,TSK-02366,2025-11-19,2025-11-26,,2025-11-27,,2025-11-26,2025-11-27,Medium,Audit Auth Service #40,Finance & Compliance,No,7,0,0,0,,1,8,1,Delayed
+4405,TSK-02998,2025-11-19,2025-11-23,,2025-11-19,Weekly,2025-11-23,2025-11-19,High,Analyze Performance Profiling #66,DevOps & Infrastructure,Yes,4,0,0,0,,-4,1,0,Early
+4406,TSK-03004,2025-11-19,2025-12-04,2025-12-09,2025-12-09,,2025-12-09,2025-12-09,High,Audit Dashboard UI #83,Operations,No,15,1,1,5,Technical Roadblock,0,20,0,On Time
+4407,TSK-03029,2025-11-19,2025-11-28,,2025-11-28,Weekly,2025-11-28,2025-11-28,Low,Migrate API Gateway #24,Finance & Compliance,Yes,9,0,0,0,,0,9,0,On Time
+4408,TSK-03632,2025-11-19,2025-12-02,2025-12-06,2025-12-06,,2025-12-06,2025-12-06,High,Deploy Security Patch #41,Marketing & Content,No,13,1,1,4,Scope Expansion,0,17,0,On Time
+4409,TSK-03761,2025-11-19,2025-11-25,,2025-11-27,,2025-11-25,2025-11-27,Low,Implement Cloud Storage Cluster #79,DevOps & Infrastructure,No,6,0,0,0,,2,8,1,Delayed
+4410,TSK-03908,2025-11-19,2025-12-02,,2025-12-03,,2025-12-02,2025-12-03,High,Migrate Auth Service #26,Software Engineering,No,13,0,0,0,,1,14,1,Delayed
+4411,TSK-04058,2025-11-19,2025-11-25,,2025-11-21,Weekly,2025-11-25,2025-11-21,Urgent,Deploy User Onboarding Flow #76,Operations,Yes,6,0,0,0,,-4,2,0,Early
+4412,TSK-04070,2025-11-19,2025-11-28,,2025-12-01,,2025-11-28,2025-12-01,Low,Refactor Performance Profiling #57,Marketing & Content,No,9,0,0,0,,3,12,1,Delayed
+4413,TSK-04165,2025-11-19,2025-11-28,,2025-11-29,,2025-11-28,2025-11-29,Medium,Review Security Patch #88,Operations,No,9,0,0,0,,1,10,1,Delayed
+4414,TSK-04211,2025-11-19,2025-11-24,,2025-11-22,Weekly,2025-11-24,2025-11-22,High,Review Performance Profiling #23,Product Design,Yes,5,0,0,0,,-2,3,0,Early
+4415,TSK-04330,2025-11-19,2025-12-04,,2025-12-07,,2025-12-04,2025-12-07,Low,Review Quarterly Audit Report #94,Marketing & Content,No,15,0,0,0,,3,18,1,Delayed
+4416,TSK-04402,2025-11-19,2025-11-23,,2025-11-19,Weekly,2025-11-23,2025-11-19,Urgent,Audit User Onboarding Flow #80,Data Engineering & AI,Yes,4,0,0,0,,-4,1,0,Early
+4417,TSK-04689,2025-11-19,2025-11-27,2025-12-02,2025-11-30,,2025-12-02,2025-11-30,Urgent,Review Cloud Storage Cluster #89,Finance & Compliance,No,8,1,2,5,Resource Reallocation,-2,11,0,Early
+4418,TSK-04844,2025-11-19,2025-11-28,,2025-11-28,Daily,2025-11-28,2025-11-28,Low,Review API Gateway #13,Product Design,Yes,9,0,0,0,,0,9,0,On Time
+4419,TSK-04858,2025-11-19,2025-11-28,,2025-11-28,Monthly,2025-11-28,2025-11-28,Medium,Analyze User Onboarding Flow #15,Software Engineering,Yes,9,0,0,0,,0,9,0,On Time
+4420,TSK-04921,2025-11-19,2025-11-26,,2025-11-26,Monthly,2025-11-26,2025-11-26,Low,Review API Gateway #22,DevOps & Infrastructure,Yes,7,0,0,0,,0,7,0,On Time
+4421,TSK-00519,2025-11-20,2025-12-04,2025-12-09,2025-12-10,,2025-12-09,2025-12-10,High,Optimize Security Patch #30,Marketing & Content,No,14,1,1,5,Resource Reallocation,1,20,1,Delayed
+4422,TSK-00850,2025-11-20,2025-11-28,2025-12-02,2025-12-03,Bi-weekly,2025-12-02,2025-12-03,Low,Optimize Auth Service #37,Quality Assurance,Yes,8,1,2,4,Technical Roadblock,1,13,1,Delayed
+4423,TSK-00866,2025-11-20,2025-11-27,,2025-11-28,Weekly,2025-11-27,2025-11-28,Low,Implement Cloud Storage Cluster #89,Product Design,Yes,7,0,0,0,,1,8,1,Delayed
+4424,TSK-01010,2025-11-20,2025-11-27,,2025-11-26,Daily,2025-11-27,2025-11-26,Medium,Audit Security Patch #49,DevOps & Infrastructure,Yes,7,0,0,0,,-1,6,0,Early
+4425,TSK-01939,2025-11-20,2025-11-29,,2025-11-30,Bi-weekly,2025-11-29,2025-11-30,Low,Automate Security Patch #49,Marketing & Content,Yes,9,0,0,0,,1,10,1,Delayed
+4426,TSK-02034,2025-11-20,2025-11-27,,2025-11-28,,2025-11-27,2025-11-28,Medium,Audit API Gateway #20,Product Design,No,7,0,0,0,,1,8,1,Delayed
+4427,TSK-02454,2025-11-20,2025-11-23,,2025-11-20,Weekly,2025-11-23,2025-11-20,High,Review Cloud Storage Cluster #10,Marketing & Content,Yes,3,0,0,0,,-3,1,0,Early
+4428,TSK-02935,2025-11-20,2025-12-02,,2025-12-04,Monthly,2025-12-02,2025-12-04,Low,Review Cloud Storage Cluster #20,DevOps & Infrastructure,Yes,12,0,0,0,,2,14,1,Delayed
+4429,TSK-03047,2025-11-20,2025-11-29,,2025-11-29,,2025-11-29,2025-11-29,Medium,Design Security Patch #28,DevOps & Infrastructure,No,9,0,0,0,,0,9,0,On Time
+4430,TSK-03228,2025-11-20,2025-11-27,,2025-11-28,,2025-11-27,2025-11-28,Medium,Deploy Auth Service #34,DevOps & Infrastructure,No,7,0,0,0,,1,8,1,Delayed
+4431,TSK-03437,2025-11-20,2025-12-03,,2025-12-03,,2025-12-03,2025-12-03,Medium,Automate Cloud Storage Cluster #31,Finance & Compliance,No,13,0,0,0,,0,13,0,On Time
+4432,TSK-03696,2025-11-20,2025-12-05,2025-12-13,2025-12-16,,2025-12-13,2025-12-16,Low,Optimize API Gateway #66,Marketing & Content,No,15,1,1,8,Technical Roadblock,3,26,1,Delayed
+4433,TSK-04104,2025-11-20,2025-11-25,,2025-11-23,Daily,2025-11-25,2025-11-23,Medium,Deploy Auth Service #73,Marketing & Content,Yes,5,0,0,0,,-2,3,0,Early
+4434,TSK-04445,2025-11-20,2025-11-26,,2025-11-24,Daily,2025-11-26,2025-11-24,Medium,Refactor User Onboarding Flow #83,Quality Assurance,Yes,6,0,0,0,,-2,4,0,Early
+4435,TSK-04931,2025-11-20,2025-11-25,,2025-11-24,Daily,2025-11-25,2025-11-24,Medium,Deploy Performance Profiling #66,Finance & Compliance,Yes,5,0,0,0,,-1,4,0,Early
+4436,TSK-05000,2025-11-20,2025-12-08,,2025-12-10,,2025-12-08,2025-12-10,Low,Audit Cloud Storage Cluster #23,DevOps & Infrastructure,No,18,0,0,0,,2,20,1,Delayed
+4437,TSK-00153,2025-11-21,2025-12-11,2025-12-19,2025-12-22,,2025-12-19,2025-12-22,Low,Design Quarterly Audit Report #27,Software Engineering,No,20,1,1,8,Scope Expansion,3,31,1,Delayed
+4438,TSK-00231,2025-11-21,2025-11-25,,2025-11-22,Daily,2025-11-25,2025-11-22,High,Audit User Onboarding Flow #56,Software Engineering,Yes,4,0,0,0,,-3,1,0,Early
+4439,TSK-00257,2025-11-21,2025-11-25,,2025-11-23,Daily,2025-11-25,2025-11-23,Medium,Automate User Onboarding Flow #14,Marketing & Content,Yes,4,0,0,0,,-2,2,0,Early
+4440,TSK-00423,2025-11-21,2025-12-05,2025-12-12,2025-12-12,,2025-12-12,2025-12-12,High,Design Auth Service #40,Quality Assurance,No,14,1,2,7,Technical Roadblock,0,21,0,On Time
+4441,TSK-00441,2025-11-21,2025-12-03,2025-12-08,2025-12-09,,2025-12-08,2025-12-09,Medium,Audit Database Indexing #55,Software Engineering,No,12,1,2,5,Resource Reallocation,1,18,1,Delayed
+4442,TSK-00607,2025-11-21,2025-11-27,,2025-11-25,Daily,2025-11-27,2025-11-25,Medium,Migrate Cloud Storage Cluster #32,Software Engineering,Yes,6,0,0,0,,-2,4,0,Early
+4443,TSK-00985,2025-11-21,2025-11-27,,2025-11-26,Weekly,2025-11-27,2025-11-26,Low,Refactor Auth Service #93,Marketing & Content,Yes,6,0,0,0,,-1,5,0,Early
+4444,TSK-01500,2025-11-21,2025-11-30,,2025-12-02,,2025-11-30,2025-12-02,Medium,Optimize Cloud Storage Cluster #48,Software Engineering,No,9,0,0,0,,2,11,1,Delayed
+4445,TSK-01550,2025-11-21,2025-11-24,,2025-11-22,Weekly,2025-11-24,2025-11-22,High,Analyze Billing Pipeline #11,Product Design,Yes,3,0,0,0,,-2,1,0,Early
+4446,TSK-01855,2025-11-21,2025-11-28,,2025-11-27,Daily,2025-11-28,2025-11-27,Medium,Review Database Indexing #68,Data Engineering & AI,Yes,7,0,0,0,,-1,6,0,Early
+4447,TSK-01914,2025-11-21,2025-11-28,2025-12-02,2025-11-29,Bi-weekly,2025-12-02,2025-11-29,Medium,Optimize Auth Service #76,Finance & Compliance,Yes,7,1,1,4,Client Feedback Delay,-3,8,0,Early
+4448,TSK-01917,2025-11-21,2025-11-27,,2025-11-24,Bi-weekly,2025-11-27,2025-11-24,Urgent,Deploy Billing Pipeline #91,Finance & Compliance,Yes,6,0,0,0,,-3,3,0,Early
+4449,TSK-02881,2025-11-21,2025-11-30,2025-12-04,2025-12-03,,2025-12-04,2025-12-03,High,Analyze Billing Pipeline #80,Marketing & Content,No,9,1,1,4,Scope Expansion,-1,12,0,Early
+4450,TSK-02891,2025-11-21,2025-11-28,,2025-11-26,Daily,2025-11-28,2025-11-26,Medium,Implement Cloud Storage Cluster #44,Software Engineering,Yes,7,0,0,0,,-2,5,0,Early
+4451,TSK-03118,2025-11-21,2025-12-07,,2025-12-09,,2025-12-07,2025-12-09,Medium,Automate API Gateway #33,Quality Assurance,No,16,0,0,0,,2,18,1,Delayed
+4452,TSK-03221,2025-11-21,2025-11-28,2025-12-01,2025-11-30,,2025-12-01,2025-11-30,Medium,Refactor API Gateway #77,Marketing & Content,No,7,1,1,3,Technical Roadblock,-1,9,0,Early
+4453,TSK-03264,2025-11-21,2025-11-26,,2025-11-24,Daily,2025-11-26,2025-11-24,High,Audit Cloud Storage Cluster #12,Quality Assurance,Yes,5,0,0,0,,-2,3,0,Early
+4454,TSK-03439,2025-11-21,2025-12-07,2025-12-16,2025-12-19,,2025-12-16,2025-12-19,Low,Migrate Security Patch #58,Marketing & Content,No,16,1,2,9,Client Feedback Delay,3,28,1,Delayed
+4455,TSK-03555,2025-11-21,2025-12-01,2025-12-06,2025-12-06,,2025-12-06,2025-12-06,High,Deploy Database Indexing #89,Finance & Compliance,No,10,1,2,5,Dependency Block,0,15,0,On Time
+4456,TSK-04681,2025-11-21,2025-12-04,2025-12-10,2025-12-09,,2025-12-10,2025-12-09,Urgent,Implement Auth Service #29,Software Engineering,No,13,1,1,6,Resource Reallocation,-1,18,0,Early
+4457,TSK-04723,2025-11-21,2025-11-26,2025-11-28,2025-11-24,Monthly,2025-11-28,2025-11-24,Urgent,Automate Dashboard UI #30,Operations,Yes,5,1,1,2,Dependency Block,-4,3,0,Early
+4458,TSK-01489,2025-11-22,2025-12-11,2025-12-18,2025-12-22,,2025-12-18,2025-12-22,Low,Review Database Indexing #49,Software Engineering,No,19,1,1,7,Scope Expansion,4,30,1,Delayed
+4459,TSK-03078,2025-11-22,2025-11-28,,2025-11-25,Daily,2025-11-28,2025-11-25,Medium,Refactor User Onboarding Flow #66,Software Engineering,Yes,6,0,0,0,,-3,3,0,Early
+4460,TSK-03280,2025-11-22,2025-12-01,,2025-11-29,,2025-12-01,2025-11-29,Urgent,Review Database Indexing #32,Software Engineering,No,9,0,0,0,,-2,7,0,Early
+4461,TSK-03493,2025-11-22,2025-11-30,,2025-11-29,,2025-11-30,2025-11-29,Medium,Audit Database Indexing #87,Operations,No,8,0,0,0,,-1,7,0,Early
+4462,TSK-04764,2025-11-22,2025-11-27,,2025-11-24,Daily,2025-11-27,2025-11-24,Medium,Migrate Auth Service #94,DevOps & Infrastructure,Yes,5,0,0,0,,-3,2,0,Early
+4463,TSK-00380,2025-11-23,2025-11-30,2025-12-03,2025-12-01,Daily,2025-12-03,2025-12-01,Medium,Automate Cloud Storage Cluster #93,Software Engineering,Yes,7,1,1,3,Technical Roadblock,-2,8,0,Early
+4464,TSK-00798,2025-11-23,2025-12-06,2025-12-13,2025-12-13,,2025-12-13,2025-12-13,Medium,Implement Quarterly Audit Report #74,Software Engineering,No,13,1,1,7,Technical Roadblock,0,20,0,On Time
+4465,TSK-00883,2025-11-23,2025-11-30,,2025-11-30,Daily,2025-11-30,2025-11-30,Low,Automate Auth Service #21,Product Design,Yes,7,0,0,0,,0,7,0,On Time
+4466,TSK-04684,2025-11-23,2025-12-11,2025-12-18,2025-12-19,,2025-12-18,2025-12-19,Medium,Deploy Security Patch #18,Data Engineering & AI,No,18,1,1,7,Scope Expansion,1,26,1,Delayed
+4467,TSK-00008,2025-11-24,2025-12-13,2025-12-23,2025-12-27,,2025-12-23,2025-12-27,Low,Deploy Database Indexing #29,Finance & Compliance,No,19,1,1,10,Technical Roadblock,4,33,1,Delayed
+4468,TSK-00080,2025-11-24,2025-12-06,2025-12-11,2025-12-10,,2025-12-11,2025-12-10,High,Implement Performance Profiling #89,Data Engineering & AI,No,12,1,1,5,Dependency Block,-1,16,0,Early
+4469,TSK-00319,2025-11-24,2025-12-08,,2025-12-09,,2025-12-08,2025-12-09,Medium,Design Security Patch #87,Data Engineering & AI,No,14,0,0,0,,1,15,1,Delayed
+4470,TSK-01076,2025-11-24,2025-11-28,,2025-11-28,Weekly,2025-11-28,2025-11-28,Medium,Deploy Billing Pipeline #63,DevOps & Infrastructure,Yes,4,0,0,0,,0,4,0,On Time
+4471,TSK-01324,2025-11-24,2025-12-03,,2025-12-03,Weekly,2025-12-03,2025-12-03,Low,Optimize Performance Profiling #44,Operations,Yes,9,0,0,0,,0,9,0,On Time
+4472,TSK-01416,2025-11-24,2025-12-07,,2025-12-09,,2025-12-07,2025-12-09,Medium,Audit Billing Pipeline #44,DevOps & Infrastructure,No,13,0,0,0,,2,15,1,Delayed
+4473,TSK-01546,2025-11-24,2025-12-12,2025-12-23,2025-12-24,,2025-12-23,2025-12-24,Low,Implement Cloud Storage Cluster #49,Quality Assurance,No,18,1,2,11,Technical Roadblock,1,30,1,Delayed
+4474,TSK-01653,2025-11-24,2025-12-02,,2025-12-01,,2025-12-02,2025-12-01,Medium,Optimize Quarterly Audit Report #32,DevOps & Infrastructure,No,8,0,0,0,,-1,7,0,Early
+4475,TSK-02642,2025-11-24,2025-12-06,,2025-12-06,Monthly,2025-12-06,2025-12-06,Medium,Refactor Dashboard UI #20,Software Engineering,Yes,12,0,0,0,,0,12,0,On Time
+4476,TSK-02643,2025-11-24,2025-12-03,,2025-12-02,Monthly,2025-12-03,2025-12-02,Medium,Refactor Cloud Storage Cluster #11,Quality Assurance,Yes,9,0,0,0,,-1,8,0,Early
+4477,TSK-02924,2025-11-24,2025-12-09,,2025-12-11,,2025-12-09,2025-12-11,High,Implement Performance Profiling #97,Data Engineering & AI,No,15,0,0,0,,2,17,1,Delayed
+4478,TSK-03012,2025-11-24,2025-12-02,2025-12-06,2025-12-07,Bi-weekly,2025-12-06,2025-12-07,Low,Analyze Billing Pipeline #78,Product Design,Yes,8,1,1,4,Scope Expansion,1,13,1,Delayed
+4479,TSK-03477,2025-11-24,2025-12-01,,2025-11-30,,2025-12-01,2025-11-30,High,Audit Quarterly Audit Report #31,Product Design,No,7,0,0,0,,-1,6,0,Early
+4480,TSK-03509,2025-11-24,2025-12-02,,2025-11-29,Monthly,2025-12-02,2025-11-29,Urgent,Migrate Security Patch #12,Software Engineering,Yes,8,0,0,0,,-3,5,0,Early
+4481,TSK-04293,2025-11-24,2025-11-29,,2025-11-24,Daily,2025-11-29,2025-11-24,Urgent,Design Performance Profiling #49,Marketing & Content,Yes,5,0,0,0,,-5,1,0,Early
+4482,TSK-04615,2025-11-24,2025-12-11,2025-12-18,2025-12-18,,2025-12-18,2025-12-18,Medium,Analyze Cloud Storage Cluster #53,Product Design,No,17,1,1,7,Scope Expansion,0,24,0,On Time
+4483,TSK-04680,2025-11-24,2025-12-09,,2025-12-10,,2025-12-09,2025-12-10,High,Deploy Auth Service #27,Finance & Compliance,No,15,0,0,0,,1,16,1,Delayed
+4484,TSK-04708,2025-11-24,2025-12-05,2025-12-11,2025-12-13,,2025-12-11,2025-12-13,Low,Deploy API Gateway #89,Software Engineering,No,11,1,1,6,Scope Expansion,2,19,1,Delayed
+4485,TSK-04777,2025-11-24,2025-11-27,,2025-11-24,Weekly,2025-11-27,2025-11-24,Urgent,Deploy User Onboarding Flow #51,Finance & Compliance,Yes,3,0,0,0,,-3,1,0,Early
+4486,TSK-04888,2025-11-24,2025-12-01,,2025-11-30,Bi-weekly,2025-12-01,2025-11-30,Medium,Review Auth Service #89,Data Engineering & AI,Yes,7,0,0,0,,-1,6,0,Early
+4487,TSK-04996,2025-11-24,2025-12-03,,2025-12-02,,2025-12-03,2025-12-02,Urgent,Implement Billing Pipeline #86,DevOps & Infrastructure,No,9,0,0,0,,-1,8,0,Early
+4488,TSK-00267,2025-11-25,2025-11-29,2025-12-01,2025-11-26,Daily,2025-12-01,2025-11-26,High,Automate Database Indexing #68,DevOps & Infrastructure,Yes,4,1,1,2,Resource Reallocation,-5,1,0,Early
+4489,TSK-00621,2025-11-25,2025-12-01,,2025-11-30,,2025-12-01,2025-11-30,High,Implement Dashboard UI #34,Quality Assurance,No,6,0,0,0,,-1,5,0,Early
+4490,TSK-01259,2025-11-25,2025-12-05,2025-12-09,2025-12-08,Bi-weekly,2025-12-09,2025-12-08,Medium,Optimize Auth Service #79,Operations,Yes,10,1,1,4,Resource Reallocation,-1,13,0,Early
+4491,TSK-01461,2025-11-25,2025-12-06,,2025-12-06,,2025-12-06,2025-12-06,Medium,Refactor User Onboarding Flow #87,Operations,No,11,0,0,0,,0,11,0,On Time
+4492,TSK-01943,2025-11-25,2025-12-02,,2025-11-30,Daily,2025-12-02,2025-11-30,Medium,Migrate Dashboard UI #66,Data Engineering & AI,Yes,7,0,0,0,,-2,5,0,Early
+4493,TSK-02067,2025-11-25,2025-12-04,,2025-12-04,Daily,2025-12-04,2025-12-04,Low,Migrate Auth Service #12,DevOps & Infrastructure,Yes,9,0,0,0,,0,9,0,On Time
+4494,TSK-02772,2025-11-25,2025-12-09,2025-12-17,2025-12-17,,2025-12-17,2025-12-17,Urgent,Migrate Quarterly Audit Report #58,Product Design,No,14,1,1,8,Client Feedback Delay,0,22,0,On Time
+4495,TSK-03354,2025-11-25,2025-12-15,2025-12-23,2025-12-26,,2025-12-23,2025-12-26,Low,Refactor Performance Profiling #65,Product Design,No,20,1,1,8,Scope Expansion,3,31,1,Delayed
+4496,TSK-03707,2025-11-25,2025-12-05,,2025-12-05,Monthly,2025-12-05,2025-12-05,Medium,Optimize Billing Pipeline #76,Operations,Yes,10,0,0,0,,0,10,0,On Time
+4497,TSK-03880,2025-11-25,2025-12-10,2025-12-17,2025-12-18,,2025-12-17,2025-12-18,High,Optimize Cloud Storage Cluster #40,DevOps & Infrastructure,No,15,1,1,7,Client Feedback Delay,1,23,1,Delayed
+4498,TSK-04368,2025-11-25,2025-12-03,2025-12-06,2025-12-05,,2025-12-06,2025-12-05,Urgent,Optimize Quarterly Audit Report #25,Software Engineering,No,8,1,1,3,Dependency Block,-1,10,0,Early
+4499,TSK-04720,2025-11-25,2025-12-14,,2025-12-17,,2025-12-14,2025-12-17,Low,Audit Cloud Storage Cluster #79,Marketing & Content,No,19,0,0,0,,3,22,1,Delayed
+4500,TSK-04985,2025-11-25,2025-12-04,,2025-12-04,,2025-12-04,2025-12-04,Medium,Implement User Onboarding Flow #36,Finance & Compliance,No,9,0,0,0,,0,9,0,On Time
+4501,TSK-00119,2025-11-26,2025-12-07,,2025-12-09,Monthly,2025-12-07,2025-12-09,Low,Review API Gateway #88,Finance & Compliance,Yes,11,0,0,0,,2,13,1,Delayed
+4502,TSK-00461,2025-11-26,2025-11-30,,2025-11-27,Weekly,2025-11-30,2025-11-27,High,Audit Billing Pipeline #13,Quality Assurance,Yes,4,0,0,0,,-3,1,0,Early
+4503,TSK-00821,2025-11-26,2025-12-10,2025-12-17,2025-12-17,,2025-12-17,2025-12-17,High,Audit Security Patch #41,Finance & Compliance,No,14,1,1,7,Dependency Block,0,21,0,On Time
+4504,TSK-01162,2025-11-26,2025-12-04,2025-12-08,2025-12-07,,2025-12-08,2025-12-07,High,Refactor Cloud Storage Cluster #20,Data Engineering & AI,No,8,1,1,4,Dependency Block,-1,11,0,Early
+4505,TSK-01508,2025-11-26,2025-12-09,,2025-12-11,Monthly,2025-12-09,2025-12-11,Low,Analyze Security Patch #77,Data Engineering & AI,Yes,13,0,0,0,,2,15,1,Delayed
+4506,TSK-01760,2025-11-26,2025-12-09,,2025-12-11,,2025-12-09,2025-12-11,High,Migrate Auth Service #47,DevOps & Infrastructure,No,13,0,0,0,,2,15,1,Delayed
+4507,TSK-02066,2025-11-26,2025-11-30,,2025-12-01,Weekly,2025-11-30,2025-12-01,Low,Automate Database Indexing #40,Finance & Compliance,Yes,4,0,0,0,,1,5,1,Delayed
+4508,TSK-02163,2025-11-26,2025-12-15,2025-12-21,2025-12-25,,2025-12-21,2025-12-25,Low,Design User Onboarding Flow #36,Operations,No,19,1,2,6,Technical Roadblock,4,29,1,Delayed
+4509,TSK-02756,2025-11-26,2025-11-30,,2025-11-29,,2025-11-30,2025-11-29,High,Migrate Cloud Storage Cluster #35,Software Engineering,No,4,0,0,0,,-1,3,0,Early
+4510,TSK-03062,2025-11-26,2025-12-03,,2025-12-01,Bi-weekly,2025-12-03,2025-12-01,Medium,Refactor Quarterly Audit Report #69,Quality Assurance,Yes,7,0,0,0,,-2,5,0,Early
+4511,TSK-03359,2025-11-26,2025-12-14,,2025-12-15,,2025-12-14,2025-12-15,Medium,Review User Onboarding Flow #20,Data Engineering & AI,No,18,0,0,0,,1,19,1,Delayed
+4512,TSK-03464,2025-11-26,2025-12-12,2025-12-19,2025-12-22,,2025-12-19,2025-12-22,Low,Automate API Gateway #52,Quality Assurance,No,16,1,1,7,Scope Expansion,3,26,1,Delayed
+4513,TSK-03971,2025-11-26,2025-12-04,2025-12-07,2025-12-07,Bi-weekly,2025-12-07,2025-12-07,Medium,Migrate Quarterly Audit Report #56,Operations,Yes,8,1,1,3,Resource Reallocation,0,11,0,On Time
+4514,TSK-04281,2025-11-26,2025-12-04,2025-12-08,2025-12-06,,2025-12-08,2025-12-06,Urgent,Automate Dashboard UI #10,Software Engineering,No,8,1,1,4,Client Feedback Delay,-2,10,0,Early
+4515,TSK-04448,2025-11-26,2025-12-06,,2025-12-05,Monthly,2025-12-06,2025-12-05,High,Migrate Quarterly Audit Report #37,Marketing & Content,Yes,10,0,0,0,,-1,9,0,Early
+4516,TSK-04570,2025-11-26,2025-12-05,,2025-12-06,,2025-12-05,2025-12-06,High,Deploy Quarterly Audit Report #23,DevOps & Infrastructure,No,9,0,0,0,,1,10,1,Delayed
+4517,TSK-04600,2025-11-26,2025-12-04,,2025-12-03,Weekly,2025-12-04,2025-12-03,Medium,Deploy Auth Service #58,Software Engineering,Yes,8,0,0,0,,-1,7,0,Early
+4518,TSK-04679,2025-11-26,2025-12-12,,2025-12-14,,2025-12-12,2025-12-14,Medium,Optimize Billing Pipeline #20,Quality Assurance,No,16,0,0,0,,2,18,1,Delayed
+4519,TSK-00492,2025-11-27,2025-12-01,,2025-11-29,Weekly,2025-12-01,2025-11-29,Medium,Refactor Performance Profiling #63,Software Engineering,Yes,4,0,0,0,,-2,2,0,Early
+4520,TSK-00540,2025-11-27,2025-12-03,,2025-12-02,Weekly,2025-12-03,2025-12-02,Medium,Migrate Database Indexing #46,Marketing & Content,Yes,6,0,0,0,,-1,5,0,Early
+4521,TSK-00949,2025-11-27,2025-12-01,2025-12-03,2025-12-01,,2025-12-03,2025-12-01,High,Refactor Cloud Storage Cluster #87,Finance & Compliance,No,4,1,1,2,Technical Roadblock,-2,4,0,Early
+4522,TSK-01109,2025-11-27,2025-12-02,,2025-11-29,Daily,2025-12-02,2025-11-29,Urgent,Automate API Gateway #15,Marketing & Content,Yes,5,0,0,0,,-3,2,0,Early
+4523,TSK-01915,2025-11-27,2025-12-07,2025-12-12,2025-12-14,,2025-12-12,2025-12-14,Low,Deploy Performance Profiling #28,DevOps & Infrastructure,No,10,1,1,5,Resource Reallocation,2,17,1,Delayed
+4524,TSK-02172,2025-11-27,2025-12-02,,2025-12-02,Weekly,2025-12-02,2025-12-02,Low,Refactor User Onboarding Flow #45,Data Engineering & AI,Yes,5,0,0,0,,0,5,0,On Time
+4525,TSK-02251,2025-11-27,2025-12-10,,2025-12-10,,2025-12-10,2025-12-10,Urgent,Analyze Performance Profiling #40,DevOps & Infrastructure,No,13,0,0,0,,0,13,0,On Time
+4526,TSK-02818,2025-11-27,2025-12-13,2025-12-19,2025-12-20,,2025-12-19,2025-12-20,Medium,Refactor Database Indexing #45,Data Engineering & AI,No,16,1,1,6,Dependency Block,1,23,1,Delayed
+4527,TSK-02869,2025-11-27,2025-12-04,,2025-12-04,,2025-12-04,2025-12-04,Medium,Audit Auth Service #95,Software Engineering,No,7,0,0,0,,0,7,0,On Time
+4528,TSK-02889,2025-11-27,2025-11-30,,2025-11-27,Weekly,2025-11-30,2025-11-27,High,Design Auth Service #92,Finance & Compliance,Yes,3,0,0,0,,-3,1,0,Early
+4529,TSK-02893,2025-11-27,2025-12-04,,2025-12-03,Bi-weekly,2025-12-04,2025-12-03,Medium,Audit Cloud Storage Cluster #99,Quality Assurance,Yes,7,0,0,0,,-1,6,0,Early
+4530,TSK-02925,2025-11-27,2025-12-08,,2025-12-11,,2025-12-08,2025-12-11,Low,Automate API Gateway #76,Product Design,No,11,0,0,0,,3,14,1,Delayed
+4531,TSK-03586,2025-11-27,2025-12-11,2025-12-17,2025-12-20,,2025-12-17,2025-12-20,Low,Refactor Security Patch #49,Quality Assurance,No,14,1,1,6,Technical Roadblock,3,23,1,Delayed
+4532,TSK-03631,2025-11-27,2025-12-08,,2025-12-10,,2025-12-08,2025-12-10,Medium,Implement Performance Profiling #42,Finance & Compliance,No,11,0,0,0,,2,13,1,Delayed
+4533,TSK-03765,2025-11-27,2025-12-10,2025-12-16,2025-12-17,Monthly,2025-12-16,2025-12-17,Low,Deploy Performance Profiling #71,Quality Assurance,Yes,13,1,1,6,Scope Expansion,1,20,1,Delayed
+4534,TSK-04259,2025-11-27,2025-12-04,,2025-12-03,Weekly,2025-12-04,2025-12-03,High,Implement Quarterly Audit Report #20,DevOps & Infrastructure,Yes,7,0,0,0,,-1,6,0,Early
+4535,TSK-04483,2025-11-27,2025-12-06,2025-12-10,2025-12-13,,2025-12-10,2025-12-13,Low,Optimize Billing Pipeline #25,Quality Assurance,No,9,1,2,4,Technical Roadblock,3,16,1,Delayed
+4536,TSK-04509,2025-11-27,2025-12-05,,2025-12-02,Bi-weekly,2025-12-05,2025-12-02,High,Automate User Onboarding Flow #77,DevOps & Infrastructure,Yes,8,0,0,0,,-3,5,0,Early
+4537,TSK-04523,2025-11-27,2025-12-04,,2025-12-02,Monthly,2025-12-04,2025-12-02,High,Optimize Billing Pipeline #47,Marketing & Content,Yes,7,0,0,0,,-2,5,0,Early
+4538,TSK-04779,2025-11-27,2025-12-02,,2025-11-29,Daily,2025-12-02,2025-11-29,High,Implement Database Indexing #19,DevOps & Infrastructure,Yes,5,0,0,0,,-3,2,0,Early
+4539,TSK-00144,2025-11-28,2025-12-06,,2025-12-06,,2025-12-06,2025-12-06,Medium,Implement Dashboard UI #63,Finance & Compliance,No,8,0,0,0,,0,8,0,On Time
+4540,TSK-00505,2025-11-28,2025-12-04,2025-12-07,2025-12-05,Monthly,2025-12-07,2025-12-05,Medium,Implement Auth Service #46,Marketing & Content,Yes,6,1,2,3,Resource Reallocation,-2,7,0,Early
+4541,TSK-00778,2025-11-28,2025-12-08,,2025-12-07,Monthly,2025-12-08,2025-12-07,Medium,Deploy Billing Pipeline #64,Software Engineering,Yes,10,0,0,0,,-1,9,0,Early
+4542,TSK-00944,2025-11-28,2025-12-06,2025-12-10,2025-12-10,,2025-12-10,2025-12-10,Medium,Optimize Cloud Storage Cluster #84,Product Design,No,8,1,1,4,Technical Roadblock,0,12,0,On Time
+4543,TSK-02595,2025-11-28,2025-12-10,,2025-12-10,Monthly,2025-12-10,2025-12-10,Medium,Migrate API Gateway #52,Software Engineering,Yes,12,0,0,0,,0,12,0,On Time
+4544,TSK-03041,2025-11-28,2025-12-13,,2025-12-15,,2025-12-13,2025-12-15,Low,Analyze Security Patch #80,Operations,No,15,0,0,0,,2,17,1,Delayed
+4545,TSK-03401,2025-11-28,2025-12-08,,2025-12-08,,2025-12-08,2025-12-08,Medium,Optimize Cloud Storage Cluster #62,Data Engineering & AI,No,10,0,0,0,,0,10,0,On Time
+4546,TSK-03789,2025-11-28,2025-12-06,2025-12-10,2025-12-08,,2025-12-10,2025-12-08,High,Design Billing Pipeline #20,Software Engineering,No,8,1,1,4,Resource Reallocation,-2,10,0,Early
+4547,TSK-04423,2025-11-28,2025-12-10,,2025-12-11,,2025-12-10,2025-12-11,Medium,Migrate Quarterly Audit Report #69,Software Engineering,No,12,0,0,0,,1,13,1,Delayed
+4548,TSK-04668,2025-11-28,2025-12-03,,2025-12-01,Daily,2025-12-03,2025-12-01,High,Automate Auth Service #44,Product Design,Yes,5,0,0,0,,-2,3,0,Early
+4549,TSK-04456,2025-11-29,2025-12-09,2025-12-14,2025-12-13,Bi-weekly,2025-12-14,2025-12-13,Medium,Analyze Database Indexing #75,Finance & Compliance,Yes,10,1,1,5,Client Feedback Delay,-1,14,0,Early
+4550,TSK-00152,2025-11-30,2025-12-04,,2025-11-30,Daily,2025-12-04,2025-11-30,High,Optimize Cloud Storage Cluster #94,Finance & Compliance,Yes,4,0,0,0,,-4,1,0,Early
+4551,TSK-02675,2025-11-30,2025-12-15,,2025-12-15,,2025-12-15,2025-12-15,High,Audit Auth Service #56,Software Engineering,No,15,0,0,0,,0,15,0,On Time
+4552,TSK-00128,2025-12-01,2025-12-08,2025-12-12,2025-12-11,,2025-12-12,2025-12-11,Medium,Automate Quarterly Audit Report #90,Data Engineering & AI,No,7,1,1,4,Scope Expansion,-1,10,0,Early
+4553,TSK-00352,2025-12-01,2025-12-10,,2025-12-10,Monthly,2025-12-10,2025-12-10,Medium,Implement Dashboard UI #48,Software Engineering,Yes,9,0,0,0,,0,9,0,On Time
+4554,TSK-00512,2025-12-01,2025-12-16,2025-12-21,2025-12-22,,2025-12-21,2025-12-22,High,Optimize Cloud Storage Cluster #25,Quality Assurance,No,15,1,2,5,Resource Reallocation,1,21,1,Delayed
+4555,TSK-00862,2025-12-01,2025-12-08,,2025-12-09,,2025-12-08,2025-12-09,Low,Refactor Cloud Storage Cluster #65,Software Engineering,No,7,0,0,0,,1,8,1,Delayed
+4556,TSK-01025,2025-12-01,2025-12-10,,2025-12-10,,2025-12-10,2025-12-10,High,Design User Onboarding Flow #44,Finance & Compliance,No,9,0,0,0,,0,9,0,On Time
+4557,TSK-01222,2025-12-01,2025-12-10,,2025-12-08,,2025-12-10,2025-12-08,Urgent,Audit Performance Profiling #99,Data Engineering & AI,No,9,0,0,0,,-2,7,0,Early
+4558,TSK-01265,2025-12-01,2025-12-12,,2025-12-13,,2025-12-12,2025-12-13,Medium,Migrate Security Patch #60,Software Engineering,No,11,0,0,0,,1,12,1,Delayed
+4559,TSK-01458,2025-12-01,2025-12-07,,2025-12-05,Daily,2025-12-07,2025-12-05,Medium,Optimize Cloud Storage Cluster #44,Software Engineering,Yes,6,0,0,0,,-2,4,0,Early
+4560,TSK-01644,2025-12-01,2025-12-15,,2025-12-16,,2025-12-15,2025-12-16,Medium,Optimize Billing Pipeline #25,DevOps & Infrastructure,No,14,0,0,0,,1,15,1,Delayed
+4561,TSK-01768,2025-12-01,2025-12-04,2025-12-06,2025-12-03,Weekly,2025-12-06,2025-12-03,High,Analyze API Gateway #43,Product Design,Yes,3,1,1,2,Client Feedback Delay,-3,2,0,Early
+4562,TSK-01953,2025-12-01,2025-12-09,,2025-12-09,Monthly,2025-12-09,2025-12-09,Low,Automate API Gateway #10,Product Design,Yes,8,0,0,0,,0,8,0,On Time
+4563,TSK-02019,2025-12-01,2025-12-08,,2025-12-07,Monthly,2025-12-08,2025-12-07,High,Review Quarterly Audit Report #21,Product Design,Yes,7,0,0,0,,-1,6,0,Early
+4564,TSK-02295,2025-12-01,2025-12-08,,2025-12-07,Monthly,2025-12-08,2025-12-07,High,Optimize Auth Service #82,Marketing & Content,Yes,7,0,0,0,,-1,6,0,Early
+4565,TSK-02431,2025-12-01,2025-12-07,,2025-12-06,Bi-weekly,2025-12-07,2025-12-06,High,Migrate Database Indexing #99,Data Engineering & AI,Yes,6,0,0,0,,-1,5,0,Early
+4566,TSK-02465,2025-12-01,2025-12-05,,2025-12-03,Weekly,2025-12-05,2025-12-03,Medium,Deploy API Gateway #36,Software Engineering,Yes,4,0,0,0,,-2,2,0,Early
+4567,TSK-02626,2025-12-01,2025-12-08,,2025-12-06,Daily,2025-12-08,2025-12-06,High,Analyze API Gateway #42,DevOps & Infrastructure,Yes,7,0,0,0,,-2,5,0,Early
+4568,TSK-02628,2025-12-01,2025-12-13,,2025-12-13,,2025-12-13,2025-12-13,Urgent,Analyze Cloud Storage Cluster #80,Finance & Compliance,No,12,0,0,0,,0,12,0,On Time
+4569,TSK-02857,2025-12-01,2025-12-13,,2025-12-12,,2025-12-13,2025-12-12,High,Deploy User Onboarding Flow #10,DevOps & Infrastructure,No,12,0,0,0,,-1,11,0,Early
+4570,TSK-03081,2025-12-01,2025-12-09,2025-12-12,2025-12-13,Daily,2025-12-12,2025-12-13,Low,Migrate Auth Service #86,Marketing & Content,Yes,8,1,2,3,Dependency Block,1,12,1,Delayed
+4571,TSK-03190,2025-12-01,2025-12-12,,2025-12-13,,2025-12-12,2025-12-13,Medium,Optimize Performance Profiling #58,Quality Assurance,No,11,0,0,0,,1,12,1,Delayed
+4572,TSK-03203,2025-12-01,2025-12-06,,2025-12-07,,2025-12-06,2025-12-07,Medium,Automate Database Indexing #62,Software Engineering,No,5,0,0,0,,1,6,1,Delayed
+4573,TSK-03889,2025-12-01,2025-12-09,,2025-12-08,,2025-12-09,2025-12-08,Medium,Migrate API Gateway #44,Operations,No,8,0,0,0,,-1,7,0,Early
+4574,TSK-04739,2025-12-01,2025-12-06,,2025-12-04,Bi-weekly,2025-12-06,2025-12-04,High,Migrate Security Patch #33,Marketing & Content,Yes,5,0,0,0,,-2,3,0,Early
+4575,TSK-04935,2025-12-01,2025-12-07,,2025-12-07,,2025-12-07,2025-12-07,Medium,Refactor Dashboard UI #57,Finance & Compliance,No,6,0,0,0,,0,6,0,On Time
+4576,TSK-00038,2025-12-02,2025-12-13,2025-12-19,2025-12-20,Monthly,2025-12-19,2025-12-20,Low,Deploy API Gateway #79,Product Design,Yes,11,1,1,6,Client Feedback Delay,1,18,1,Delayed
+4577,TSK-00552,2025-12-02,2025-12-10,,2025-12-09,,2025-12-10,2025-12-09,High,Analyze Security Patch #46,DevOps & Infrastructure,No,8,0,0,0,,-1,7,0,Early
+4578,TSK-00666,2025-12-02,2025-12-08,2025-12-10,2025-12-09,,2025-12-10,2025-12-09,High,Migrate Quarterly Audit Report #65,Marketing & Content,No,6,1,1,2,Client Feedback Delay,-1,7,0,Early
+4579,TSK-01088,2025-12-02,2025-12-15,2025-12-23,2025-12-22,,2025-12-23,2025-12-22,High,Optimize Database Indexing #97,DevOps & Infrastructure,No,13,1,1,8,Scope Expansion,-1,20,0,Early
+4580,TSK-01322,2025-12-02,2025-12-12,,2025-12-12,,2025-12-12,2025-12-12,Medium,Audit Billing Pipeline #33,Finance & Compliance,No,10,0,0,0,,0,10,0,On Time
+4581,TSK-01569,2025-12-02,2025-12-09,,2025-12-10,,2025-12-09,2025-12-10,Medium,Deploy User Onboarding Flow #93,Data Engineering & AI,No,7,0,0,0,,1,8,1,Delayed
+4582,TSK-02039,2025-12-02,2025-12-06,,2025-12-05,Weekly,2025-12-06,2025-12-05,Medium,Review Database Indexing #21,Marketing & Content,Yes,4,0,0,0,,-1,3,0,Early
+4583,TSK-02054,2025-12-02,2025-12-12,,2025-12-12,,2025-12-12,2025-12-12,Medium,Review Cloud Storage Cluster #50,Software Engineering,No,10,0,0,0,,0,10,0,On Time
+4584,TSK-02238,2025-12-02,2025-12-07,,2025-12-08,,2025-12-07,2025-12-08,Medium,Implement Dashboard UI #98,DevOps & Infrastructure,No,5,0,0,0,,1,6,1,Delayed
+4585,TSK-02364,2025-12-02,2025-12-14,,2025-12-13,,2025-12-14,2025-12-13,Medium,Implement API Gateway #57,Data Engineering & AI,No,12,0,0,0,,-1,11,0,Early
+4586,TSK-02429,2025-12-02,2025-12-05,,2025-12-02,Weekly,2025-12-05,2025-12-02,High,Deploy Billing Pipeline #10,Marketing & Content,Yes,3,0,0,0,,-3,1,0,Early
+4587,TSK-02513,2025-12-02,2025-12-16,,2025-12-17,,2025-12-16,2025-12-17,High,Deploy Cloud Storage Cluster #94,DevOps & Infrastructure,No,14,0,0,0,,1,15,1,Delayed
+4588,TSK-02720,2025-12-02,2025-12-16,2025-12-22,2025-12-21,,2025-12-22,2025-12-21,Urgent,Design Auth Service #28,Operations,No,14,1,1,6,Scope Expansion,-1,19,0,Early
+4589,TSK-02788,2025-12-02,2025-12-07,,2025-12-07,Daily,2025-12-07,2025-12-07,Low,Optimize Quarterly Audit Report #16,DevOps & Infrastructure,Yes,5,0,0,0,,0,5,0,On Time
+4590,TSK-02927,2025-12-02,2025-12-11,2025-12-14,2025-12-10,Monthly,2025-12-14,2025-12-10,Urgent,Analyze Performance Profiling #46,Product Design,Yes,9,1,2,3,Dependency Block,-4,8,0,Early
+4591,TSK-03193,2025-12-02,2025-12-07,2025-12-10,2025-12-08,,2025-12-10,2025-12-08,Urgent,Migrate User Onboarding Flow #41,Quality Assurance,No,5,1,1,3,Client Feedback Delay,-2,6,0,Early
+4592,TSK-03303,2025-12-02,2025-12-08,,2025-12-07,Weekly,2025-12-08,2025-12-07,Low,Review Database Indexing #15,Operations,Yes,6,0,0,0,,-1,5,0,Early
+4593,TSK-03398,2025-12-02,2025-12-19,2025-12-25,2025-12-28,,2025-12-25,2025-12-28,Low,Review Cloud Storage Cluster #93,Data Engineering & AI,No,17,1,2,6,Technical Roadblock,3,26,1,Delayed
+4594,TSK-03958,2025-12-02,2025-12-17,2025-12-24,2025-12-25,,2025-12-24,2025-12-25,Medium,Automate Quarterly Audit Report #69,Software Engineering,No,15,1,1,7,Scope Expansion,1,23,1,Delayed
+4595,TSK-04046,2025-12-02,2025-12-13,,2025-12-15,Monthly,2025-12-13,2025-12-15,Low,Review Auth Service #34,Marketing & Content,Yes,11,0,0,0,,2,13,1,Delayed
+4596,TSK-04301,2025-12-02,2025-12-07,,2025-12-07,,2025-12-07,2025-12-07,Medium,Migrate User Onboarding Flow #20,Quality Assurance,No,5,0,0,0,,0,5,0,On Time
+4597,TSK-04434,2025-12-02,2025-12-08,,2025-12-07,,2025-12-08,2025-12-07,Medium,Review Cloud Storage Cluster #88,DevOps & Infrastructure,No,6,0,0,0,,-1,5,0,Early
+4598,TSK-04449,2025-12-02,2025-12-07,,2025-12-05,Bi-weekly,2025-12-07,2025-12-05,High,Analyze Database Indexing #20,Data Engineering & AI,Yes,5,0,0,0,,-2,3,0,Early
+4599,TSK-04738,2025-12-02,2025-12-09,,2025-12-09,,2025-12-09,2025-12-09,Medium,Deploy Dashboard UI #98,Operations,No,7,0,0,0,,0,7,0,On Time
+4600,TSK-04859,2025-12-02,2025-12-12,2025-12-16,2025-12-17,,2025-12-16,2025-12-17,Medium,Automate Security Patch #70,Finance & Compliance,No,10,1,1,4,Dependency Block,1,15,1,Delayed
+4601,TSK-04912,2025-12-02,2025-12-12,,2025-12-11,Monthly,2025-12-12,2025-12-11,Medium,Analyze User Onboarding Flow #58,Operations,Yes,10,0,0,0,,-1,9,0,Early
+4602,TSK-00040,2025-12-03,2025-12-09,,2025-12-09,,2025-12-09,2025-12-09,Medium,Design Security Patch #49,Software Engineering,No,6,0,0,0,,0,6,0,On Time
+4603,TSK-00489,2025-12-03,2025-12-11,2025-12-14,2025-12-13,,2025-12-14,2025-12-13,High,Automate User Onboarding Flow #47,Software Engineering,No,8,1,1,3,Client Feedback Delay,-1,10,0,Early
+4604,TSK-00611,2025-12-03,2025-12-11,,2025-12-09,Weekly,2025-12-11,2025-12-09,Medium,Refactor User Onboarding Flow #70,Finance & Compliance,Yes,8,0,0,0,,-2,6,0,Early
+4605,TSK-00656,2025-12-03,2025-12-19,,2025-12-23,,2025-12-19,2025-12-23,Low,Refactor Security Patch #12,Software Engineering,No,16,0,0,0,,4,20,1,Delayed
+4606,TSK-00701,2025-12-03,2025-12-08,,2025-12-08,,2025-12-08,2025-12-08,Medium,Migrate User Onboarding Flow #98,Finance & Compliance,No,5,0,0,0,,0,5,0,On Time
+4607,TSK-00715,2025-12-03,2025-12-11,,2025-12-10,Daily,2025-12-11,2025-12-10,Medium,Design Auth Service #53,Software Engineering,Yes,8,0,0,0,,-1,7,0,Early
+4608,TSK-00717,2025-12-03,2025-12-12,,2025-12-11,,2025-12-12,2025-12-11,High,Migrate API Gateway #52,Product Design,No,9,0,0,0,,-1,8,0,Early
+4609,TSK-00773,2025-12-03,2025-12-11,2025-12-14,2025-12-14,,2025-12-14,2025-12-14,High,Deploy API Gateway #16,Data Engineering & AI,No,8,1,1,3,Resource Reallocation,0,11,0,On Time
+4610,TSK-00775,2025-12-03,2025-12-07,,2025-12-04,Daily,2025-12-07,2025-12-04,Urgent,Design Auth Service #37,Data Engineering & AI,Yes,4,0,0,0,,-3,1,0,Early
+4611,TSK-00785,2025-12-03,2025-12-12,,2025-12-13,,2025-12-12,2025-12-13,Medium,Audit Billing Pipeline #22,Operations,No,9,0,0,0,,1,10,1,Delayed
+4612,TSK-00788,2025-12-03,2025-12-13,,2025-12-16,,2025-12-13,2025-12-16,Low,Analyze Billing Pipeline #41,DevOps & Infrastructure,No,10,0,0,0,,3,13,1,Delayed
+4613,TSK-01170,2025-12-03,2025-12-09,,2025-12-07,,2025-12-09,2025-12-07,High,Deploy User Onboarding Flow #11,Finance & Compliance,No,6,0,0,0,,-2,4,0,Early
+4614,TSK-01376,2025-12-03,2025-12-07,,2025-12-04,Daily,2025-12-07,2025-12-04,Medium,Design Database Indexing #19,Software Engineering,Yes,4,0,0,0,,-3,1,0,Early
+4615,TSK-01582,2025-12-03,2025-12-23,,2025-12-26,,2025-12-23,2025-12-26,Low,Refactor API Gateway #67,Software Engineering,No,20,0,0,0,,3,23,1,Delayed
+4616,TSK-01677,2025-12-03,2025-12-16,,2025-12-16,,2025-12-16,2025-12-16,Urgent,Migrate Performance Profiling #96,DevOps & Infrastructure,No,13,0,0,0,,0,13,0,On Time
+4617,TSK-01784,2025-12-03,2025-12-08,,2025-12-05,Weekly,2025-12-08,2025-12-05,Medium,Automate Auth Service #27,Data Engineering & AI,Yes,5,0,0,0,,-3,2,0,Early
+4618,TSK-01951,2025-12-03,2025-12-10,,2025-12-13,,2025-12-10,2025-12-13,Low,Optimize User Onboarding Flow #51,Finance & Compliance,No,7,0,0,0,,3,10,1,Delayed
+4619,TSK-02273,2025-12-03,2025-12-06,,2025-12-04,Weekly,2025-12-06,2025-12-04,Medium,Automate Performance Profiling #65,Finance & Compliance,Yes,3,0,0,0,,-2,1,0,Early
+4620,TSK-02842,2025-12-03,2025-12-08,,2025-12-07,Daily,2025-12-08,2025-12-07,Medium,Analyze Quarterly Audit Report #25,Software Engineering,Yes,5,0,0,0,,-1,4,0,Early
+4621,TSK-03298,2025-12-03,2025-12-08,,2025-12-06,Daily,2025-12-08,2025-12-06,High,Refactor Security Patch #49,Data Engineering & AI,Yes,5,0,0,0,,-2,3,0,Early
+4622,TSK-03500,2025-12-03,2025-12-13,,2025-12-15,,2025-12-13,2025-12-15,Low,Deploy Cloud Storage Cluster #79,DevOps & Infrastructure,No,10,0,0,0,,2,12,1,Delayed
+4623,TSK-03606,2025-12-03,2025-12-10,,2025-12-07,Monthly,2025-12-10,2025-12-07,High,Refactor Database Indexing #51,Operations,Yes,7,0,0,0,,-3,4,0,Early
+4624,TSK-03666,2025-12-03,2025-12-11,,2025-12-09,Daily,2025-12-11,2025-12-09,Medium,Automate Cloud Storage Cluster #65,Operations,Yes,8,0,0,0,,-2,6,0,Early
+4625,TSK-03968,2025-12-03,2025-12-09,,2025-12-08,Daily,2025-12-09,2025-12-08,Medium,Deploy Security Patch #62,Product Design,Yes,6,0,0,0,,-1,5,0,Early
+4626,TSK-03972,2025-12-03,2025-12-15,,2025-12-14,Monthly,2025-12-15,2025-12-14,Medium,Design Cloud Storage Cluster #42,Finance & Compliance,Yes,12,0,0,0,,-1,11,0,Early
+4627,TSK-00333,2025-12-04,2025-12-11,,2025-12-09,Weekly,2025-12-11,2025-12-09,Medium,Deploy Billing Pipeline #83,Quality Assurance,Yes,7,0,0,0,,-2,5,0,Early
+4628,TSK-00522,2025-12-04,2025-12-14,2025-12-19,2025-12-21,,2025-12-19,2025-12-21,Low,Optimize Database Indexing #70,Operations,No,10,1,1,5,Client Feedback Delay,2,17,1,Delayed
+4629,TSK-00649,2025-12-04,2025-12-21,,2025-12-23,,2025-12-21,2025-12-23,Low,Implement Billing Pipeline #61,Data Engineering & AI,No,17,0,0,0,,2,19,1,Delayed
+4630,TSK-01196,2025-12-04,2025-12-11,,2025-12-09,Daily,2025-12-11,2025-12-09,Medium,Optimize Performance Profiling #71,Operations,Yes,7,0,0,0,,-2,5,0,Early
+4631,TSK-01660,2025-12-04,2025-12-14,,2025-12-13,,2025-12-14,2025-12-13,Medium,Analyze API Gateway #99,Finance & Compliance,No,10,0,0,0,,-1,9,0,Early
+4632,TSK-02281,2025-12-04,2025-12-16,2025-12-21,2025-12-20,,2025-12-21,2025-12-20,High,Analyze Database Indexing #97,Marketing & Content,No,12,1,2,5,Technical Roadblock,-1,16,0,Early
+4633,TSK-02844,2025-12-04,2025-12-15,,2025-12-14,,2025-12-15,2025-12-14,Urgent,Optimize Quarterly Audit Report #40,Marketing & Content,No,11,0,0,0,,-1,10,0,Early
+4634,TSK-03321,2025-12-04,2025-12-09,,2025-12-05,Daily,2025-12-09,2025-12-05,High,Optimize Quarterly Audit Report #78,Finance & Compliance,Yes,5,0,0,0,,-4,1,0,Early
+4635,TSK-04156,2025-12-04,2025-12-10,,2025-12-07,Bi-weekly,2025-12-10,2025-12-07,Urgent,Design Database Indexing #57,Product Design,Yes,6,0,0,0,,-3,3,0,Early
+4636,TSK-04248,2025-12-04,2025-12-07,,2025-12-04,Weekly,2025-12-07,2025-12-04,Medium,Analyze Database Indexing #93,Operations,Yes,3,0,0,0,,-3,1,0,Early
+4637,TSK-04481,2025-12-04,2025-12-11,,2025-12-10,Monthly,2025-12-11,2025-12-10,Medium,Review Security Patch #88,DevOps & Infrastructure,Yes,7,0,0,0,,-1,6,0,Early
+4638,TSK-04670,2025-12-04,2025-12-12,2025-12-16,2025-12-15,,2025-12-16,2025-12-15,Medium,Review API Gateway #27,Marketing & Content,No,8,1,1,4,Resource Reallocation,-1,11,0,Early
+4639,TSK-04887,2025-12-04,2025-12-12,2025-12-16,2025-12-16,Monthly,2025-12-16,2025-12-16,Low,Migrate Performance Profiling #87,Product Design,Yes,8,1,1,4,Client Feedback Delay,0,12,0,On Time
+4640,TSK-00045,2025-12-05,2025-12-26,2026-01-05,2026-01-08,,2026-01-05,2026-01-08,Low,Audit User Onboarding Flow #98,Finance & Compliance,No,21,1,2,10,Client Feedback Delay,3,34,1,Delayed
+4641,TSK-00316,2025-12-05,2025-12-22,2025-12-30,2026-01-01,,2025-12-30,2026-01-01,Medium,Migrate Database Indexing #68,Software Engineering,No,17,1,1,8,Scope Expansion,2,27,1,Delayed
+4642,TSK-00350,2025-12-05,2025-12-19,2025-12-23,2025-12-25,,2025-12-23,2025-12-25,Low,Optimize Performance Profiling #77,Quality Assurance,No,14,1,1,4,Dependency Block,2,20,1,Delayed
+4643,TSK-00889,2025-12-05,2025-12-11,,2025-12-12,,2025-12-11,2025-12-12,Medium,Migrate Security Patch #19,Data Engineering & AI,No,6,0,0,0,,1,7,1,Delayed
+4644,TSK-01255,2025-12-05,2025-12-15,2025-12-21,2025-12-20,Bi-weekly,2025-12-21,2025-12-20,High,Automate Dashboard UI #40,DevOps & Infrastructure,Yes,10,1,1,6,Dependency Block,-1,15,0,Early
+4645,TSK-02192,2025-12-05,2025-12-11,2025-12-14,2025-12-14,,2025-12-14,2025-12-14,Medium,Migrate Dashboard UI #94,Product Design,No,6,1,1,3,Technical Roadblock,0,9,0,On Time
+4646,TSK-02277,2025-12-05,2025-12-09,,2025-12-08,Daily,2025-12-09,2025-12-08,Medium,Deploy Billing Pipeline #47,Data Engineering & AI,Yes,4,0,0,0,,-1,3,0,Early
+4647,TSK-02337,2025-12-05,2025-12-17,,2025-12-18,,2025-12-17,2025-12-18,Medium,Refactor Dashboard UI #14,Marketing & Content,No,12,0,0,0,,1,13,1,Delayed
+4648,TSK-03202,2025-12-05,2025-12-13,,2025-12-14,Monthly,2025-12-13,2025-12-14,Low,Migrate Cloud Storage Cluster #39,Operations,Yes,8,0,0,0,,1,9,1,Delayed
+4649,TSK-03300,2025-12-05,2025-12-16,,2025-12-17,,2025-12-16,2025-12-17,High,Automate Cloud Storage Cluster #68,Software Engineering,No,11,0,0,0,,1,12,1,Delayed
+4650,TSK-03385,2025-12-05,2025-12-16,2025-12-20,2025-12-21,,2025-12-20,2025-12-21,High,Review Auth Service #46,Finance & Compliance,No,11,1,1,4,Resource Reallocation,1,16,1,Delayed
+4651,TSK-03495,2025-12-05,2025-12-14,2025-12-17,2025-12-18,,2025-12-17,2025-12-18,Medium,Analyze User Onboarding Flow #57,Marketing & Content,No,9,1,2,3,Scope Expansion,1,13,1,Delayed
+4652,TSK-03504,2025-12-05,2025-12-20,2025-12-28,2025-12-28,,2025-12-28,2025-12-28,High,Deploy Performance Profiling #39,Product Design,No,15,1,1,8,Resource Reallocation,0,23,0,On Time
+4653,TSK-04881,2025-12-05,2025-12-14,,2025-12-15,Daily,2025-12-14,2025-12-15,Low,Optimize Dashboard UI #90,Marketing & Content,Yes,9,0,0,0,,1,10,1,Delayed
+4654,TSK-02765,2025-12-06,2025-12-18,,2025-12-19,,2025-12-18,2025-12-19,Medium,Audit Dashboard UI #96,Marketing & Content,No,12,0,0,0,,1,13,1,Delayed
+4655,TSK-00028,2025-12-08,2025-12-14,,2025-12-13,Daily,2025-12-14,2025-12-13,Medium,Refactor User Onboarding Flow #73,DevOps & Infrastructure,Yes,6,0,0,0,,-1,5,0,Early
+4656,TSK-00868,2025-12-08,2025-12-13,,2025-12-09,Daily,2025-12-13,2025-12-09,High,Implement Billing Pipeline #45,Operations,Yes,5,0,0,0,,-4,1,0,Early
+4657,TSK-00928,2025-12-08,2025-12-14,,2025-12-16,Weekly,2025-12-14,2025-12-16,Low,Analyze Cloud Storage Cluster #17,DevOps & Infrastructure,Yes,6,0,0,0,,2,8,1,Delayed
+4658,TSK-01135,2025-12-08,2025-12-13,,2025-12-11,Weekly,2025-12-13,2025-12-11,High,Optimize Auth Service #99,Data Engineering & AI,Yes,5,0,0,0,,-2,3,0,Early
+4659,TSK-01299,2025-12-08,2025-12-26,2026-01-03,2026-01-06,,2026-01-03,2026-01-06,Low,Migrate Auth Service #13,Operations,No,18,1,1,8,Client Feedback Delay,3,29,1,Delayed
+4660,TSK-01425,2025-12-08,2025-12-19,,2025-12-21,,2025-12-19,2025-12-21,Low,Implement Security Patch #98,Quality Assurance,No,11,0,0,0,,2,13,1,Delayed
+4661,TSK-01534,2025-12-08,2025-12-21,2025-12-26,2025-12-29,,2025-12-26,2025-12-29,Low,Deploy Auth Service #44,Quality Assurance,No,13,1,1,5,Scope Expansion,3,21,1,Delayed
+4662,TSK-01860,2025-12-08,2025-12-18,,2025-12-16,Bi-weekly,2025-12-18,2025-12-16,High,Migrate Billing Pipeline #25,Operations,Yes,10,0,0,0,,-2,8,0,Early
+4663,TSK-02106,2025-12-08,2025-12-13,,2025-12-12,Daily,2025-12-13,2025-12-12,Low,Automate Security Patch #40,Software Engineering,Yes,5,0,0,0,,-1,4,0,Early
+4664,TSK-03173,2025-12-08,2025-12-25,2025-12-31,2026-01-01,,2025-12-31,2026-01-01,Medium,Deploy User Onboarding Flow #18,Marketing & Content,No,17,1,1,6,Scope Expansion,1,24,1,Delayed
+4665,TSK-03312,2025-12-08,2025-12-14,2025-12-17,2025-12-15,,2025-12-17,2025-12-15,High,Analyze Billing Pipeline #33,Quality Assurance,No,6,1,1,3,Resource Reallocation,-2,7,0,Early
+4666,TSK-03331,2025-12-08,2025-12-13,,2025-12-11,,2025-12-13,2025-12-11,Urgent,Review API Gateway #30,Quality Assurance,No,5,0,0,0,,-2,3,0,Early
+4667,TSK-03360,2025-12-08,2025-12-26,2026-01-03,2026-01-06,,2026-01-03,2026-01-06,Low,Analyze Quarterly Audit Report #61,Marketing & Content,No,18,1,1,8,Dependency Block,3,29,1,Delayed
+4668,TSK-03817,2025-12-08,2025-12-18,,2025-12-19,,2025-12-18,2025-12-19,High,Analyze Quarterly Audit Report #35,Software Engineering,No,10,0,0,0,,1,11,1,Delayed
+4669,TSK-04167,2025-12-08,2025-12-19,,2025-12-19,,2025-12-19,2025-12-19,High,Deploy Auth Service #76,Quality Assurance,No,11,0,0,0,,0,11,0,On Time
+4670,TSK-04283,2025-12-08,2025-12-12,,2025-12-10,Weekly,2025-12-12,2025-12-10,Medium,Review Auth Service #50,Marketing & Content,Yes,4,0,0,0,,-2,2,0,Early
+4671,TSK-04355,2025-12-08,2025-12-28,,2026-01-01,,2025-12-28,2026-01-01,Low,Review Database Indexing #99,Quality Assurance,No,20,0,0,0,,4,24,1,Delayed
+4672,TSK-04537,2025-12-08,2025-12-12,,2025-12-09,Weekly,2025-12-12,2025-12-09,Medium,Deploy Auth Service #80,Finance & Compliance,Yes,4,0,0,0,,-3,1,0,Early
+4673,TSK-00537,2025-12-09,2025-12-24,2025-12-29,2025-12-31,,2025-12-29,2025-12-31,High,Audit Database Indexing #81,DevOps & Infrastructure,No,15,1,1,5,Client Feedback Delay,2,22,1,Delayed
+4674,TSK-00677,2025-12-09,2025-12-22,2025-12-30,2025-12-31,,2025-12-30,2025-12-31,Medium,Review Auth Service #47,Marketing & Content,No,13,1,1,8,Dependency Block,1,22,1,Delayed
+4675,TSK-00845,2025-12-09,2025-12-20,,2025-12-20,,2025-12-20,2025-12-20,High,Refactor Billing Pipeline #31,Data Engineering & AI,No,11,0,0,0,,0,11,0,On Time
+4676,TSK-01013,2025-12-09,2025-12-24,2025-12-31,2026-01-02,,2025-12-31,2026-01-02,Medium,Analyze Performance Profiling #76,Quality Assurance,No,15,1,1,7,Client Feedback Delay,2,24,1,Delayed
+4677,TSK-01465,2025-12-09,2025-12-18,,2025-12-17,,2025-12-18,2025-12-17,High,Analyze Quarterly Audit Report #38,Software Engineering,No,9,0,0,0,,-1,8,0,Early
+4678,TSK-02416,2025-12-09,2025-12-16,,2025-12-15,Weekly,2025-12-16,2025-12-15,Medium,Implement API Gateway #34,DevOps & Infrastructure,Yes,7,0,0,0,,-1,6,0,Early
+4679,TSK-02461,2025-12-09,2025-12-20,,2025-12-20,,2025-12-20,2025-12-20,Medium,Refactor Auth Service #86,Quality Assurance,No,11,0,0,0,,0,11,0,On Time
+4680,TSK-02528,2025-12-09,2025-12-13,,2025-12-13,Daily,2025-12-13,2025-12-13,Low,Implement User Onboarding Flow #29,Quality Assurance,Yes,4,0,0,0,,0,4,0,On Time
+4681,TSK-02611,2025-12-09,2025-12-20,,2025-12-21,,2025-12-20,2025-12-21,Medium,Refactor Performance Profiling #75,Data Engineering & AI,No,11,0,0,0,,1,12,1,Delayed
+4682,TSK-02913,2025-12-09,2025-12-16,,2025-12-17,,2025-12-16,2025-12-17,Medium,Design Database Indexing #97,Operations,No,7,0,0,0,,1,8,1,Delayed
+4683,TSK-02919,2025-12-09,2025-12-21,,2025-12-22,Monthly,2025-12-21,2025-12-22,Low,Analyze Security Patch #52,Product Design,Yes,12,0,0,0,,1,13,1,Delayed
+4684,TSK-03273,2025-12-09,2025-12-23,2025-12-30,2025-12-29,,2025-12-30,2025-12-29,High,Automate Cloud Storage Cluster #99,Marketing & Content,No,14,1,1,7,Scope Expansion,-1,20,0,Early
+4685,TSK-03622,2025-12-09,2025-12-17,,2025-12-17,,2025-12-17,2025-12-17,Medium,Optimize User Onboarding Flow #95,Finance & Compliance,No,8,0,0,0,,0,8,0,On Time
+4686,TSK-03652,2025-12-09,2025-12-16,,2025-12-18,,2025-12-16,2025-12-18,Low,Audit Dashboard UI #66,DevOps & Infrastructure,No,7,0,0,0,,2,9,1,Delayed
+4687,TSK-03815,2025-12-09,2025-12-15,,2025-12-15,Weekly,2025-12-15,2025-12-15,Low,Automate Billing Pipeline #52,Quality Assurance,Yes,6,0,0,0,,0,6,0,On Time
+4688,TSK-04067,2025-12-09,2025-12-25,,2025-12-28,,2025-12-25,2025-12-28,Low,Audit Performance Profiling #84,Marketing & Content,No,16,0,0,0,,3,19,1,Delayed
+4689,TSK-04290,2025-12-09,2025-12-14,,2025-12-10,Weekly,2025-12-14,2025-12-10,Urgent,Analyze API Gateway #99,Software Engineering,Yes,5,0,0,0,,-4,1,0,Early
+4690,TSK-04616,2025-12-09,2025-12-24,,2025-12-26,,2025-12-24,2025-12-26,Medium,Design Database Indexing #54,Data Engineering & AI,No,15,0,0,0,,2,17,1,Delayed
+4691,TSK-00136,2025-12-10,2025-12-19,,2025-12-19,,2025-12-19,2025-12-19,Medium,Automate Database Indexing #41,Operations,No,9,0,0,0,,0,9,0,On Time
+4692,TSK-00235,2025-12-10,2025-12-13,,2025-12-11,Weekly,2025-12-13,2025-12-11,Medium,Refactor Database Indexing #80,DevOps & Infrastructure,Yes,3,0,0,0,,-2,1,0,Early
+4693,TSK-00246,2025-12-10,2025-12-20,,2025-12-20,,2025-12-20,2025-12-20,Urgent,Deploy Security Patch #80,Operations,No,10,0,0,0,,0,10,0,On Time
+4694,TSK-00392,2025-12-10,2025-12-21,,2025-12-21,,2025-12-21,2025-12-21,Medium,Review API Gateway #86,Quality Assurance,No,11,0,0,0,,0,11,0,On Time
+4695,TSK-00477,2025-12-10,2025-12-21,,2025-12-23,,2025-12-21,2025-12-23,Low,Refactor User Onboarding Flow #91,Marketing & Content,No,11,0,0,0,,2,13,1,Delayed
+4696,TSK-00658,2025-12-10,2025-12-20,2025-12-25,2025-12-26,,2025-12-25,2025-12-26,Medium,Analyze API Gateway #82,Data Engineering & AI,No,10,1,1,5,Scope Expansion,1,16,1,Delayed
+4697,TSK-00858,2025-12-10,2025-12-20,,2025-12-18,Bi-weekly,2025-12-20,2025-12-18,High,Design Cloud Storage Cluster #85,Marketing & Content,Yes,10,0,0,0,,-2,8,0,Early
+4698,TSK-00864,2025-12-10,2025-12-17,2025-12-20,2025-12-20,,2025-12-20,2025-12-20,Medium,Refactor Security Patch #37,Finance & Compliance,No,7,1,1,3,Dependency Block,0,10,0,On Time
+4699,TSK-00975,2025-12-10,2025-12-22,,2025-12-23,,2025-12-22,2025-12-23,High,Review Quarterly Audit Report #54,Quality Assurance,No,12,0,0,0,,1,13,1,Delayed
+4700,TSK-01361,2025-12-10,2025-12-18,,2025-12-18,,2025-12-18,2025-12-18,High,Refactor Auth Service #89,Finance & Compliance,No,8,0,0,0,,0,8,0,On Time
+4701,TSK-01837,2025-12-10,2025-12-23,,2025-12-24,,2025-12-23,2025-12-24,Medium,Migrate Cloud Storage Cluster #17,Software Engineering,No,13,0,0,0,,1,14,1,Delayed
+4702,TSK-02371,2025-12-10,2025-12-18,,2025-12-18,,2025-12-18,2025-12-18,High,Audit Dashboard UI #87,Software Engineering,No,8,0,0,0,,0,8,0,On Time
+4703,TSK-02649,2025-12-10,2025-12-20,,2025-12-21,,2025-12-20,2025-12-21,High,Design User Onboarding Flow #47,Software Engineering,No,10,0,0,0,,1,11,1,Delayed
+4704,TSK-02715,2025-12-10,2025-12-14,,2025-12-12,Weekly,2025-12-14,2025-12-12,Medium,Refactor API Gateway #74,DevOps & Infrastructure,Yes,4,0,0,0,,-2,2,0,Early
+4705,TSK-03123,2025-12-10,2025-12-20,,2025-12-22,,2025-12-20,2025-12-22,Low,Deploy Auth Service #82,Operations,No,10,0,0,0,,2,12,1,Delayed
+4706,TSK-03605,2025-12-10,2025-12-25,,2025-12-29,,2025-12-25,2025-12-29,Low,Optimize API Gateway #36,Data Engineering & AI,No,15,0,0,0,,4,19,1,Delayed
+4707,TSK-03615,2025-12-10,2025-12-24,2025-12-31,2026-01-04,,2025-12-31,2026-01-04,Low,Audit Performance Profiling #99,Marketing & Content,No,14,1,1,7,Resource Reallocation,4,25,1,Delayed
+4708,TSK-04095,2025-12-10,2025-12-20,,2025-12-21,,2025-12-20,2025-12-21,Medium,Review Dashboard UI #40,DevOps & Infrastructure,No,10,0,0,0,,1,11,1,Delayed
+4709,TSK-04690,2025-12-10,2025-12-19,,2025-12-19,Bi-weekly,2025-12-19,2025-12-19,Low,Refactor Performance Profiling #98,Operations,Yes,9,0,0,0,,0,9,0,On Time
+4710,TSK-04969,2025-12-10,2025-12-18,,2025-12-15,Daily,2025-12-18,2025-12-15,Medium,Automate Performance Profiling #60,Data Engineering & AI,Yes,8,0,0,0,,-3,5,0,Early
+4711,TSK-00216,2025-12-11,2025-12-16,,2025-12-13,Weekly,2025-12-16,2025-12-13,Medium,Automate Billing Pipeline #69,Quality Assurance,Yes,5,0,0,0,,-3,2,0,Early
+4712,TSK-00367,2025-12-11,2025-12-22,2025-12-27,2025-12-25,,2025-12-27,2025-12-25,Urgent,Migrate User Onboarding Flow #34,Data Engineering & AI,No,11,1,1,5,Client Feedback Delay,-2,14,0,Early
+4713,TSK-00402,2025-12-11,2025-12-16,,2025-12-13,Weekly,2025-12-16,2025-12-13,Urgent,Automate Auth Service #62,Product Design,Yes,5,0,0,0,,-3,2,0,Early
+4714,TSK-00684,2025-12-11,2025-12-21,,2025-12-21,,2025-12-21,2025-12-21,Medium,Analyze Dashboard UI #90,Marketing & Content,No,10,0,0,0,,0,10,0,On Time
+4715,TSK-00746,2025-12-11,2025-12-16,,2025-12-13,Weekly,2025-12-16,2025-12-13,High,Migrate Auth Service #66,Marketing & Content,Yes,5,0,0,0,,-3,2,0,Early
+4716,TSK-01306,2025-12-11,2025-12-17,2025-12-19,2025-12-18,,2025-12-19,2025-12-18,Medium,Migrate Performance Profiling #27,Quality Assurance,No,6,1,1,2,Client Feedback Delay,-1,7,0,Early
+4717,TSK-02237,2025-12-11,2025-12-15,,2025-12-13,,2025-12-15,2025-12-13,High,Automate Auth Service #73,Data Engineering & AI,No,4,0,0,0,,-2,2,0,Early
+4718,TSK-02294,2025-12-11,2025-12-23,,2025-12-24,,2025-12-23,2025-12-24,Medium,Review User Onboarding Flow #48,Finance & Compliance,No,12,0,0,0,,1,13,1,Delayed
+4719,TSK-02618,2025-12-11,2025-12-18,,2025-12-15,Daily,2025-12-18,2025-12-15,Medium,Implement User Onboarding Flow #40,DevOps & Infrastructure,Yes,7,0,0,0,,-3,4,0,Early
+4720,TSK-03175,2025-12-11,2025-12-20,,2025-12-20,,2025-12-20,2025-12-20,High,Refactor User Onboarding Flow #60,DevOps & Infrastructure,No,9,0,0,0,,0,9,0,On Time
+4721,TSK-03910,2025-12-11,2025-12-15,,2025-12-13,Daily,2025-12-15,2025-12-13,Medium,Design User Onboarding Flow #30,Product Design,Yes,4,0,0,0,,-2,2,0,Early
+4722,TSK-03959,2025-12-11,2025-12-16,,2025-12-13,Weekly,2025-12-16,2025-12-13,Medium,Refactor Auth Service #83,Finance & Compliance,Yes,5,0,0,0,,-3,2,0,Early
+4723,TSK-03994,2025-12-11,2025-12-17,,2025-12-13,Weekly,2025-12-17,2025-12-13,High,Review Security Patch #36,Marketing & Content,Yes,6,0,0,0,,-4,2,0,Early
+4724,TSK-04060,2025-12-11,2025-12-30,2026-01-06,2026-01-09,,2026-01-06,2026-01-09,Low,Optimize User Onboarding Flow #39,Quality Assurance,No,19,1,2,7,Scope Expansion,3,29,1,Delayed
+4725,TSK-04121,2025-12-11,2025-12-17,,2025-12-15,Weekly,2025-12-17,2025-12-15,Medium,Design User Onboarding Flow #42,Quality Assurance,Yes,6,0,0,0,,-2,4,0,Early
+4726,TSK-04182,2025-12-11,2025-12-14,,2025-12-11,Weekly,2025-12-14,2025-12-11,High,Analyze Cloud Storage Cluster #81,Operations,Yes,3,0,0,0,,-3,1,0,Early
+4727,TSK-04262,2025-12-11,2025-12-17,,2025-12-14,Weekly,2025-12-17,2025-12-14,High,Analyze Quarterly Audit Report #30,Quality Assurance,Yes,6,0,0,0,,-3,3,0,Early
+4728,TSK-04656,2025-12-11,2025-12-28,2026-01-02,2026-01-05,,2026-01-02,2026-01-05,Medium,Design Security Patch #36,Software Engineering,No,17,1,1,5,Scope Expansion,3,25,1,Delayed
+4729,TSK-00020,2025-12-12,2025-12-20,,2025-12-17,Bi-weekly,2025-12-20,2025-12-17,Urgent,Review Database Indexing #91,Operations,Yes,8,0,0,0,,-3,5,0,Early
+4730,TSK-00412,2025-12-12,2025-12-18,,2025-12-19,,2025-12-18,2025-12-19,Low,Automate User Onboarding Flow #28,Quality Assurance,No,6,0,0,0,,1,7,1,Delayed
+4731,TSK-00456,2025-12-12,2025-12-19,,2025-12-17,Weekly,2025-12-19,2025-12-17,High,Deploy Security Patch #59,DevOps & Infrastructure,Yes,7,0,0,0,,-2,5,0,Early
+4732,TSK-00754,2025-12-12,2025-12-26,,2025-12-26,Bi-weekly,2025-12-26,2025-12-26,Low,Deploy Database Indexing #47,Product Design,Yes,14,0,0,0,,0,14,0,On Time
+4733,TSK-00976,2025-12-12,2025-12-24,,2025-12-24,Bi-weekly,2025-12-24,2025-12-24,Medium,Analyze Dashboard UI #69,Operations,Yes,12,0,0,0,,0,12,0,On Time
+4734,TSK-01136,2025-12-12,2025-12-17,,2025-12-14,Weekly,2025-12-17,2025-12-14,High,Deploy User Onboarding Flow #23,Data Engineering & AI,Yes,5,0,0,0,,-3,2,0,Early
+4735,TSK-01282,2025-12-12,2025-12-17,,2025-12-16,Daily,2025-12-17,2025-12-16,Medium,Implement Dashboard UI #42,Product Design,Yes,5,0,0,0,,-1,4,0,Early
+4736,TSK-01926,2025-12-12,2025-12-28,,2025-12-30,,2025-12-28,2025-12-30,Low,Automate Auth Service #17,Software Engineering,No,16,0,0,0,,2,18,1,Delayed
+4737,TSK-02771,2025-12-12,2025-12-20,,2025-12-20,Monthly,2025-12-20,2025-12-20,Medium,Deploy API Gateway #80,Finance & Compliance,Yes,8,0,0,0,,0,8,0,On Time
+4738,TSK-03236,2025-12-12,2025-12-23,2025-12-27,2025-12-26,,2025-12-27,2025-12-26,Urgent,Optimize Performance Profiling #36,Quality Assurance,No,11,1,1,4,Client Feedback Delay,-1,14,0,Early
+4739,TSK-03310,2025-12-12,2025-12-17,,2025-12-15,,2025-12-17,2025-12-15,Urgent,Review API Gateway #68,Operations,No,5,0,0,0,,-2,3,0,Early
+4740,TSK-03366,2025-12-12,2025-12-18,,2025-12-18,Bi-weekly,2025-12-18,2025-12-18,Medium,Analyze User Onboarding Flow #95,Product Design,Yes,6,0,0,0,,0,6,0,On Time
+4741,TSK-03532,2025-12-12,2025-12-23,,2025-12-23,,2025-12-23,2025-12-23,Medium,Review Auth Service #66,Data Engineering & AI,No,11,0,0,0,,0,11,0,On Time
+4742,TSK-03807,2025-12-12,2025-12-19,,2025-12-19,Weekly,2025-12-19,2025-12-19,Low,Review API Gateway #24,Quality Assurance,Yes,7,0,0,0,,0,7,0,On Time
+4743,TSK-04524,2025-12-12,2025-12-24,,2025-12-23,,2025-12-24,2025-12-23,High,Migrate Database Indexing #82,Software Engineering,No,12,0,0,0,,-1,11,0,Early
+4744,TSK-01267,2025-12-13,2025-12-27,,2025-12-27,,2025-12-27,2025-12-27,High,Deploy Auth Service #11,Operations,No,14,0,0,0,,0,14,0,On Time
+4745,TSK-03592,2025-12-13,2025-12-25,,2025-12-27,,2025-12-25,2025-12-27,Low,Migrate API Gateway #57,DevOps & Infrastructure,No,12,0,0,0,,2,14,1,Delayed
+4746,TSK-03811,2025-12-13,2025-12-21,2025-12-25,2025-12-26,,2025-12-25,2025-12-26,High,Migrate Database Indexing #76,DevOps & Infrastructure,No,8,1,1,4,Technical Roadblock,1,13,1,Delayed
+4747,TSK-04093,2025-12-13,2025-12-22,,2025-12-22,Weekly,2025-12-22,2025-12-22,Low,Design Cloud Storage Cluster #88,Product Design,Yes,9,0,0,0,,0,9,0,On Time
+4748,TSK-00242,2025-12-14,2025-12-27,,2025-12-28,Monthly,2025-12-27,2025-12-28,Low,Design Database Indexing #63,Product Design,Yes,13,0,0,0,,1,14,1,Delayed
+4749,TSK-00650,2025-12-14,2025-12-19,,2025-12-19,Weekly,2025-12-19,2025-12-19,Low,Review User Onboarding Flow #70,Finance & Compliance,Yes,5,0,0,0,,0,5,0,On Time
+4750,TSK-02500,2025-12-14,2025-12-18,,2025-12-16,Weekly,2025-12-18,2025-12-16,High,Implement Dashboard UI #48,Finance & Compliance,Yes,4,0,0,0,,-2,2,0,Early
+4751,TSK-00026,2025-12-15,2025-12-27,,2025-12-26,Bi-weekly,2025-12-27,2025-12-26,Medium,Migrate User Onboarding Flow #43,DevOps & Infrastructure,Yes,12,0,0,0,,-1,11,0,Early
+4752,TSK-00462,2025-12-15,2025-12-24,,2025-12-24,Daily,2025-12-24,2025-12-24,Low,Automate User Onboarding Flow #59,Product Design,Yes,9,0,0,0,,0,9,0,On Time
+4753,TSK-00586,2025-12-15,2025-12-21,,2025-12-19,Weekly,2025-12-21,2025-12-19,High,Implement Quarterly Audit Report #54,Data Engineering & AI,Yes,6,0,0,0,,-2,4,0,Early
+4754,TSK-00682,2025-12-15,2025-12-24,2025-12-29,2025-12-28,Monthly,2025-12-29,2025-12-28,Medium,Refactor Quarterly Audit Report #45,Data Engineering & AI,Yes,9,1,1,5,Dependency Block,-1,13,0,Early
+4755,TSK-00913,2025-12-15,2025-12-22,,2025-12-20,Weekly,2025-12-22,2025-12-20,High,Implement Quarterly Audit Report #93,Operations,Yes,7,0,0,0,,-2,5,0,Early
+4756,TSK-00959,2025-12-15,2025-12-31,,2026-01-04,,2025-12-31,2026-01-04,Low,Migrate Quarterly Audit Report #27,Quality Assurance,No,16,0,0,0,,4,20,1,Delayed
+4757,TSK-01652,2025-12-15,2025-12-26,2026-01-02,2026-01-02,,2026-01-02,2026-01-02,Medium,Automate Billing Pipeline #72,Product Design,No,11,1,1,7,Dependency Block,0,18,0,On Time
+4758,TSK-01701,2025-12-15,2025-12-19,,2025-12-17,Daily,2025-12-19,2025-12-17,Medium,Migrate Dashboard UI #34,Software Engineering,Yes,4,0,0,0,,-2,2,0,Early
+4759,TSK-01923,2025-12-15,2025-12-22,,2025-12-20,Weekly,2025-12-22,2025-12-20,High,Implement Dashboard UI #30,Finance & Compliance,Yes,7,0,0,0,,-2,5,0,Early
+4760,TSK-02096,2025-12-15,2025-12-25,2025-12-29,2025-12-27,Monthly,2025-12-29,2025-12-27,High,Deploy Quarterly Audit Report #35,Operations,Yes,10,1,2,4,Technical Roadblock,-2,12,0,Early
+4761,TSK-02323,2025-12-15,2025-12-23,,2025-12-21,Bi-weekly,2025-12-23,2025-12-21,Urgent,Migrate Billing Pipeline #57,Finance & Compliance,Yes,8,0,0,0,,-2,6,0,Early
+4762,TSK-02344,2025-12-15,2025-12-22,,2025-12-21,Bi-weekly,2025-12-22,2025-12-21,Low,Design Dashboard UI #22,DevOps & Infrastructure,Yes,7,0,0,0,,-1,6,0,Early
+4763,TSK-02368,2025-12-15,2025-12-23,,2025-12-26,,2025-12-23,2025-12-26,Low,Implement User Onboarding Flow #63,Marketing & Content,No,8,0,0,0,,3,11,1,Delayed
+4764,TSK-02961,2025-12-15,2025-12-30,2026-01-07,2026-01-08,,2026-01-07,2026-01-08,Medium,Optimize Dashboard UI #24,Operations,No,15,1,1,8,Scope Expansion,1,24,1,Delayed
+4765,TSK-03035,2025-12-15,2025-12-25,2025-12-30,2025-12-29,Monthly,2025-12-30,2025-12-29,Medium,Implement API Gateway #66,Data Engineering & AI,Yes,10,1,1,5,Dependency Block,-1,14,0,Early
+4766,TSK-03367,2025-12-15,2025-12-29,,2025-12-30,,2025-12-29,2025-12-30,Medium,Optimize Quarterly Audit Report #33,Software Engineering,No,14,0,0,0,,1,15,1,Delayed
+4767,TSK-03438,2025-12-15,2025-12-20,,2025-12-20,,2025-12-20,2025-12-20,High,Refactor Cloud Storage Cluster #74,Marketing & Content,No,5,0,0,0,,0,5,0,On Time
+4768,TSK-03846,2025-12-15,2025-12-28,,2025-12-29,,2025-12-28,2025-12-29,Medium,Implement Cloud Storage Cluster #65,Marketing & Content,No,13,0,0,0,,1,14,1,Delayed
+4769,TSK-03900,2025-12-15,2025-12-23,,2025-12-23,Monthly,2025-12-23,2025-12-23,Medium,Optimize Performance Profiling #46,DevOps & Infrastructure,Yes,8,0,0,0,,0,8,0,On Time
+4770,TSK-03987,2025-12-15,2025-12-20,,2025-12-17,Weekly,2025-12-20,2025-12-17,Medium,Audit Quarterly Audit Report #48,Quality Assurance,Yes,5,0,0,0,,-3,2,0,Early
+4771,TSK-04172,2025-12-15,2025-12-30,,2026-01-02,,2025-12-30,2026-01-02,Low,Design Cloud Storage Cluster #59,DevOps & Infrastructure,No,15,0,0,0,,3,18,1,Delayed
+4772,TSK-04652,2025-12-15,2025-12-26,2025-12-31,2025-12-31,Bi-weekly,2025-12-31,2025-12-31,Medium,Analyze Cloud Storage Cluster #25,DevOps & Infrastructure,Yes,11,1,1,5,Scope Expansion,0,16,0,On Time
+4773,TSK-04892,2025-12-15,2025-12-24,,2025-12-24,Daily,2025-12-24,2025-12-24,Low,Design Dashboard UI #37,Finance & Compliance,Yes,9,0,0,0,,0,9,0,On Time
+4774,TSK-00033,2025-12-16,2025-12-20,,2025-12-20,Daily,2025-12-20,2025-12-20,Low,Migrate Database Indexing #92,Data Engineering & AI,Yes,4,0,0,0,,0,4,0,On Time
+4775,TSK-00251,2025-12-16,2026-01-01,2026-01-07,2026-01-11,,2026-01-07,2026-01-11,Low,Refactor User Onboarding Flow #85,Software Engineering,No,16,1,1,6,Dependency Block,4,26,1,Delayed
+4776,TSK-00499,2025-12-16,2025-12-24,,2025-12-25,,2025-12-24,2025-12-25,Medium,Optimize Quarterly Audit Report #41,Finance & Compliance,No,8,0,0,0,,1,9,1,Delayed
+4777,TSK-00716,2025-12-16,2025-12-24,,2025-12-25,Weekly,2025-12-24,2025-12-25,Low,Refactor Dashboard UI #76,Data Engineering & AI,Yes,8,0,0,0,,1,9,1,Delayed
+4778,TSK-01936,2025-12-16,2025-12-30,,2025-12-30,,2025-12-30,2025-12-30,High,Automate User Onboarding Flow #57,Software Engineering,No,14,0,0,0,,0,14,0,On Time
+4779,TSK-02362,2025-12-16,2025-12-22,2025-12-24,2025-12-22,Daily,2025-12-24,2025-12-22,Low,Implement Cloud Storage Cluster #25,DevOps & Infrastructure,Yes,6,1,1,2,Resource Reallocation,-2,6,0,Early
+4780,TSK-02571,2025-12-16,2025-12-29,,2025-12-29,,2025-12-29,2025-12-29,Medium,Refactor API Gateway #54,Software Engineering,No,13,0,0,0,,0,13,0,On Time
+4781,TSK-02577,2025-12-16,2026-01-02,2026-01-09,2026-01-11,,2026-01-09,2026-01-11,Low,Design Database Indexing #99,Quality Assurance,No,17,1,2,7,Dependency Block,2,26,1,Delayed
+4782,TSK-02624,2025-12-16,2025-12-21,,2025-12-21,,2025-12-21,2025-12-21,High,Review Cloud Storage Cluster #47,Product Design,No,5,0,0,0,,0,5,0,On Time
+4783,TSK-02655,2025-12-16,2026-01-02,2026-01-08,2026-01-12,,2026-01-08,2026-01-12,Low,Design Database Indexing #55,DevOps & Infrastructure,No,17,1,1,6,Technical Roadblock,4,27,1,Delayed
+4784,TSK-02731,2025-12-16,2026-01-02,2026-01-10,2026-01-13,,2026-01-10,2026-01-13,Medium,Migrate Performance Profiling #43,Finance & Compliance,No,17,1,2,8,Resource Reallocation,3,28,1,Delayed
+4785,TSK-03005,2025-12-16,2026-01-03,,2026-01-04,,2026-01-03,2026-01-04,Medium,Migrate Security Patch #55,Operations,No,18,0,0,0,,1,19,1,Delayed
+4786,TSK-03230,2025-12-16,2025-12-30,2026-01-06,2026-01-07,,2026-01-06,2026-01-07,Medium,Deploy Cloud Storage Cluster #61,Quality Assurance,No,14,1,1,7,Scope Expansion,1,22,1,Delayed
+4787,TSK-03242,2025-12-16,2025-12-19,,2025-12-16,Daily,2025-12-19,2025-12-16,High,Migrate Billing Pipeline #40,Quality Assurance,Yes,3,0,0,0,,-3,1,0,Early
+4788,TSK-03466,2025-12-16,2025-12-30,,2025-12-30,,2025-12-30,2025-12-30,Medium,Analyze User Onboarding Flow #41,Quality Assurance,No,14,0,0,0,,0,14,0,On Time
+4789,TSK-03870,2025-12-16,2025-12-28,,2025-12-28,,2025-12-28,2025-12-28,Medium,Analyze API Gateway #53,Software Engineering,No,12,0,0,0,,0,12,0,On Time
+4790,TSK-03896,2025-12-16,2025-12-30,,2025-12-31,,2025-12-30,2025-12-31,Medium,Design Security Patch #69,Finance & Compliance,No,14,0,0,0,,1,15,1,Delayed
+4791,TSK-03996,2025-12-16,2025-12-25,2025-12-29,2025-12-28,,2025-12-29,2025-12-28,High,Optimize Cloud Storage Cluster #15,Operations,No,9,1,1,4,Technical Roadblock,-1,12,0,Early
+4792,TSK-04082,2025-12-16,2025-12-23,,2025-12-20,Daily,2025-12-23,2025-12-20,High,Implement Billing Pipeline #45,Software Engineering,Yes,7,0,0,0,,-3,4,0,Early
+4793,TSK-04117,2025-12-16,2026-01-03,,2026-01-04,,2026-01-03,2026-01-04,Medium,Audit Cloud Storage Cluster #92,Product Design,No,18,0,0,0,,1,19,1,Delayed
+4794,TSK-04490,2025-12-16,2025-12-28,,2025-12-27,Monthly,2025-12-28,2025-12-27,Medium,Deploy Security Patch #63,Quality Assurance,Yes,12,0,0,0,,-1,11,0,Early
+4795,TSK-04499,2025-12-16,2025-12-22,,2025-12-20,Daily,2025-12-22,2025-12-20,High,Implement Quarterly Audit Report #29,Data Engineering & AI,Yes,6,0,0,0,,-2,4,0,Early
+4796,TSK-04725,2025-12-16,2025-12-31,,2026-01-01,,2025-12-31,2026-01-01,Medium,Analyze Database Indexing #83,Marketing & Content,No,15,0,0,0,,1,16,1,Delayed
+4797,TSK-00058,2025-12-17,2026-01-02,,2026-01-03,,2026-01-02,2026-01-03,Medium,Implement Quarterly Audit Report #53,Data Engineering & AI,No,16,0,0,0,,1,17,1,Delayed
+4798,TSK-00296,2025-12-17,2025-12-29,,2025-12-29,,2025-12-29,2025-12-29,Medium,Review Performance Profiling #57,Product Design,No,12,0,0,0,,0,12,0,On Time
+4799,TSK-00391,2025-12-17,2025-12-30,2026-01-05,2026-01-07,,2026-01-05,2026-01-07,Medium,Optimize API Gateway #54,Data Engineering & AI,No,13,1,1,6,Scope Expansion,2,21,1,Delayed
+4800,TSK-01071,2025-12-17,2025-12-24,,2025-12-23,,2025-12-24,2025-12-23,Medium,Analyze User Onboarding Flow #76,Marketing & Content,No,7,0,0,0,,-1,6,0,Early
+4801,TSK-01131,2025-12-17,2025-12-25,,2025-12-26,,2025-12-25,2025-12-26,Medium,Optimize Dashboard UI #43,Data Engineering & AI,No,8,0,0,0,,1,9,1,Delayed
+4802,TSK-01211,2025-12-17,2025-12-22,,2025-12-22,Daily,2025-12-22,2025-12-22,Low,Analyze Dashboard UI #10,Finance & Compliance,Yes,5,0,0,0,,0,5,0,On Time
+4803,TSK-01248,2025-12-17,2025-12-24,,2025-12-25,,2025-12-24,2025-12-25,Medium,Analyze Billing Pipeline #58,Data Engineering & AI,No,7,0,0,0,,1,8,1,Delayed
+4804,TSK-01654,2025-12-17,2025-12-31,,2026-01-01,,2025-12-31,2026-01-01,High,Design API Gateway #79,Operations,No,14,0,0,0,,1,15,1,Delayed
+4805,TSK-01655,2025-12-17,2025-12-28,2026-01-01,2025-12-31,,2026-01-01,2025-12-31,High,Audit Cloud Storage Cluster #92,Finance & Compliance,No,11,1,1,4,Client Feedback Delay,-1,14,0,Early
+4806,TSK-01725,2025-12-17,2025-12-23,,2025-12-21,Bi-weekly,2025-12-23,2025-12-21,Urgent,Optimize User Onboarding Flow #39,Product Design,Yes,6,0,0,0,,-2,4,0,Early
+4807,TSK-01854,2025-12-17,2025-12-21,2025-12-23,2025-12-21,Weekly,2025-12-23,2025-12-21,Medium,Design Security Patch #73,Software Engineering,Yes,4,1,1,2,Dependency Block,-2,4,0,Early
+4808,TSK-01911,2025-12-17,2026-01-02,2026-01-08,2026-01-09,,2026-01-08,2026-01-09,Medium,Optimize User Onboarding Flow #68,Quality Assurance,No,16,1,1,6,Client Feedback Delay,1,23,1,Delayed
+4809,TSK-01956,2025-12-17,2025-12-24,,2025-12-25,,2025-12-24,2025-12-25,High,Optimize Quarterly Audit Report #50,Product Design,No,7,0,0,0,,1,8,1,Delayed
+4810,TSK-01981,2025-12-17,2026-01-02,,2026-01-05,,2026-01-02,2026-01-05,Low,Analyze Quarterly Audit Report #95,Finance & Compliance,No,16,0,0,0,,3,19,1,Delayed
+4811,TSK-01984,2025-12-17,2025-12-27,,2025-12-28,Monthly,2025-12-27,2025-12-28,Medium,Deploy Performance Profiling #26,Operations,Yes,10,0,0,0,,1,11,1,Delayed
+4812,TSK-03031,2025-12-17,2025-12-23,,2025-12-23,,2025-12-23,2025-12-23,Medium,Audit Security Patch #65,Marketing & Content,No,6,0,0,0,,0,6,0,On Time
+4813,TSK-03051,2025-12-17,2025-12-28,,2025-12-30,,2025-12-28,2025-12-30,High,Analyze Billing Pipeline #17,Finance & Compliance,No,11,0,0,0,,2,13,1,Delayed
+4814,TSK-03152,2025-12-17,2025-12-26,,2025-12-27,Daily,2025-12-26,2025-12-27,Low,Optimize Quarterly Audit Report #90,Quality Assurance,Yes,9,0,0,0,,1,10,1,Delayed
+4815,TSK-03277,2025-12-17,2025-12-31,2026-01-05,2026-01-06,,2026-01-05,2026-01-06,Medium,Refactor Auth Service #37,Software Engineering,No,14,1,1,5,Technical Roadblock,1,20,1,Delayed
+4816,TSK-03317,2025-12-17,2025-12-23,,2025-12-20,Daily,2025-12-23,2025-12-20,High,Audit Performance Profiling #95,Finance & Compliance,Yes,6,0,0,0,,-3,3,0,Early
+4817,TSK-04032,2025-12-17,2025-12-27,,2025-12-28,,2025-12-27,2025-12-28,Low,Optimize Quarterly Audit Report #24,Product Design,No,10,0,0,0,,1,11,1,Delayed
+4818,TSK-04065,2025-12-17,2025-12-26,,2025-12-25,Bi-weekly,2025-12-26,2025-12-25,Medium,Optimize API Gateway #98,DevOps & Infrastructure,Yes,9,0,0,0,,-1,8,0,Early
+4819,TSK-04265,2025-12-17,2025-12-25,,2025-12-25,Weekly,2025-12-25,2025-12-25,Medium,Design API Gateway #25,Data Engineering & AI,Yes,8,0,0,0,,0,8,0,On Time
+4820,TSK-04336,2025-12-17,2025-12-25,,2025-12-28,,2025-12-25,2025-12-28,Low,Implement Performance Profiling #77,Software Engineering,No,8,0,0,0,,3,11,1,Delayed
+4821,TSK-04627,2025-12-17,2025-12-23,2025-12-26,2025-12-28,,2025-12-26,2025-12-28,Low,Automate Auth Service #92,DevOps & Infrastructure,No,6,1,1,3,Technical Roadblock,2,11,1,Delayed
+4822,TSK-04830,2025-12-17,2025-12-23,,2025-12-20,Weekly,2025-12-23,2025-12-20,Medium,Design Security Patch #32,DevOps & Infrastructure,Yes,6,0,0,0,,-3,3,0,Early
+4823,TSK-01179,2025-12-18,2025-12-31,,2025-12-31,,2025-12-31,2025-12-31,High,Analyze Cloud Storage Cluster #79,Quality Assurance,No,13,0,0,0,,0,13,0,On Time
+4824,TSK-01287,2025-12-18,2025-12-28,2026-01-02,2026-01-02,,2026-01-02,2026-01-02,Medium,Analyze Security Patch #51,Product Design,No,10,1,1,5,Dependency Block,0,15,0,On Time
+4825,TSK-01548,2025-12-18,2025-12-26,,2025-12-25,Bi-weekly,2025-12-26,2025-12-25,Medium,Analyze User Onboarding Flow #50,Quality Assurance,Yes,8,0,0,0,,-1,7,0,Early
+4826,TSK-01726,2025-12-18,2025-12-26,,2025-12-25,,2025-12-26,2025-12-25,Urgent,Review User Onboarding Flow #72,Data Engineering & AI,No,8,0,0,0,,-1,7,0,Early
+4827,TSK-01787,2025-12-18,2025-12-25,,2025-12-23,Monthly,2025-12-25,2025-12-23,High,Implement Cloud Storage Cluster #92,Marketing & Content,Yes,7,0,0,0,,-2,5,0,Early
+4828,TSK-01851,2025-12-18,2025-12-24,2025-12-27,2025-12-26,,2025-12-27,2025-12-26,Urgent,Review Billing Pipeline #50,DevOps & Infrastructure,No,6,1,1,3,Client Feedback Delay,-1,8,0,Early
+4829,TSK-02082,2025-12-18,2025-12-24,,2025-12-25,,2025-12-24,2025-12-25,Medium,Automate Security Patch #46,DevOps & Infrastructure,No,6,0,0,0,,1,7,1,Delayed
+4830,TSK-02083,2025-12-18,2025-12-22,,2025-12-19,Daily,2025-12-22,2025-12-19,Medium,Design Database Indexing #57,Product Design,Yes,4,0,0,0,,-3,1,0,Early
+4831,TSK-02108,2025-12-18,2025-12-29,,2025-12-31,,2025-12-29,2025-12-31,Medium,Review User Onboarding Flow #41,Product Design,No,11,0,0,0,,2,13,1,Delayed
+4832,TSK-02525,2025-12-18,2026-01-02,,2026-01-04,,2026-01-02,2026-01-04,Medium,Deploy Quarterly Audit Report #33,Product Design,No,15,0,0,0,,2,17,1,Delayed
+4833,TSK-02660,2025-12-18,2025-12-25,2025-12-28,2025-12-29,Bi-weekly,2025-12-28,2025-12-29,Low,Refactor Database Indexing #89,Finance & Compliance,Yes,7,1,2,3,Technical Roadblock,1,11,1,Delayed
+4834,TSK-02903,2025-12-18,2025-12-26,,2025-12-28,,2025-12-26,2025-12-28,Low,Analyze Billing Pipeline #31,Product Design,No,8,0,0,0,,2,10,1,Delayed
+4835,TSK-03576,2025-12-18,2025-12-27,,2025-12-30,,2025-12-27,2025-12-30,Low,Review Security Patch #11,Product Design,No,9,0,0,0,,3,12,1,Delayed
+4836,TSK-03734,2025-12-18,2025-12-26,,2025-12-26,,2025-12-26,2025-12-26,Medium,Refactor Dashboard UI #19,Operations,No,8,0,0,0,,0,8,0,On Time
+4837,TSK-03852,2025-12-18,2026-01-05,2026-01-11,2026-01-13,,2026-01-11,2026-01-13,Medium,Audit Cloud Storage Cluster #31,DevOps & Infrastructure,No,18,1,1,6,Scope Expansion,2,26,1,Delayed
+4838,TSK-03903,2025-12-18,2025-12-26,,2025-12-25,,2025-12-26,2025-12-25,Medium,Deploy API Gateway #50,Operations,No,8,0,0,0,,-1,7,0,Early
+4839,TSK-04325,2025-12-18,2025-12-24,,2025-12-24,Weekly,2025-12-24,2025-12-24,Low,Refactor Dashboard UI #45,Finance & Compliance,Yes,6,0,0,0,,0,6,0,On Time
+4840,TSK-04801,2025-12-18,2025-12-26,,2025-12-27,,2025-12-26,2025-12-27,Medium,Design Performance Profiling #30,Quality Assurance,No,8,0,0,0,,1,9,1,Delayed
+4841,TSK-04869,2025-12-18,2025-12-30,2026-01-04,2026-01-03,,2026-01-04,2026-01-03,Urgent,Review Auth Service #73,Marketing & Content,No,12,1,1,5,Client Feedback Delay,-1,16,0,Early
+4842,TSK-01757,2025-12-19,2025-12-27,,2025-12-26,,2025-12-27,2025-12-26,Medium,Review API Gateway #46,Data Engineering & AI,No,8,0,0,0,,-1,7,0,Early
+4843,TSK-01887,2025-12-19,2025-12-27,,2025-12-29,,2025-12-27,2025-12-29,Low,Implement Auth Service #85,Marketing & Content,No,8,0,0,0,,2,10,1,Delayed
+4844,TSK-02139,2025-12-19,2025-12-26,2025-12-29,2025-12-27,Daily,2025-12-29,2025-12-27,Medium,Migrate Billing Pipeline #34,Data Engineering & AI,Yes,7,1,2,3,Dependency Block,-2,8,0,Early
+4845,TSK-02493,2025-12-19,2025-12-29,,2025-12-29,,2025-12-29,2025-12-29,Urgent,Design User Onboarding Flow #84,Operations,No,10,0,0,0,,0,10,0,On Time
+4846,TSK-02725,2025-12-19,2025-12-24,,2025-12-22,Daily,2025-12-24,2025-12-22,Medium,Automate Database Indexing #70,Product Design,Yes,5,0,0,0,,-2,3,0,Early
+4847,TSK-03422,2025-12-19,2026-01-04,2026-01-12,2026-01-13,,2026-01-12,2026-01-13,Medium,Refactor Dashboard UI #71,Marketing & Content,No,16,1,1,8,Technical Roadblock,1,25,1,Delayed
+4848,TSK-03697,2025-12-19,2026-01-04,2026-01-13,2026-01-16,,2026-01-13,2026-01-16,Low,Migrate API Gateway #66,Product Design,No,16,1,2,9,Scope Expansion,3,28,1,Delayed
+4849,TSK-03726,2025-12-19,2025-12-28,,2025-12-28,Weekly,2025-12-28,2025-12-28,Low,Refactor Quarterly Audit Report #39,Marketing & Content,Yes,9,0,0,0,,0,9,0,On Time
+4850,TSK-03727,2025-12-19,2025-12-30,2026-01-06,2026-01-07,,2026-01-06,2026-01-07,Medium,Review Auth Service #29,Marketing & Content,No,11,1,1,7,Resource Reallocation,1,19,1,Delayed
+4851,TSK-03936,2025-12-19,2025-12-31,2026-01-04,2026-01-04,,2026-01-04,2026-01-04,High,Audit Cloud Storage Cluster #48,Quality Assurance,No,12,1,2,4,Technical Roadblock,0,16,0,On Time
+4852,TSK-04319,2025-12-19,2025-12-28,,2025-12-27,Bi-weekly,2025-12-28,2025-12-27,Low,Optimize Billing Pipeline #63,DevOps & Infrastructure,Yes,9,0,0,0,,-1,8,0,Early
+4853,TSK-04727,2025-12-19,2026-01-05,2026-01-14,2026-01-16,,2026-01-14,2026-01-16,Medium,Optimize Cloud Storage Cluster #66,Operations,No,17,1,1,9,Dependency Block,2,28,1,Delayed
+4854,TSK-01152,2025-12-20,2026-01-05,2026-01-14,2026-01-13,,2026-01-14,2026-01-13,High,Deploy API Gateway #95,Marketing & Content,No,16,1,1,9,Resource Reallocation,-1,24,0,Early
+4855,TSK-03633,2025-12-20,2026-01-01,,2026-01-01,Monthly,2026-01-01,2026-01-01,Medium,Automate Auth Service #51,Quality Assurance,Yes,12,0,0,0,,0,12,0,On Time
+4856,TSK-00395,2025-12-21,2025-12-25,,2025-12-21,Daily,2025-12-25,2025-12-21,High,Migrate Security Patch #12,Finance & Compliance,Yes,4,0,0,0,,-4,1,0,Early
+4857,TSK-02398,2025-12-21,2025-12-26,,2025-12-25,,2025-12-26,2025-12-25,Medium,Review Dashboard UI #41,Finance & Compliance,No,5,0,0,0,,-1,4,0,Early
+4858,TSK-03409,2025-12-21,2026-01-01,,2025-12-31,Bi-weekly,2026-01-01,2025-12-31,Medium,Optimize Performance Profiling #68,DevOps & Infrastructure,Yes,11,0,0,0,,-1,10,0,Early
+4859,TSK-00086,2025-12-22,2026-01-08,,2026-01-11,,2026-01-08,2026-01-11,Medium,Refactor Database Indexing #24,Data Engineering & AI,No,17,0,0,0,,3,20,1,Delayed
+4860,TSK-00286,2025-12-22,2025-12-28,2025-12-30,2026-01-01,,2025-12-30,2026-01-01,Low,Migrate Security Patch #21,Finance & Compliance,No,6,1,1,2,Client Feedback Delay,2,10,1,Delayed
+4861,TSK-00358,2025-12-22,2025-12-29,2026-01-02,2026-01-02,,2026-01-02,2026-01-02,High,Implement Performance Profiling #19,Finance & Compliance,No,7,1,1,4,Client Feedback Delay,0,11,0,On Time
+4862,TSK-00718,2025-12-22,2025-12-28,,2025-12-25,Weekly,2025-12-28,2025-12-25,Medium,Automate Dashboard UI #61,Finance & Compliance,Yes,6,0,0,0,,-3,3,0,Early
+4863,TSK-00945,2025-12-22,2026-01-01,,2026-01-01,Bi-weekly,2026-01-01,2026-01-01,Medium,Design Cloud Storage Cluster #22,Data Engineering & AI,Yes,10,0,0,0,,0,10,0,On Time
+4864,TSK-01021,2025-12-22,2026-01-04,,2026-01-05,,2026-01-04,2026-01-05,Medium,Implement Auth Service #98,Data Engineering & AI,No,13,0,0,0,,1,14,1,Delayed
+4865,TSK-01187,2025-12-22,2025-12-30,,2025-12-28,,2025-12-30,2025-12-28,Urgent,Deploy Cloud Storage Cluster #25,Product Design,No,8,0,0,0,,-2,6,0,Early
+4866,TSK-01517,2025-12-22,2025-12-29,,2025-12-30,,2025-12-29,2025-12-30,Low,Design Dashboard UI #88,Operations,No,7,0,0,0,,1,8,1,Delayed
+4867,TSK-01572,2025-12-22,2025-12-26,,2025-12-23,Weekly,2025-12-26,2025-12-23,High,Migrate API Gateway #71,DevOps & Infrastructure,Yes,4,0,0,0,,-3,1,0,Early
+4868,TSK-02345,2025-12-22,2026-01-03,,2026-01-04,,2026-01-03,2026-01-04,High,Refactor Auth Service #63,Product Design,No,12,0,0,0,,1,13,1,Delayed
+4869,TSK-02557,2025-12-22,2026-01-10,2026-01-20,2026-01-23,,2026-01-20,2026-01-23,Low,Audit Billing Pipeline #77,Operations,No,19,1,1,10,Scope Expansion,3,32,1,Delayed
+4870,TSK-03050,2025-12-22,2025-12-27,,2025-12-24,Daily,2025-12-27,2025-12-24,Medium,Analyze Database Indexing #85,Software Engineering,Yes,5,0,0,0,,-3,2,0,Early
+4871,TSK-03177,2025-12-22,2026-01-01,,2026-01-01,,2026-01-01,2026-01-01,Medium,Review Dashboard UI #80,Marketing & Content,No,10,0,0,0,,0,10,0,On Time
+4872,TSK-03455,2025-12-22,2025-12-26,,2025-12-23,Daily,2025-12-26,2025-12-23,High,Audit Dashboard UI #84,DevOps & Infrastructure,Yes,4,0,0,0,,-3,1,0,Early
+4873,TSK-03676,2025-12-22,2026-01-10,,2026-01-14,,2026-01-10,2026-01-14,Low,Implement Cloud Storage Cluster #16,Marketing & Content,No,19,0,0,0,,4,23,1,Delayed
+4874,TSK-03966,2025-12-22,2026-01-06,2026-01-13,2026-01-15,,2026-01-13,2026-01-15,Medium,Automate Performance Profiling #79,Marketing & Content,No,15,1,1,7,Client Feedback Delay,2,24,1,Delayed
+4875,TSK-04418,2025-12-22,2025-12-29,,2025-12-31,,2025-12-29,2025-12-31,Low,Refactor Billing Pipeline #79,Quality Assurance,No,7,0,0,0,,2,9,1,Delayed
+4876,TSK-04458,2025-12-22,2025-12-27,,2025-12-26,,2025-12-27,2025-12-26,High,Migrate User Onboarding Flow #76,DevOps & Infrastructure,No,5,0,0,0,,-1,4,0,Early
+4877,TSK-04752,2025-12-22,2025-12-30,2026-01-03,2026-01-03,,2026-01-03,2026-01-03,High,Optimize Billing Pipeline #28,Data Engineering & AI,No,8,1,1,4,Scope Expansion,0,12,0,On Time
+4878,TSK-04784,2025-12-22,2025-12-26,,2025-12-24,Weekly,2025-12-26,2025-12-24,High,Automate Billing Pipeline #65,Software Engineering,Yes,4,0,0,0,,-2,2,0,Early
+4879,TSK-04933,2025-12-22,2025-12-27,,2025-12-25,Bi-weekly,2025-12-27,2025-12-25,Urgent,Analyze Security Patch #38,Operations,Yes,5,0,0,0,,-2,3,0,Early
+4880,TSK-04977,2025-12-22,2025-12-29,,2025-12-28,Weekly,2025-12-29,2025-12-28,Medium,Deploy User Onboarding Flow #74,DevOps & Infrastructure,Yes,7,0,0,0,,-1,6,0,Early
+4881,TSK-00132,2025-12-23,2026-01-05,2026-01-13,2026-01-13,,2026-01-13,2026-01-13,Urgent,Implement User Onboarding Flow #41,Operations,No,13,1,1,8,Dependency Block,0,21,0,On Time
+4882,TSK-00679,2025-12-23,2026-01-09,,2026-01-12,,2026-01-09,2026-01-12,Medium,Optimize User Onboarding Flow #31,DevOps & Infrastructure,No,17,0,0,0,,3,20,1,Delayed
+4883,TSK-00690,2025-12-23,2026-01-04,,2026-01-04,Monthly,2026-01-04,2026-01-04,Medium,Optimize Dashboard UI #71,Marketing & Content,Yes,12,0,0,0,,0,12,0,On Time
+4884,TSK-00857,2025-12-23,2026-01-01,,2026-01-01,,2026-01-01,2026-01-01,High,Refactor Dashboard UI #61,DevOps & Infrastructure,No,9,0,0,0,,0,9,0,On Time
+4885,TSK-01026,2025-12-23,2025-12-29,,2025-12-28,,2025-12-29,2025-12-28,Medium,Review Billing Pipeline #75,Product Design,No,6,0,0,0,,-1,5,0,Early
+4886,TSK-01037,2025-12-23,2026-01-04,,2026-01-07,,2026-01-04,2026-01-07,Low,Implement Billing Pipeline #32,Operations,No,12,0,0,0,,3,15,1,Delayed
+4887,TSK-01707,2025-12-23,2025-12-30,,2025-12-31,,2025-12-30,2025-12-31,High,Implement Security Patch #46,Software Engineering,No,7,0,0,0,,1,8,1,Delayed
+4888,TSK-02056,2025-12-23,2026-01-05,,2026-01-04,,2026-01-05,2026-01-04,Urgent,Automate Cloud Storage Cluster #92,Data Engineering & AI,No,13,0,0,0,,-1,12,0,Early
+4889,TSK-02158,2025-12-23,2026-01-02,,2026-01-02,,2026-01-02,2026-01-02,Medium,Automate User Onboarding Flow #62,Marketing & Content,No,10,0,0,0,,0,10,0,On Time
+4890,TSK-02213,2025-12-23,2026-01-10,2026-01-20,2026-01-22,,2026-01-20,2026-01-22,Medium,Deploy Billing Pipeline #26,Finance & Compliance,No,18,1,1,10,Client Feedback Delay,2,30,1,Delayed
+4891,TSK-02399,2025-12-23,2025-12-29,,2025-12-27,Bi-weekly,2025-12-29,2025-12-27,High,Implement Security Patch #90,Operations,Yes,6,0,0,0,,-2,4,0,Early
+4892,TSK-03307,2025-12-23,2026-01-01,2026-01-05,2026-01-04,,2026-01-05,2026-01-04,High,Optimize User Onboarding Flow #35,Quality Assurance,No,9,1,1,4,Technical Roadblock,-1,12,0,Early
+4893,TSK-03430,2025-12-23,2025-12-30,,2025-12-29,Daily,2025-12-30,2025-12-29,Low,Analyze Database Indexing #30,Marketing & Content,Yes,7,0,0,0,,-1,6,0,Early
+4894,TSK-03521,2025-12-23,2025-12-29,,2025-12-26,Daily,2025-12-29,2025-12-26,High,Implement Dashboard UI #51,Software Engineering,Yes,6,0,0,0,,-3,3,0,Early
+4895,TSK-03708,2025-12-23,2026-01-11,2026-01-19,2026-01-20,,2026-01-19,2026-01-20,Low,Deploy User Onboarding Flow #82,Data Engineering & AI,No,19,1,1,8,Resource Reallocation,1,28,1,Delayed
+4896,TSK-03980,2025-12-23,2025-12-30,,2025-12-29,Daily,2025-12-30,2025-12-29,Medium,Analyze User Onboarding Flow #95,Software Engineering,Yes,7,0,0,0,,-1,6,0,Early
+4897,TSK-04771,2025-12-23,2026-01-08,2026-01-13,2026-01-14,,2026-01-13,2026-01-14,Medium,Implement Cloud Storage Cluster #34,Product Design,No,16,1,1,5,Technical Roadblock,1,22,1,Delayed
+4898,TSK-04778,2025-12-23,2025-12-28,2025-12-30,2025-12-29,Daily,2025-12-30,2025-12-29,Low,Review Database Indexing #26,Marketing & Content,Yes,5,1,1,2,Dependency Block,-1,6,0,Early
+4899,TSK-04965,2025-12-23,2026-01-01,,2026-01-01,,2026-01-01,2026-01-01,High,Analyze Performance Profiling #53,Marketing & Content,No,9,0,0,0,,0,9,0,On Time
+4900,TSK-00334,2025-12-24,2026-01-03,,2026-01-04,,2026-01-03,2026-01-04,Medium,Refactor Performance Profiling #38,DevOps & Infrastructure,No,10,0,0,0,,1,11,1,Delayed
+4901,TSK-00374,2025-12-24,2026-01-06,2026-01-12,2026-01-15,,2026-01-12,2026-01-15,Low,Automate Database Indexing #45,Operations,No,13,1,1,6,Technical Roadblock,3,22,1,Delayed
+4902,TSK-00487,2025-12-24,2026-01-01,2026-01-06,2026-01-04,Weekly,2026-01-06,2026-01-04,Medium,Implement Cloud Storage Cluster #43,Data Engineering & AI,Yes,8,1,1,5,Resource Reallocation,-2,11,0,Early
+4903,TSK-00849,2025-12-24,2026-01-11,,2026-01-14,,2026-01-11,2026-01-14,Low,Design API Gateway #97,Data Engineering & AI,No,18,0,0,0,,3,21,1,Delayed
+4904,TSK-01431,2025-12-24,2026-01-06,2026-01-13,2026-01-14,,2026-01-13,2026-01-14,High,Analyze API Gateway #17,Software Engineering,No,13,1,1,7,Scope Expansion,1,21,1,Delayed
+4905,TSK-01452,2025-12-24,2026-01-01,,2025-12-31,Daily,2026-01-01,2025-12-31,Medium,Review API Gateway #93,Product Design,Yes,8,0,0,0,,-1,7,0,Early
+4906,TSK-01519,2025-12-24,2026-01-01,,2025-12-31,Weekly,2026-01-01,2025-12-31,Medium,Migrate Dashboard UI #11,Marketing & Content,Yes,8,0,0,0,,-1,7,0,Early
+4907,TSK-01702,2025-12-24,2025-12-27,2025-12-29,2025-12-24,Weekly,2025-12-29,2025-12-24,Urgent,Migrate Billing Pipeline #89,Data Engineering & AI,Yes,3,1,1,2,Client Feedback Delay,-5,1,0,Early
+4908,TSK-01703,2025-12-24,2025-12-30,,2025-12-27,Bi-weekly,2025-12-30,2025-12-27,High,Migrate User Onboarding Flow #38,Marketing & Content,Yes,6,0,0,0,,-3,3,0,Early
+4909,TSK-01835,2025-12-24,2025-12-28,,2025-12-24,Daily,2025-12-28,2025-12-24,High,Design Auth Service #71,Data Engineering & AI,Yes,4,0,0,0,,-4,1,0,Early
+4910,TSK-01910,2025-12-24,2026-01-03,2026-01-07,2026-01-08,,2026-01-07,2026-01-08,Medium,Audit Quarterly Audit Report #61,Marketing & Content,No,10,1,1,4,Client Feedback Delay,1,15,1,Delayed
+4911,TSK-02044,2025-12-24,2025-12-31,2026-01-04,2026-01-04,,2026-01-04,2026-01-04,Medium,Analyze Performance Profiling #28,Data Engineering & AI,No,7,1,1,4,Technical Roadblock,0,11,0,On Time
+4912,TSK-02090,2025-12-24,2025-12-27,,2025-12-25,Weekly,2025-12-27,2025-12-25,High,Implement Quarterly Audit Report #14,Finance & Compliance,Yes,3,0,0,0,,-2,1,0,Early
+4913,TSK-02184,2025-12-24,2026-01-03,,2026-01-04,Bi-weekly,2026-01-03,2026-01-04,Medium,Design Performance Profiling #57,Software Engineering,Yes,10,0,0,0,,1,11,1,Delayed
+4914,TSK-02511,2025-12-24,2025-12-29,,2025-12-26,Daily,2025-12-29,2025-12-26,Medium,Review API Gateway #78,Quality Assurance,Yes,5,0,0,0,,-3,2,0,Early
+4915,TSK-02564,2025-12-24,2025-12-30,2026-01-02,2026-01-02,,2026-01-02,2026-01-02,Medium,Implement Security Patch #35,Finance & Compliance,No,6,1,1,3,Dependency Block,0,9,0,On Time
+4916,TSK-03527,2025-12-24,2026-01-04,,2026-01-07,,2026-01-04,2026-01-07,Low,Refactor User Onboarding Flow #54,Software Engineering,No,11,0,0,0,,3,14,1,Delayed
+4917,TSK-03876,2025-12-24,2026-01-10,2026-01-17,2026-01-20,,2026-01-17,2026-01-20,Low,Audit Dashboard UI #51,Finance & Compliance,No,17,1,1,7,Dependency Block,3,27,1,Delayed
+4918,TSK-03932,2025-12-24,2026-01-03,,2026-01-02,Monthly,2026-01-03,2026-01-02,Medium,Analyze Performance Profiling #13,Data Engineering & AI,Yes,10,0,0,0,,-1,9,0,Early
+4919,TSK-03950,2025-12-24,2025-12-31,,2026-01-01,,2025-12-31,2026-01-01,High,Analyze Auth Service #25,Software Engineering,No,7,0,0,0,,1,8,1,Delayed
+4920,TSK-04078,2025-12-24,2025-12-30,,2025-12-28,Weekly,2025-12-30,2025-12-28,Urgent,Analyze Auth Service #64,DevOps & Infrastructure,Yes,6,0,0,0,,-2,4,0,Early
+4921,TSK-04160,2025-12-24,2026-01-03,2026-01-08,2026-01-08,,2026-01-08,2026-01-08,High,Automate Billing Pipeline #55,Software Engineering,No,10,1,1,5,Dependency Block,0,15,0,On Time
+4922,TSK-04232,2025-12-24,2026-01-07,2026-01-12,2026-01-13,,2026-01-12,2026-01-13,Medium,Refactor Security Patch #64,Operations,No,14,1,1,5,Resource Reallocation,1,20,1,Delayed
+4923,TSK-04923,2025-12-24,2025-12-30,,2025-12-29,Weekly,2025-12-30,2025-12-29,Medium,Review Performance Profiling #10,Software Engineering,Yes,6,0,0,0,,-1,5,0,Early
+4924,TSK-00184,2025-12-25,2026-01-02,,2026-01-02,Daily,2026-01-02,2026-01-02,Low,Analyze Dashboard UI #61,Data Engineering & AI,Yes,8,0,0,0,,0,8,0,On Time
+4925,TSK-00485,2025-12-25,2026-01-09,,2026-01-10,,2026-01-09,2026-01-10,Medium,Refactor Cloud Storage Cluster #87,Product Design,No,15,0,0,0,,1,16,1,Delayed
+4926,TSK-00695,2025-12-25,2026-01-08,2026-01-13,2026-01-14,,2026-01-13,2026-01-14,High,Migrate Auth Service #69,Product Design,No,14,1,1,5,Scope Expansion,1,20,1,Delayed
+4927,TSK-01059,2025-12-25,2025-12-31,2026-01-02,2026-01-01,Weekly,2026-01-02,2026-01-01,Medium,Implement User Onboarding Flow #38,Quality Assurance,Yes,6,1,1,2,Dependency Block,-1,7,0,Early
+4928,TSK-01111,2025-12-25,2026-01-08,,2026-01-11,,2026-01-08,2026-01-11,Medium,Automate Cloud Storage Cluster #80,Quality Assurance,No,14,0,0,0,,3,17,1,Delayed
+4929,TSK-01412,2025-12-25,2026-01-06,2026-01-13,2026-01-14,,2026-01-13,2026-01-14,Medium,Analyze Billing Pipeline #61,Finance & Compliance,No,12,1,1,7,Client Feedback Delay,1,20,1,Delayed
+4930,TSK-01698,2025-12-25,2026-01-11,2026-01-17,2026-01-18,,2026-01-17,2026-01-18,Medium,Refactor Cloud Storage Cluster #98,DevOps & Infrastructure,No,17,1,1,6,Technical Roadblock,1,24,1,Delayed
+4931,TSK-01833,2025-12-25,2025-12-31,,2025-12-30,Bi-weekly,2025-12-31,2025-12-30,Medium,Analyze API Gateway #36,DevOps & Infrastructure,Yes,6,0,0,0,,-1,5,0,Early
+4932,TSK-01905,2025-12-25,2026-01-02,,2026-01-02,Weekly,2026-01-02,2026-01-02,Medium,Audit Cloud Storage Cluster #21,Finance & Compliance,Yes,8,0,0,0,,0,8,0,On Time
+4933,TSK-02621,2025-12-25,2026-01-03,,2026-01-06,,2026-01-03,2026-01-06,Low,Audit User Onboarding Flow #24,DevOps & Infrastructure,No,9,0,0,0,,3,12,1,Delayed
+4934,TSK-02705,2025-12-25,2026-01-01,,2026-01-02,,2026-01-01,2026-01-02,Medium,Audit Database Indexing #20,Software Engineering,No,7,0,0,0,,1,8,1,Delayed
+4935,TSK-02733,2025-12-25,2026-01-07,2026-01-13,2026-01-15,,2026-01-13,2026-01-15,Low,Refactor Billing Pipeline #47,Software Engineering,No,13,1,1,6,Dependency Block,2,21,1,Delayed
+4936,TSK-03091,2025-12-25,2026-01-07,,2026-01-09,,2026-01-07,2026-01-09,Medium,Optimize Dashboard UI #50,Data Engineering & AI,No,13,0,0,0,,2,15,1,Delayed
+4937,TSK-03161,2025-12-25,2026-01-05,,2026-01-07,,2026-01-05,2026-01-07,Medium,Refactor Performance Profiling #72,Finance & Compliance,No,11,0,0,0,,2,13,1,Delayed
+4938,TSK-03162,2025-12-25,2025-12-31,,2025-12-29,Bi-weekly,2025-12-31,2025-12-29,Medium,Audit Auth Service #47,Finance & Compliance,Yes,6,0,0,0,,-2,4,0,Early
+4939,TSK-03299,2025-12-25,2026-01-06,,2026-01-08,,2026-01-06,2026-01-08,Medium,Automate User Onboarding Flow #33,Product Design,No,12,0,0,0,,2,14,1,Delayed
+4940,TSK-03848,2025-12-25,2026-01-03,,2026-01-03,,2026-01-03,2026-01-03,Medium,Deploy Cloud Storage Cluster #56,Data Engineering & AI,No,9,0,0,0,,0,9,0,On Time
+4941,TSK-04342,2025-12-25,2026-01-10,2026-01-20,2026-01-24,,2026-01-20,2026-01-24,Low,Automate Quarterly Audit Report #44,Quality Assurance,No,16,1,2,10,Resource Reallocation,4,30,1,Delayed
+4942,TSK-04896,2025-12-25,2025-12-31,2026-01-03,2026-01-03,,2026-01-03,2026-01-03,Medium,Deploy Auth Service #31,Finance & Compliance,No,6,1,2,3,Resource Reallocation,0,9,0,On Time
+4943,TSK-00175,2025-12-26,2026-01-16,2026-01-23,2026-01-28,,2026-01-23,2026-01-28,Low,Audit Billing Pipeline #45,Marketing & Content,No,21,1,1,7,Scope Expansion,5,33,1,Delayed
+4944,TSK-00194,2025-12-26,2026-01-13,2026-01-19,2026-01-21,,2026-01-19,2026-01-21,Low,Migrate API Gateway #45,Software Engineering,No,18,1,1,6,Client Feedback Delay,2,26,1,Delayed
+4945,TSK-00375,2025-12-26,2026-01-02,,2025-12-31,Monthly,2026-01-02,2025-12-31,High,Deploy User Onboarding Flow #19,Software Engineering,Yes,7,0,0,0,,-2,5,0,Early
+4946,TSK-01290,2025-12-26,2026-01-05,,2026-01-04,Bi-weekly,2026-01-05,2026-01-04,Medium,Review Cloud Storage Cluster #83,Marketing & Content,Yes,10,0,0,0,,-1,9,0,Early
+4947,TSK-01427,2025-12-26,2026-01-07,,2026-01-07,,2026-01-07,2026-01-07,High,Deploy Dashboard UI #78,Software Engineering,No,12,0,0,0,,0,12,0,On Time
+4948,TSK-02298,2025-12-26,2026-01-03,,2026-01-04,Weekly,2026-01-03,2026-01-04,Low,Migrate Quarterly Audit Report #34,Data Engineering & AI,Yes,8,0,0,0,,1,9,1,Delayed
+4949,TSK-02634,2025-12-26,2026-01-04,,2026-01-06,,2026-01-04,2026-01-06,Medium,Refactor Dashboard UI #82,Product Design,No,9,0,0,0,,2,11,1,Delayed
+4950,TSK-03128,2025-12-26,2026-01-02,,2026-01-01,Weekly,2026-01-02,2026-01-01,Medium,Design Database Indexing #45,Product Design,Yes,7,0,0,0,,-1,6,0,Early
+4951,TSK-03296,2025-12-26,2026-01-04,,2026-01-04,Monthly,2026-01-04,2026-01-04,Low,Implement API Gateway #63,Marketing & Content,Yes,9,0,0,0,,0,9,0,On Time
+4952,TSK-00157,2025-12-27,2026-01-06,,2026-01-06,Monthly,2026-01-06,2026-01-06,Medium,Analyze Billing Pipeline #70,Finance & Compliance,Yes,10,0,0,0,,0,10,0,On Time
+4953,TSK-00982,2025-12-27,2026-01-01,,2025-12-30,Daily,2026-01-01,2025-12-30,High,Analyze Database Indexing #93,Marketing & Content,Yes,5,0,0,0,,-2,3,0,Early
+4954,TSK-01449,2025-12-27,2026-01-04,,2026-01-04,,2026-01-04,2026-01-04,Medium,Automate User Onboarding Flow #26,Marketing & Content,No,8,0,0,0,,0,8,0,On Time
+4955,TSK-02000,2025-12-27,2026-01-04,2026-01-07,2026-01-07,,2026-01-07,2026-01-07,High,Migrate Cloud Storage Cluster #33,Software Engineering,No,8,1,2,3,Technical Roadblock,0,11,0,On Time
+4956,TSK-03263,2025-12-27,2026-01-03,,2026-01-02,Daily,2026-01-03,2026-01-02,Medium,Deploy Billing Pipeline #79,Software Engineering,Yes,7,0,0,0,,-1,6,0,Early
+4957,TSK-03114,2025-12-28,2026-01-03,,2026-01-03,Monthly,2026-01-03,2026-01-03,High,Migrate Dashboard UI #47,Finance & Compliance,Yes,6,0,0,0,,0,6,0,On Time
+4958,TSK-03396,2025-12-28,2026-01-13,2026-01-22,2026-01-22,,2026-01-22,2026-01-22,Medium,Review Database Indexing #10,Product Design,No,16,1,1,9,Dependency Block,0,25,0,On Time
+4959,TSK-00337,2025-12-29,2026-01-08,,2026-01-09,,2026-01-08,2026-01-09,Medium,Migrate Cloud Storage Cluster #88,Finance & Compliance,No,10,0,0,0,,1,11,1,Delayed
+4960,TSK-00697,2025-12-29,2026-01-18,2026-01-29,2026-02-02,,2026-01-29,2026-02-02,Low,Review Performance Profiling #27,Data Engineering & AI,No,20,1,1,11,Technical Roadblock,4,35,1,Delayed
+4961,TSK-01448,2025-12-29,2026-01-05,2026-01-09,2026-01-07,,2026-01-09,2026-01-07,High,Review Database Indexing #87,Product Design,No,7,1,1,4,Scope Expansion,-2,9,0,Early
+4962,TSK-01719,2025-12-29,2026-01-03,,2026-01-02,,2026-01-03,2026-01-02,High,Automate Dashboard UI #90,Product Design,No,5,0,0,0,,-1,4,0,Early
+4963,TSK-01927,2025-12-29,2026-01-03,,2026-01-02,Daily,2026-01-03,2026-01-02,Medium,Deploy Cloud Storage Cluster #48,Data Engineering & AI,Yes,5,0,0,0,,-1,4,0,Early
+4964,TSK-02421,2025-12-29,2026-01-12,2026-01-17,2026-01-19,,2026-01-17,2026-01-19,Low,Automate Performance Profiling #96,DevOps & Infrastructure,No,14,1,1,5,Client Feedback Delay,2,21,1,Delayed
+4965,TSK-02984,2025-12-29,2026-01-03,,2026-01-01,Daily,2026-01-03,2026-01-01,High,Review Billing Pipeline #92,Quality Assurance,Yes,5,0,0,0,,-2,3,0,Early
+4966,TSK-03990,2025-12-29,2026-01-04,,2026-01-04,,2026-01-04,2026-01-04,Medium,Audit API Gateway #97,Data Engineering & AI,No,6,0,0,0,,0,6,0,On Time
+4967,TSK-04804,2025-12-29,2026-01-12,2026-01-17,2026-01-17,,2026-01-17,2026-01-17,Medium,Automate Billing Pipeline #28,Marketing & Content,No,14,1,1,5,Dependency Block,0,19,0,On Time
+4968,TSK-00090,2025-12-30,2026-01-10,2026-01-14,2026-01-14,,2026-01-14,2026-01-14,Medium,Implement Billing Pipeline #91,Quality Assurance,No,11,1,1,4,Technical Roadblock,0,15,0,On Time
+4969,TSK-00213,2025-12-30,2026-01-08,2026-01-11,2026-01-12,Weekly,2026-01-11,2026-01-12,Low,Review Billing Pipeline #79,DevOps & Infrastructure,Yes,9,1,1,3,Scope Expansion,1,13,1,Delayed
+4970,TSK-00941,2025-12-30,2026-01-09,,2026-01-10,,2026-01-09,2026-01-10,Low,Analyze User Onboarding Flow #68,Marketing & Content,No,10,0,0,0,,1,11,1,Delayed
+4971,TSK-01397,2025-12-30,2026-01-06,2026-01-09,2026-01-07,Daily,2026-01-09,2026-01-07,Low,Analyze Billing Pipeline #83,Quality Assurance,Yes,7,1,1,3,Scope Expansion,-2,8,0,Early
+4972,TSK-01450,2025-12-30,2026-01-04,,2026-01-01,Daily,2026-01-04,2026-01-01,Medium,Refactor Cloud Storage Cluster #79,DevOps & Infrastructure,Yes,5,0,0,0,,-3,2,0,Early
+4973,TSK-02020,2025-12-30,2026-01-15,,2026-01-17,,2026-01-15,2026-01-17,Medium,Migrate Security Patch #69,Software Engineering,No,16,0,0,0,,2,18,1,Delayed
+4974,TSK-02199,2025-12-30,2026-01-08,,2026-01-08,,2026-01-08,2026-01-08,Medium,Design User Onboarding Flow #69,Quality Assurance,No,9,0,0,0,,0,9,0,On Time
+4975,TSK-02434,2025-12-30,2026-01-09,2026-01-12,2026-01-10,Monthly,2026-01-12,2026-01-10,High,Implement Security Patch #12,DevOps & Infrastructure,Yes,10,1,1,3,Client Feedback Delay,-2,11,0,Early
+4976,TSK-02726,2025-12-30,2026-01-04,,2025-12-31,Daily,2026-01-04,2025-12-31,Urgent,Automate API Gateway #25,Quality Assurance,Yes,5,0,0,0,,-4,1,0,Early
+4977,TSK-03246,2025-12-30,2026-01-05,,2026-01-07,,2026-01-05,2026-01-07,Low,Refactor Quarterly Audit Report #81,Quality Assurance,No,6,0,0,0,,2,8,1,Delayed
+4978,TSK-03636,2025-12-30,2026-01-05,2026-01-07,2026-01-07,,2026-01-07,2026-01-07,Medium,Design Security Patch #55,Operations,No,6,1,1,2,Dependency Block,0,8,0,On Time
+4979,TSK-04982,2025-12-30,2026-01-06,,2026-01-04,,2026-01-06,2026-01-04,Urgent,Migrate Billing Pipeline #64,Quality Assurance,No,7,0,0,0,,-2,5,0,Early
+4980,TSK-00224,2025-12-31,2026-01-06,,2026-01-06,Daily,2026-01-06,2026-01-06,Medium,Automate Billing Pipeline #70,Finance & Compliance,Yes,6,0,0,0,,0,6,0,On Time
+4981,TSK-00303,2025-12-31,2026-01-08,2026-01-12,2026-01-10,Daily,2026-01-12,2026-01-10,Medium,Design Performance Profiling #21,DevOps & Infrastructure,Yes,8,1,1,4,Technical Roadblock,-2,10,0,Early
+4982,TSK-00751,2025-12-31,2026-01-07,,2026-01-07,Daily,2026-01-07,2026-01-07,Low,Optimize Quarterly Audit Report #31,Marketing & Content,Yes,7,0,0,0,,0,7,0,On Time
+4983,TSK-00770,2025-12-31,2026-01-06,,2026-01-02,Bi-weekly,2026-01-06,2026-01-02,Urgent,Automate Auth Service #64,Operations,Yes,6,0,0,0,,-4,2,0,Early
+4984,TSK-01368,2025-12-31,2026-01-12,,2026-01-13,,2026-01-12,2026-01-13,Medium,Audit Billing Pipeline #72,Software Engineering,No,12,0,0,0,,1,13,1,Delayed
+4985,TSK-01588,2025-12-31,2026-01-08,,2026-01-07,Daily,2026-01-08,2026-01-07,Low,Analyze Auth Service #57,Product Design,Yes,8,0,0,0,,-1,7,0,Early
+4986,TSK-01815,2025-12-31,2026-01-09,,2026-01-09,,2026-01-09,2026-01-09,Urgent,Refactor Security Patch #69,Software Engineering,No,9,0,0,0,,0,9,0,On Time
+4987,TSK-01918,2025-12-31,2026-01-11,2026-01-17,2026-01-17,Monthly,2026-01-17,2026-01-17,High,Review Database Indexing #46,DevOps & Infrastructure,Yes,11,1,1,6,Dependency Block,0,17,0,On Time
+4988,TSK-01999,2025-12-31,2026-01-19,2026-01-29,2026-02-01,,2026-01-29,2026-02-01,Low,Optimize Cloud Storage Cluster #37,Quality Assurance,No,19,1,1,10,Scope Expansion,3,32,1,Delayed
+4989,TSK-02154,2025-12-31,2026-01-04,2026-01-06,2026-01-06,Daily,2026-01-06,2026-01-06,Low,Deploy Database Indexing #58,Finance & Compliance,Yes,4,1,1,2,Technical Roadblock,0,6,0,On Time
+4990,TSK-02291,2025-12-31,2026-01-11,,2026-01-11,Monthly,2026-01-11,2026-01-11,Medium,Deploy API Gateway #83,Software Engineering,Yes,11,0,0,0,,0,11,0,On Time
+4991,TSK-02892,2025-12-31,2026-01-10,2026-01-16,2026-01-14,,2026-01-16,2026-01-14,Urgent,Design User Onboarding Flow #22,DevOps & Infrastructure,No,10,1,1,6,Scope Expansion,-2,14,0,Early
+4992,TSK-03691,2025-12-31,2026-01-06,,2026-01-09,,2026-01-06,2026-01-09,Low,Migrate Auth Service #10,Software Engineering,No,6,0,0,0,,3,9,1,Delayed
+4993,TSK-03716,2025-12-31,2026-01-08,,2026-01-06,Monthly,2026-01-08,2026-01-06,High,Audit Billing Pipeline #49,Software Engineering,Yes,8,0,0,0,,-2,6,0,Early
+4994,TSK-03930,2025-12-31,2026-01-07,,2026-01-07,Daily,2026-01-07,2026-01-07,Low,Optimize Database Indexing #52,DevOps & Infrastructure,Yes,7,0,0,0,,0,7,0,On Time
+4995,TSK-04108,2025-12-31,2026-01-07,,2026-01-09,,2026-01-07,2026-01-09,Medium,Deploy Security Patch #61,DevOps & Infrastructure,No,7,0,0,0,,2,9,1,Delayed
+4996,TSK-04384,2025-12-31,2026-01-07,,2026-01-07,,2026-01-07,2026-01-07,Medium,Design Dashboard UI #56,Software Engineering,No,7,0,0,0,,0,7,0,On Time
+4997,TSK-04461,2025-12-31,2026-01-03,,2025-12-31,Weekly,2026-01-03,2025-12-31,Urgent,Implement Database Indexing #97,Marketing & Content,Yes,3,0,0,0,,-3,1,0,Early
+4998,TSK-04558,2025-12-31,2026-01-08,,2026-01-07,Daily,2026-01-08,2026-01-07,Medium,Refactor Auth Service #57,Finance & Compliance,Yes,8,0,0,0,,-1,7,0,Early
+4999,TSK-04650,2025-12-31,2026-01-10,,2026-01-09,Bi-weekly,2026-01-10,2026-01-09,Medium,Optimize Security Patch #72,Software Engineering,Yes,10,0,0,0,,-1,9,0,Early
+5000,TSK-04903,2025-12-31,2026-01-11,,2026-01-14,,2026-01-11,2026-01-14,Low,Analyze Cloud Storage Cluster #78,Product Design,No,11,0,0,0,,3,14,1,Delayed

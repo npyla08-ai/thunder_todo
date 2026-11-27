@@ -1,0 +1,183 @@
+.thor-viewport {
+  --ink: #f5f2ed;
+  --muted: #bdcbd8;
+  --gold: #f1cf89;
+  --night: #10171c;
+  color-scheme: dark;
+  position: fixed;
+  inset: 0;
+  z-index: 4;
+  isolation: isolate;
+  overflow: hidden;
+  color: var(--ink);
+  font-family: "Inter", "Helvetica Neue", sans-serif;
+}
+.thor-curtain, .thor-scroll { position: absolute; inset: 0; }
+.thor-curtain { background: var(--night); overflow: hidden; }
+.thor-scroll { overflow-y: auto; overscroll-behavior: contain; }
+.thor-sky, .thor-sheet-lightning { position: absolute; inset: -2%; pointer-events: none; }
+.thor-sky {
+  background: #0b1826 url("../assets/thor/storm-sky.webp") center / cover no-repeat;
+  animation: thor-cloud-drift 26s ease-in-out infinite alternate;
+}
+.thor-sheet-lightning {
+  background: radial-gradient(ellipse at 12% 72%, #bce8ff87, transparent 38%),
+    radial-gradient(ellipse at 95% 65%, #ffd98f77, transparent 36%);
+  opacity: 0; mix-blend-mode: screen; animation: thor-distant-lightning 8.7s ease-out infinite;
+}
+.thor-layout { display: grid; grid-template-columns: 50% 50%; min-height: 100%; }
+.thor-landscape {
+  position: sticky; top: 0; height: 100svh; min-width: 0;
+  display: grid; place-items: center; pointer-events: none;
+}
+.thor-camera {
+  position: relative; width: min(92%, 67svh, 670px); aspect-ratio: 1182 / 1330;
+  animation: thor-hover 4.2s ease-in-out infinite;
+}
+.thor-actor { display: block; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 7px 9px #06112088); }
+.thor-torso, .thor-arm, .thor-wrist { transform-box: view-box; }
+.thor-torso { transform-origin: 625px 1550px; }
+.thor-arm { transform-origin: 467px 1438px; }
+.thor-wrist { transform-origin: 336px 1648px; }
+.thor-wordmark {
+  position: absolute; z-index: 1; top: clamp(22px, 4vw, 55px); left: clamp(22px, 4vw, 60px);
+  display: flex; gap: 10px; align-items: center; font-size: 24px; font-weight: 650;
+  letter-spacing: -1px; color: #fff; text-shadow: 0 1px 12px #10212d;
+}
+.thor-wordmark svg { width: 28px; height: 28px; padding: 4px; border: 1.5px solid currentColor; border-radius: 8px; }
+.thor-main {
+  position: relative; display: grid; place-items: center;
+  padding: 88px clamp(24px, 4vw, 72px);
+}
+.thor-sound {
+  position: absolute; right: clamp(24px, 4vw, 62px); top: clamp(24px, 4vw, 55px);
+  display: flex; align-items: center; gap: 9px; border: 1px solid #4d5961; border-radius: 99px;
+  background: #162027; color: #d2d9dd; padding: 8px 14px; font-size: 12px; cursor: pointer;
+  transition: all .2s ease;
+}
+.thor-sound:hover {
+  background: #1f2d37;
+  border-color: #72828e;
+}
+.thor-sound.sound-on {
+  border-color: #10b981;
+  color: #a7f3d0;
+  box-shadow: 0 0 14px rgba(16, 185, 129, .25);
+}
+.thor-sound.sound-off {
+  border-color: #4b5563;
+  color: #9ca3af;
+  opacity: .8;
+}
+.thor-sound.sound-off .thor-meter i {
+  background: #6b7280;
+}
+.thor-meter { height: 13px; display: flex; gap: 2px; align-items: center; }
+.thor-meter i { width: 2px; height: 5px; background: var(--gold); border-radius: 3px; }
+.thor-meter i:nth-child(2) { height: 12px; }
+.thor-meter i:nth-child(3) { height: 8px; }
+.thor-sound[aria-pressed="false"] i { height: 2px; }
+.thor-panel {
+  width: min(100%, 470px); padding: clamp(24px, 3vw, 46px);
+  background: linear-gradient(150deg, #102234e8, #081421e6);
+  border: 1px solid #c4e5ff48; border-radius: 16px;
+  box-shadow: 0 20px 68px #030b1340, inset 0 1px #d2edff12;
+}
+.thor-panel h1 {
+  margin: 0; font: 400 clamp(44px, 4.25vw, 65px)/1.02 "Baskerville", "Times New Roman", serif;
+  letter-spacing: -.055em; text-wrap: balance;
+}
+.thor-intro { color: var(--muted); margin: 14px 0 36px; font-size: 15px; line-height: 1.55; }
+.thor-panel .auth-form { gap: 19px; }
+.thor-panel .field { gap: 8px; }
+.thor-panel .field > span { color: #e0e3e5; font-weight: 550; font-size: 13px; }
+.thor-panel .field input {
+  color: var(--ink); padding: 14px; border-radius: 7px; background: #182127;
+  border: 1px solid #49555e; min-width: 0; font-size: 16px;
+}
+.thor-panel .field input::placeholder { color: #9eaab3; }
+.thor-panel .field input:focus { border-color: var(--gold); box-shadow: 0 0 0 3px #eac39420; }
+.thor-panel .auth-submit {
+  display: flex; justify-content: space-between; padding: 13px 17px; min-height: 48px;
+  border-radius: 7px; border-color: var(--gold); background: var(--gold); color: #24201a; box-shadow: none;
+}
+.thor-panel .auth-submit:hover { background: #f2d3ad; box-shadow: none; }
+.thor-panel .auth-submit span { font-size: 20px; line-height: .8; }
+.thor-switch { margin: 24px 0 0; color: var(--muted); font-size: 14px; }
+.thor-switch button { border: 0; padding: 3px; color: var(--gold); background: transparent; cursor: pointer; font-weight: 600; }
+.thor-switch button:hover { text-decoration: underline; }
+.thor-note { border-top: 1px solid #354048; margin: 27px 0 0; padding-top: 17px; font-size: 12px; color: #a0abb2; line-height: 1.55; }
+.thor-arcs { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.thor-flight {
+  position: absolute; left: 0; top: 0; width: clamp(110px, 15vw, 260px);
+  opacity: 0; pointer-events: none; transform-origin: 82% 50%;
+}
+.thor-flight img { display: block; width: 100%; filter: drop-shadow(0 0 7px #c5ecffad); }
+.thor-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+@keyframes thor-cloud-drift { to { transform: translateX(.75%) scale(1.025); } }
+@keyframes thor-distant-lightning {
+  0%, 39%, 51%, 100% { opacity: 0; }
+  41% { opacity: .23; }
+  45% { opacity: .04; }
+  47% { opacity: .14; }
+}
+@keyframes thor-hover {
+  0%, 100% { transform: translate3d(-.6%, 2%, 0) rotate(-1.4deg); }
+  50% { transform: translate3d(.6%, -2%, 0) rotate(1deg); }
+}
+.thor-throw .thor-curtain { animation: thor-pull 900ms cubic-bezier(.55,.03,.23,1) 740ms both; }
+.thor-home-enter {
+  animation: thor-arrive 900ms cubic-bezier(.55,.03,.23,1) 740ms both;
+  min-height: 100vh; background: var(--bg);
+}
+.thor-throw { pointer-events: none; }
+.thor-throw .thor-camera { animation-play-state: paused; }
+.thor-throw .thor-torso { animation: thor-lunge 650ms ease-in-out both; }
+.thor-throw .thor-arm { animation: thor-swing 590ms cubic-bezier(.36,.01,.23,1) both; }
+.thor-throw .thor-wrist { animation: thor-flick 355ms ease-in-out both; }
+.thor-released .thor-held-hammer { visibility: hidden; }
+.thor-released .thor-flight { animation: thor-flight 385ms linear both; }
+.thor-throw .thor-panel { animation: thor-impact 200ms ease-out 740ms both; }
+@keyframes thor-lunge {
+  0% { transform: none; }
+  32% { transform: translate(-18px, -8px) rotate(-7deg); }
+  58% { transform: translate(35px, -12px) rotate(8deg); }
+  100% { transform: translate(24px, -8px) rotate(5deg); }
+}
+@keyframes thor-swing {
+  0% { transform: rotate(0); }
+  38% { transform: rotate(51deg); }
+  60% { transform: rotate(-125deg); }
+  78% { transform: rotate(-137deg); }
+  100% { transform: rotate(-118deg); }
+}
+@keyframes thor-flick {
+  0%, 50% { transform: rotate(0); }
+  100% { transform: rotate(-105deg); }
+}
+@keyframes thor-flight {
+  from { opacity: 1; width: var(--release-width); transform: translate(var(--hand-x), var(--hand-y)) translate(-82%, -50%) rotate(7deg); }
+  to { opacity: 1; width: clamp(100px, 14vw, 220px); transform: translate(var(--impact-x), var(--impact-y)) translate(-82%, -50%) rotate(365deg); }
+}
+@keyframes thor-impact { 32% { transform: translateX(5px) rotate(.35deg); } }
+@keyframes thor-pull { from { transform: translateX(0); } to { transform: translateX(100%); } }
+@keyframes thor-arrive { from { transform: translateX(-100%); } to { transform: translateX(0); } }
+
+@media (max-width: 690px) {
+  .thor-scroll { overflow: hidden; }
+  .thor-sky { background-position: 23% center; }
+  .thor-layout { height: 100%; grid-template-columns: 1fr; grid-template-rows: clamp(145px, 31svh, 285px) minmax(0, 1fr); }
+  .thor-landscape { position: relative; height: 100%; display: flex; justify-content: center; align-items: flex-end; }
+  .thor-camera { width: auto; height: 92%; }
+  .thor-wordmark { top: 18px; left: 20px; font-size: 21px; }
+  .thor-main { display: block; overflow-y: auto; padding: 8px 14px 26px; }
+  .thor-panel { margin: 0 auto; padding: 22px; }
+  .thor-panel h1 { font-size: 42px; }
+  .thor-intro { margin: 8px 0 20px; }
+  .thor-sound { position: fixed; z-index: 2; top: 18px; right: 18px; }
+
+}
+@media (prefers-reduced-motion: reduce) {
+  .thor-viewport *, .thor-home-enter { animation: none !important; }
+}
