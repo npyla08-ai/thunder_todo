@@ -1,3 +1,5 @@
+import { handleLocalApi } from "./localStore.js";
+
 const TOKEN_KEY = "todoapp.token";
 
 let memoryToken = null;
@@ -41,6 +43,12 @@ export function setToken(token) {
 }
 
 export async function api(path, { method = "GET", body } = {}) {
+  // If in browser or localStorage is available, handle locally for 100% reliable persistence
+  if (typeof window !== "undefined" || typeof localStorage !== "undefined") {
+    const token = getToken();
+    return await handleLocalApi(path, { method, body, token });
+  }
+
   const headers = {};
   const token = getToken();
   if (token) headers.Authorization = `Bearer ${token}`;
