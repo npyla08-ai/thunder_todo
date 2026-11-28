@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "sourceFile": "To-Do List DataSet.xlsx",
+    "target": "is_shifted",
+    "trainRows": 3990,
+    "testRows": 1010,
+    "trainThrough": "2025-10-20",
+    "testFrom": "2025-10-21",
+    "split": "chronological by creation date, roughly 80% train / 20% test",
+    "thresholdSelection": "best F1 on a validation period within training data",
+    "features": [
+      "task name words",
+      "days from creation to original due date",
+      "is repeated"
+    ],
+    "excludedAfterCreation": [
+      "Date Shifted",
+      "Deadline",
+      "shift_count",
+      "shift_days",
+      "Shift Reason",
+      "Date Completed",
+      "Actual Complete Date",
+      "is_delayed",
+      "delay_status"
+    ],
+    "baselineAccuracy": 0.7208,
+    "testShiftRate": 0.2792,
+    "leadDaysRange": [
+      3,
+      21
+    ]
+  },
+  "threshold": 0.3,
+  "intercept": -2.1402550633,
+  "weights": {
+    "lead_days": 0.9876096328,
+    "repeated": -0.4791979361,
+    "word=analyze": -0.3351989077,
+    "word=api": 0.0744405494,
+    "word=audit": -0.2335384286,
+    "word=auth": -0.0061014921,
+    "word=automate": -0.0823451439,
+    "word=billing": -0.0951113421,
+    "word=cloud": -0.0644076441,
+    "word=cluster": -0.0644076441,
+    "word=dashboard": -0.1025843942,
+    "word=database": 0.0977358449,
+    "word=deploy": -0.064591936,
+    "word=design": 0.014438304,
+    "word=flow": -0.0197345254,
+    "word=gateway": 0.0744405494,
+    "word=implement": -0.0460394928,
+    "word=indexing": 0.0977358449,
+    "word=migrate": -0.1613899378,
+    "word=onboarding": -0.0197345254,
+    "word=optimize": -0.1151530773,
+    "word=patch": -0.0218153271,
+    "word=performance": -0.0249607937,
+    "word=pipeline": -0.0951113421,
+    "word=profiling": -0.0249607937,
+    "word=quarterly": 0.1626883363,
+    "word=refactor": -0.1111836621,
+    "word=report": 0.1626883363,
+    "word=review": -0.0246057204,
+    "word=security": -0.0218153271,
+    "word=service": -0.0061014921,
+    "word=storage": -0.0644076441,
+    "word=user": -0.0197345254
+  },
+  "metrics": {
+    "accuracy": 0.6881,
+    "precision": 0.4479,
+    "recall": 0.5035,
+    "f1": 0.4741,
+    "rocAuc": 0.6904,
+    "confusionMatrix": [
+      [
+        553,
+        175
+      ],
+      [
+        140,
+        142
+      ]
+    ]
+  }
+}
